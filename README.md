@@ -290,7 +290,7 @@ docs/screenshots/  images used in this README
   - Threads keyword search needs Meta app review.
   - Instagram only exposes business and creator accounts through Meta's API.
   - Facebook and LinkedIn have no practical public read access.
-- **Reddit** blocks anonymous access, so it needs a free Reddit API key.
+- **Reddit** blocks anonymous access, so it needs a Reddit API key. Reddit has also limited self-service app creation ("Max clients have been reached"), so new keys may require requesting access through Reddit's API registration form. Free Reddit archives (Arctic Shift, Pullpush) lag by days, so they are not used.
 - **Bluesky keyword search** needs a login. Only the listed accounts are followed.
 - **Some sites block bots** (403) or don't answer in time. They show up as failing on the Sources page and are retried less often.
 - **GitHub's events API** no longer reports commit counts, so code activity is shown as pushes to the main branch.
