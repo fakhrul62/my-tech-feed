@@ -49,6 +49,16 @@ It runs entirely on Cloudflare's free plan.
 - **Instant pages.** A card's content starts loading when you hover over, focus or tap it. Extracted articles are cached in the database, so every later read is instant.
 - **Sharing.** Your device's share menu, copy link, X, LinkedIn, Reddit, Hacker News, Facebook, WhatsApp, Telegram, Bluesky, Threads and email. You can share either the original link or your my-feed page.
 
+**Social**
+- **A separate Social page** with what developers and AI companies are saying:
+  - Bluesky posts from ~33 AI developers and company accounts.
+  - Mastodon hashtag timelines (#claude, #claudecode, #anthropic, #openai, #gemini, #llm, #localllama).
+  - Reddit (r/ClaudeAI, r/LocalLLaMA, r/OpenAI and more; needs a free Reddit API key).
+  - Live incidents from status pages (Anthropic, OpenAI, GitHub, Cloudflare, Google Cloud, Hugging Face, Cursor, Groq, Perplexity).
+- **Watch topics.** Add phrases like "rate limit", "limits reset", "quota" or "Antigravity". Anything matching, from every source, is highlighted under **Watching**, with optional desktop alerts.
+- **Company tags.** Posts are linked to the company they mention ("Claude" → Anthropic).
+- **Noise filtering.** Reposts, bot accounts, non-English posts and scheduled-maintenance notices are left out.
+
 **Personal**
 - **Favorites, saved items and read state,** stored in your browser.
 - **Desktop alerts** for big news from your favorite companies.
@@ -76,7 +86,8 @@ It runs entirely on Cloudflare's free plan.
 <td width="50%"><img src="docs/screenshots/company.png" alt="Company page" /><br /><sub>Company page with a 14-day activity chart</sub></td>
 </tr>
 <tr>
-<td colspan="2"><img src="docs/screenshots/sources.png" alt="Sources and health page" /><br /><sub>Sources and health</sub></td>
+<td width="50%"><img src="docs/screenshots/social.png" alt="Social page, Watching tab" /><br /><sub>Social: watch topics highlighted across every source</sub></td>
+<td width="50%"><img src="docs/screenshots/sources.png" alt="Sources and health page" /><br /><sub>Sources and health</sub></td>
 </tr>
 </table>
 
@@ -97,7 +108,7 @@ It runs entirely on Cloudflare's free plan.
 | AI apps & agents | Cursor, Cognition, Perplexity, OpenCode, Cline, Zed, ElevenLabs |
 | …and more | Data & enterprise, robotics, science & bio, quantum, BCI, space, energy, investors |
 
-**About 660 sources:**
+**About 720 sources:**
 
 | Source | How it's read | What it produces |
 |---|---|---|
@@ -107,6 +118,10 @@ It runs entirely on Cloudflare's free plan.
 | Hugging Face | `/api/models?author=…` | New models, with likes and downloads |
 | YouTube | Channel Atom feeds | Videos |
 | Hacker News | Algolia front-page API | Discussions mentioning a tracked company |
+| Bluesky | Public AppView `getAuthorFeed` (no login) | Social posts from developers and companies |
+| Mastodon | Public hashtag timelines | Social posts on #claude, #openai, #llm… |
+| Reddit | OAuth app-only API (free key) | Subreddit posts with scores and comment counts |
+| Status pages | Statuspage / incident RSS | Incidents and outages |
 
 The sources were discovered automatically (`npm run discover`) and every one was validated before it was kept.
 
@@ -218,9 +233,12 @@ New cron schedules can take a few minutes to start firing.
 |---|---|---|
 | `GITHUB_TOKEN` | Secret (collector and Pages) | Read-only GitHub token. GitHub sources are skipped while it's missing. |
 | `ADMIN_TOKEN` | Secret (Pages) | Protects `POST /api/admin/collect` (a manual collector run) |
-| `BATCH_SIZE` | Variable | Sources checked per run (default 25; keep at or below 25 on the free plan) |
+| `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` | Secrets (collector) | A free Reddit app (reddit.com/prefs/apps). Reddit sources are skipped while missing. |
+| `BATCH_SIZE` | Variable | Sources checked per run (default 28; stay under the free plan's 50 outside requests per run) |
 
 ## Adding companies or sources
+
+Social accounts, hashtags, subreddits and status pages live in `data/social.json`.
 
 1. Add the company to `data/companies.json` (id, name, category, website, GitHub handles).
 2. Find and download its sources and assets. Each script takes company ids:
@@ -267,7 +285,13 @@ docs/screenshots/  images used in this README
 ## Known limitations
 
 - **YouTube** often answers `503` to automated feed requests, including from Cloudflare's servers. YouTube checks are capped per run and back off when they fail. Switching to the YouTube Data API (free key) would make this reliable.
-- **X/Twitter and LinkedIn** are not covered. They have no affordable public API.
+- **X/Twitter, Threads, Instagram, Facebook and LinkedIn** are not covered:
+  - X's official API is pay-per-use.
+  - Threads keyword search needs Meta app review.
+  - Instagram only exposes business and creator accounts through Meta's API.
+  - Facebook and LinkedIn have no practical public read access.
+- **Reddit** blocks anonymous access, so it needs a free Reddit API key.
+- **Bluesky keyword search** needs a login. Only the listed accounts are followed.
 - **Some sites block bots** (403) or don't answer in time. They show up as failing on the Sources page and are retried less often.
 - **GitHub's events API** no longer reports commit counts, so code activity is shown as pushes to the main branch.
 - **The free plan** allows 10 ms of CPU per run. If runs fail with "exceeded CPU", lower `BATCH_SIZE`, or use the $5/month Workers Paid plan, which also allows more frequent checks.

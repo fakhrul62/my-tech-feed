@@ -3,6 +3,7 @@ import type { Kind } from "./api.ts";
 
 export const KIND_LABEL: Record<Kind, string> = {
   model: "Model", release: "Release", blog: "Post", paper: "Paper", repo: "New repo", video: "Video", commits: "Code", buzz: "Discussion",
+  social: "Social post", status: "Status",
 };
 export const KIND_FILTERS: [string, string][] = [
   ["", "All"], ["model", "Models"], ["release", "Releases"], ["blog", "Posts"], ["paper", "Papers"],

@@ -24,7 +24,7 @@
   "triggers": { "crons": ["* * * * *"] },
   "vars": {
     // Sources checked per run. The free plan allows 50 outside requests per run; keep this at 25 or lower.
-    "BATCH_SIZE": "25"
+    "BATCH_SIZE": "28"
   },
   "observability": { "enabled": true }
 }

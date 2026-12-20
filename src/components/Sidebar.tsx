@@ -47,6 +47,7 @@ export function Sidebar({ companies }: { companies: Company[] }) {
         <div className="lab">Views</div>
         <NavLink to="/" end><span>Live</span></NavLink>
         <NavLink to="/big"><span>Big news</span></NavLink>
+        <NavLink to="/social"><span>Social</span></NavLink>
         <NavLink to="/saved"><span>Saved</span><span className="n">{saved.length || ""}</span></NavLink>
         <NavLink to="/sources"><span>Sources and health</span></NavLink>
       </div>

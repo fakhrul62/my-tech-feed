@@ -67,9 +67,9 @@ function SearchBox() {
   );
 }
 
-// Desktop alerts for big news from favorite companies.
+// Desktop alerts: big news from favorite companies, and anything matching a watch topic.
 function useAlerts() {
-  const { settings, fav } = useStore();
+  const { settings, fav, watch } = useStore();
   const nav = useNavigate();
   const since = useRef(Date.now());
   const shown = useRef(new Set<string>());
@@ -87,6 +87,23 @@ function useAlerts() {
       n.onclick = () => { window.focus(); nav(`/i/${encodeURIComponent(it.id)}`); n.close(); };
     }
   }, [data]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const watchOn = settings.watchNotify && watch.length > 0 && typeof Notification !== "undefined" && Notification.permission === "granted";
+  const wsince = useRef(Date.now());
+  const w = useQuery({
+    queryKey: ["watch-alerts", watch.join("|")], enabled: watchOn, refetchInterval: 60_000,
+    queryFn: async () => { const r = await api.newCount({ any: watch }, wsince.current); wsince.current = r.now; return r; },
+  });
+  useEffect(() => {
+    if (!watchOn || !w.data) return;
+    for (const it of w.data.items) {
+      if (shown.current.has(it.id)) continue;
+      shown.current.add(it.id);
+      const term = watch.find(t => (it.title + " " + (it.summary || "")).toLowerCase().includes(t.toLowerCase()));
+      const n = new Notification(`Watching "${term || "topic"}": ${it.title}`, { body: [it.meta?.author || it.company_name, it.summary].filter(Boolean).join(" · ").slice(0, 200), tag: it.id });
+      n.onclick = () => { window.focus(); if (["social", "status"].includes(it.kind) && it.url) window.open(it.url, "_blank", "noopener"); else nav(`/i/${encodeURIComponent(it.id)}`); n.close(); };
+    }
+  }, [w.data]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 export default function App() {
@@ -119,6 +136,7 @@ export default function App() {
           <nav className="tabs">
             <NavLink to="/" end>Live</NavLink>
             <NavLink to="/big">Big news</NavLink>
+            <NavLink to="/social">Social</NavLink>
             <NavLink to="/saved">Saved</NavLink>
           </nav>
           <button className="palette-btn" onClick={() => setPal(true)} aria-label="Jump to"><kbd>Ctrl K</kbd></button>

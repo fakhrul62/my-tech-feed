@@ -4,9 +4,11 @@ export interface Env {
   BATCH_SIZE?: string;
   GITHUB_TOKEN?: string; // fine-grained token with no permissions: public read only
   ADMIN_TOKEN?: string;  // protects POST /api/admin/*
+  REDDIT_CLIENT_ID?: string;     // free Reddit app ("script" or "web"), for subreddit sources
+  REDDIT_CLIENT_SECRET?: string;
 }
 
-export type Kind = "model" | "release" | "blog" | "paper" | "repo" | "video" | "commits" | "buzz";
+export type Kind = "model" | "release" | "blog" | "paper" | "repo" | "video" | "commits" | "buzz" | "social" | "status";
 
 export type Company = { id: string; name: string; category: string; website: string; github: string; tier: number };
 

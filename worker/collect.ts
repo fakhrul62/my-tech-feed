@@ -6,13 +6,15 @@ import { fetchFeed } from "./sources/feeds.ts";
 import { fetchHF } from "./sources/hf.ts";
 import { fetchPage } from "./sources/page.ts";
 import { fetchHN } from "./sources/hn.ts";
+import { fetchBluesky, fetchMastodon, fetchReddit } from "./sources/social.ts";
 
 const FETCHERS: Record<string, (s: Source, c: Ctx) => Promise<FetchResult>> = {
   github: fetchGithub, rss: fetchFeed, youtube: fetchFeed, hf: fetchHF, page: fetchPage, hn: fetchHN,
+  status: fetchFeed, bluesky: fetchBluesky, mastodon: fetchMastodon, reddit: fetchReddit,
 };
 const SUBREQUEST_BUDGET = 46; // free plan limit is 50 outside requests per run
 // Per-run caps for sites that rate-limit bursts (YouTube answers 503 when hit too often).
-const KIND_CAP: Record<string, number> = { youtube: 2, page: 8 };
+const KIND_CAP: Record<string, number> = { youtube: 2, page: 8, mastodon: 3, bluesky: 8 };
 const CONCURRENCY = 6;
 const DAY = 864e5;
 
@@ -28,7 +30,7 @@ export async function collect(env: Env, opts: { limit?: number; sourceIds?: stri
   const due = opts.sourceIds?.length
     ? (await env.DB.prepare(`SELECT * FROM sources WHERE id IN (${opts.sourceIds.map(() => "?").join(",")})`).bind(...opts.sourceIds).all<Source>()).results
     // Without a GitHub token, leave GitHub sources alone (instead of failing and backing them off).
-    : pick((await env.DB.prepare(`SELECT * FROM sources WHERE enabled = 1 AND next_check <= ? ${env.GITHUB_TOKEN ? "" : "AND kind != 'github'"} ORDER BY next_check LIMIT ?`).bind(t0, limit * 4).all<Source>()).results, limit);
+    : pick((await env.DB.prepare(`SELECT * FROM sources WHERE enabled = 1 AND next_check <= ? ${env.GITHUB_TOKEN ? "" : "AND kind != 'github'"} ${env.REDDIT_CLIENT_ID && env.REDDIT_CLIENT_SECRET ? "" : "AND kind != 'reddit'"} ORDER BY next_check LIMIT ?`).bind(t0, limit * 4).all<Source>()).results, limit);
 
   const budget = { left: SUBREQUEST_BUDGET };
   const summary: RunSummary = { checked: 0, newItems: 0, errors: [], ms: 0 };

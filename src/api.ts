@@ -6,7 +6,7 @@ export type Item = {
   company_name: string | null; category: string | null; website: string | null; color?: string | null; clen?: number;
   content?: string | null; content_type?: "html" | "markdown" | null;
 };
-export type Kind = "model" | "release" | "blog" | "paper" | "repo" | "video" | "commits" | "buzz";
+export type Kind = "model" | "release" | "blog" | "paper" | "repo" | "video" | "commits" | "buzz" | "social" | "status";
 export type Company = {
   id: string; name: string; category: string; website: string; github: string[]; tier: number; color: string | null;
   n24: number; last_at: number | null; sources: number;
@@ -27,7 +27,9 @@ export type Stats = {
 };
 export type Filters = {
   kind?: string; company?: string; category?: string; q?: string; min?: number; commits?: boolean; buzz?: boolean; ids?: string[];
+  src?: string[]; any?: string[];
 };
+export type SocialSummary = { posts: Record<string, number>; sources: Record<string, { total: number; failing: number }>; reddit: boolean };
 export type Page = { items: Item[]; next: string | null; now: number };
 
 function qs(f: Filters & { before?: string; limit?: number; since?: number; from?: number }) {
@@ -40,6 +42,8 @@ function qs(f: Filters & { before?: string; limit?: number; since?: number; from
   if (f.commits) p.set("commits", "1");
   if (f.buzz === false) p.set("buzz", "0");
   if (f.ids?.length) p.set("ids", f.ids.join(","));
+  if (f.src?.length) p.set("src", f.src.join(","));
+  if (f.any?.length) p.set("any", f.any.join("|"));
   if (f.before) p.set("before", f.before);
   if (f.limit) p.set("limit", String(f.limit));
   if (f.since) p.set("since", String(f.since));
@@ -62,5 +66,6 @@ export const api = {
   company: (id: string, from: number) => get<CompanyDetail>("/companies/" + encodeURIComponent(id) + qs({ from })),
   stats: (from: number) => get<Stats>("/stats" + qs({ from })),
   sources: () => get<SourceRow[]>("/sources"),
+  socialSummary: (from: number) => get<SocialSummary>("/social/summary" + qs({ from })),
   headlines: (from: number) => get<{ items: (Item & { score: number; why: string[] })[]; now: number }>("/headlines" + qs({ from })),
 };

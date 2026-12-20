@@ -10,6 +10,6 @@
     { "binding": "DB", "database_name": "my-tech-feed", "database_id": "aaf0f4cb-1205-4a79-8976-632df28efdc9", "migrations_dir": "../../db/migrations" }
   ],
   "triggers": { "crons": ["* * * * *"] },
-  "vars": { "BATCH_SIZE": "25" },
+  "vars": { "BATCH_SIZE": "28" },
   "observability": { "enabled": true }
 }

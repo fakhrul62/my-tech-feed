@@ -3,7 +3,7 @@ import { Hono } from "hono";
 import type { Env } from "./types.ts";
 import { collect } from "./collect.ts";
 import { getExtra, pageProxy, saveArticle } from "./extra.ts";
-import { countNew, getCompany, getItem, headlines, listCompanies, listItems, listSources, stats, type Filters } from "./db.ts";
+import { countNew, getCompany, getItem, headlines, listCompanies, listItems, listSources, socialSummary, stats, type Filters } from "./db.ts";
 
 const api = new Hono<{ Bindings: Env }>().basePath("/api");
 
@@ -18,6 +18,7 @@ function filters(q: (k: string) => string | undefined): Filters {
     kinds: list("kind"), company: q("company") || undefined, category: q("category") || undefined, q: q("q")?.trim() || undefined,
     min: Number(q("min")) || undefined, before: q("before") || undefined, limit: Number(q("limit")) || undefined,
     commits: q("commits") === "1", buzz: q("buzz") === "0" ? false : undefined, ids: list("ids"),
+    src: list("src"), any: q("any")?.split("|").map(s => s.trim()).filter(Boolean),
   };
 }
 
@@ -42,6 +43,7 @@ api.get("/companies/:id", async c => {
 });
 api.get("/stats", async c => c.json(await stats(c.env, Number(c.req.query("from")) || Date.now() - 864e5)));
 api.get("/sources", async c => c.json(await listSources(c.env)));
+api.get("/social/summary", async c => c.json(await socialSummary(c.env, Number(c.req.query("from")) || Date.now() - 864e5)));
 api.get("/headlines", async c => c.json(await headlines(c.env, Number(c.req.query("from")) || Date.now() - 864e5, Math.min(Number(c.req.query("n")) || 6, 12))));
 
 // Manual collector run: POST /api/admin/collect?n=25  (or &source=<id>), with "Authorization: Bearer <ADMIN_TOKEN>"

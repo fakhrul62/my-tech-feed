@@ -6,6 +6,7 @@ import App from "./App.tsx";
 import Feed from "./pages/Feed.tsx";
 import ItemPage from "./pages/ItemPage.tsx";
 import SourcesPage from "./pages/SourcesPage.tsx";
+import SocialPage from "./pages/SocialPage.tsx";
 import "./styles.css";
 
 const queryClient = new QueryClient({
@@ -24,6 +25,7 @@ const router = createBrowserRouter([
       { path: "category/:id", element: <Feed mode="category" key="category" /> },
       { path: "i/*", element: <ItemPage /> },
       { path: "sources", element: <SourcesPage /> },
+      { path: "social", element: <SocialPage /> },
       { path: "*", element: <div className="det"><h1>Page not found</h1><p className="lead"><a href="/">Back to the live feed</a></p></div> },
     ],
   },

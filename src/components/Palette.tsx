@@ -16,7 +16,7 @@ export function Palette({ companies, onClose }: { companies: Company[]; onClose:
   const all = useMemo<Entry[]>(() => {
     const views: Entry[] = [
       { label: "Live feed", to: "/", kind: "View" }, { label: "Big news", to: "/big", kind: "View" },
-      { label: "Saved", to: "/saved", kind: "View" }, { label: "Sources and health", to: "/sources", kind: "View" },
+      { label: "Saved", to: "/saved", kind: "View" }, { label: "Social", to: "/social", kind: "View" }, { label: "Sources and health", to: "/sources", kind: "View" },
     ];
     const cats = [...new Set(companies.map(c => c.category))].map(c => ({ label: c, to: `/category/${slug(c)}`, kind: "Category" }));
     const cos = companies.map(c => ({ label: c.name, to: `/c/${c.id}`, kind: c.category, id: c.id, color: c.color }));

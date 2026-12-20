@@ -19,6 +19,21 @@ const PRODUCTS: Record<string, string> = {
   "Meta's": "meta", "Tesla's": "tesla", "Intel's": "intel", "Oracle's": "oracle", "Notion's": "notion",
 };
 
+const cache = new WeakMap<Company[], { re: RegExp; id: string }[]>();
+// The first tracked company a piece of text mentions (by name or product), or null.
+export function matchCompany(text: string, companies: Company[]): string | null {
+  let ms = cache.get(companies);
+  if (!ms) { ms = matchers(companies); cache.set(companies, ms); }
+  const known = new Set(companies.map(c => c.id));
+  // The company mentioned first in the text wins.
+  let best: { id: string; at: number } | null = null;
+  for (const x of ms) {
+    const m = x.re.exec(text);
+    if (m && known.has(x.id) && (!best || m.index < best.at)) best = { id: x.id, at: m.index };
+  }
+  return best ? best.id : null;
+}
+
 function matchers(companies: Company[]) {
   const list: { re: RegExp; id: string }[] = [];
   for (const c of companies) {

@@ -4,6 +4,8 @@ import type { Env } from "./types.ts";
 export type Filters = {
   kinds?: string[]; company?: string; category?: string; q?: string; min?: number;
   before?: string; limit?: number; commits?: boolean; buzz?: boolean; ids?: string[];
+  src?: string[];   // source types, e.g. ["bluesky", "reddit"]
+  any?: string[];   // match any of these phrases (watch topics)
 };
 
 const LIST_COLS = `i.id, i.company_id, i.kind, i.title, i.summary, i.url, i.image, i.published_at, i.created_at, i.importance, i.meta,
@@ -17,6 +19,14 @@ function where(f: Filters) {
   else {
     if (!f.commits && !f.company && !f.ids) w.push("i.kind != 'commits'");
     if (f.buzz === false) w.push("i.kind != 'buzz'");
+    // Social posts and status incidents live on the Social page, not the main feed.
+    if (!f.company && !f.ids && !f.src?.length && !f.any?.length) w.push("i.kind NOT IN ('social', 'status')");
+  }
+  if (f.src?.length) { w.push(`(${f.src.map(() => "i.source_id LIKE ?").join(" OR ")})`); p.push(...f.src.map(x => x.replace(/[^a-z]/g, "") + ":%")); }
+  if (f.any?.length) {
+    const terms = f.any.map(t => t.trim()).filter(Boolean).slice(0, 20);
+    w.push(`(${terms.map(() => "(i.title LIKE ? OR i.summary LIKE ?)").join(" OR ")})`);
+    for (const t of terms) { const like = `%${t.replace(/[%_]/g, "")}%`; p.push(like, like); }
   }
   if (f.company) { w.push("i.company_id = ?"); p.push(f.company); }
   if (f.category) { w.push("c.category = ?"); p.push(f.category); }
@@ -63,7 +73,7 @@ export async function getItem(env: Env, id: string) {
 export async function listCompanies(env: Env) {
   const since = Date.now() - 864e5;
   const rows = await env.DB.prepare(`SELECT c.id, c.name, c.category, c.website, c.github, c.tier, c.color,
-      (SELECT COUNT(*) FROM items i WHERE i.company_id = c.id AND i.published_at > ? AND i.kind != 'commits') AS n24,
+      (SELECT COUNT(*) FROM items i WHERE i.company_id = c.id AND i.published_at > ? AND i.kind NOT IN ('commits', 'social', 'status')) AS n24,
       (SELECT MAX(published_at) FROM items i WHERE i.company_id = c.id AND i.kind != 'commits') AS last_at,
       (SELECT COUNT(*) FROM sources s WHERE s.company_id = c.id AND s.enabled = 1) AS sources
     FROM companies c ORDER BY c.rowid`).bind(since).all<Record<string, any>>();
@@ -82,11 +92,11 @@ export async function getCompany(env: Env, id: string, from: number) {
 }
 
 export async function stats(env: Env, from: number) {
-  const base = "FROM items WHERE published_at >= ? AND kind != 'commits'";
+  const base = "FROM items WHERE published_at >= ? AND kind NOT IN ('commits', 'social', 'status')";
   const [tot, top, kinds, run, health] = await env.DB.batch([
     env.DB.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(importance = 3), 0) AS big, COUNT(DISTINCT company_id) AS companies ${base}`).bind(from),
     env.DB.prepare(`SELECT i.company_id AS id, c.name, c.color, COUNT(*) AS n FROM items i JOIN companies c ON c.id = i.company_id
-      WHERE i.published_at >= ? AND i.kind != 'commits' GROUP BY i.company_id ORDER BY n DESC LIMIT 6`).bind(from),
+      WHERE i.published_at >= ? AND i.kind NOT IN ('commits', 'social', 'status') GROUP BY i.company_id ORDER BY n DESC LIMIT 6`).bind(from),
     env.DB.prepare(`SELECT kind, COUNT(*) AS n ${base} GROUP BY kind`).bind(from),
     env.DB.prepare("SELECT * FROM runs WHERE finished_at IS NOT NULL ORDER BY id DESC LIMIT 1"),
     env.DB.prepare(`SELECT COUNT(*) AS total, COALESCE(SUM(last_error IS NOT NULL), 0) AS failing, COALESCE(SUM(last_ok IS NULL AND last_error IS NULL), 0) AS waiting,
@@ -119,7 +129,7 @@ export async function headlines(env: Env, from: number, n = 6) {
   const now = Date.now();
   const span = Math.max(now - from, 3600e3);
   const cands = (await env.DB.prepare(`SELECT ${LIST_COLS}, c.tier AS tier FROM items i LEFT JOIN companies c ON c.id = i.company_id
-    WHERE i.published_at >= ? AND i.kind NOT IN ('commits', 'buzz') AND i.importance >= 2
+    WHERE i.published_at >= ? AND i.kind NOT IN ('commits', 'buzz', 'social', 'status') AND i.importance >= 2
     ORDER BY i.importance DESC, i.published_at DESC LIMIT 500`).bind(from).all()).results as Record<string, any>[];
   const buzz = (await env.DB.prepare(`SELECT company_id, url, meta, published_at FROM items WHERE kind = 'buzz' AND published_at >= ?`)
     .bind(from - 2 * 864e5).all()).results as { company_id: string; url: string; meta: string; published_at: number }[];
@@ -164,4 +174,19 @@ export async function headlines(env: Env, from: number, n = 6) {
     if (top.length >= n) break;
   }
   return { items: top, now };
+}
+
+// Counts for the Social page: posts per platform since `from`, and which sources are set up.
+export async function socialSummary(env: Env, from: number) {
+  const [posts, sources] = await env.DB.batch([
+    env.DB.prepare(`SELECT substr(source_id, 1, instr(source_id, ':') - 1) AS platform, COUNT(*) AS n FROM items
+      WHERE kind IN ('social', 'status') AND published_at >= ? GROUP BY platform`).bind(from),
+    env.DB.prepare(`SELECT kind, COUNT(*) AS total, COALESCE(SUM(last_error IS NOT NULL), 0) AS failing FROM sources
+      WHERE enabled = 1 AND kind IN ('bluesky', 'mastodon', 'reddit', 'status') GROUP BY kind`),
+  ]);
+  return {
+    posts: Object.fromEntries((posts.results as any[]).map(r => [r.platform, r.n])),
+    sources: Object.fromEntries((sources.results as any[]).map(r => [r.kind, { total: r.total, failing: r.failing }])),
+    reddit: !!(env.REDDIT_CLIENT_ID && env.REDDIT_CLIENT_SECRET),
+  };
 }

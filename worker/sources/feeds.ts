@@ -18,13 +18,17 @@ export async function fetchFeed(src: Source, ctx: Ctx): Promise<FetchResult> {
   const entries = parseFeed(text, res.url || url);
   if (!entries.length && !/<(rss|feed)/i.test(text)) throw new Error("Not a feed any more");
   const firstRun = src.last_ok === null;
-  const items = entries.slice(0, firstRun ? 12 : 40).map(e => {
-    const kind = src.kind === "youtube" ? "video" : kindFromUrl(e.url, "blog");
+  // Status pages: keep incidents, skip scheduled maintenance notices.
+  const kept = src.kind === "status"
+    ? entries.filter(e => !/scheduled maintenance|maintenance window|\bmaintenance\b/i.test(e.title + " " + e.summary) && !/\bon \d{4}-\d{2}-\d{2}$/.test(e.title))
+    : entries;
+  const items = kept.slice(0, firstRun ? 12 : 40).map(e => {
+    const kind = src.kind === "status" ? "status" : src.kind === "youtube" ? "video" : kindFromUrl(e.url, "blog");
     return {
-      id: `${src.kind === "youtube" ? "yt" : "rss"}-${hashId(src.id + "|" + e.guid)}`,
+      id: `${src.kind === "youtube" ? "yt" : src.kind === "status" ? "status" : "rss"}-${hashId(src.id + "|" + e.guid)}`,
       kind, title: e.title, summary: e.summary, content: e.content || undefined, content_type: e.content ? ("html" as const) : undefined,
       url: e.url, image: e.image, published_at: e.published ?? Date.now(),
-      importance: /\/shorts\//.test(e.url) ? (1 as const) : importance(kind, e.title, ctx.company),
+      importance: kind === "status" ? (2 as const) : /\/shorts\//.test(e.url) ? (1 as const) : importance(kind, e.title, ctx.company),
     };
   });
   return { items, etag: res.headers.get("etag"), lastModified: res.headers.get("last-modified"), subrequests: 1 };
