@@ -1,0 +1,2545 @@
+[
+ {
+  "id": "openai",
+  "name": "OpenAI",
+  "category": "Frontier labs (US/West)",
+  "website": "openai.com",
+  "github": [
+   "openai"
+  ]
+ },
+ {
+  "id": "anthropic",
+  "name": "Anthropic",
+  "category": "Frontier labs (US/West)",
+  "website": "anthropic.com",
+  "github": [
+   "anthropics"
+  ]
+ },
+ {
+  "id": "google-deepmind",
+  "name": "Google DeepMind",
+  "category": "Frontier labs (US/West)",
+  "website": "deepmind.google",
+  "github": [
+   "google-deepmind"
+  ]
+ },
+ {
+  "id": "xai-grok",
+  "name": "xAI (Grok)",
+  "category": "Frontier labs (US/West)",
+  "website": "x.ai",
+  "github": [
+   "xai-org"
+  ]
+ },
+ {
+  "id": "meta-ai",
+  "name": "Meta AI",
+  "category": "Frontier labs (US/West)",
+  "website": "ai.meta.com",
+  "github": [
+   "facebookresearch",
+   "meta-llama"
+  ]
+ },
+ {
+  "id": "microsoft-ai",
+  "name": "Microsoft AI",
+  "category": "Frontier labs (US/West)",
+  "website": "microsoft.ai",
+  "github": [
+   "microsoft"
+  ]
+ },
+ {
+  "id": "amazon-agi-nova",
+  "name": "Amazon AGI / Nova",
+  "category": "Frontier labs (US/West)",
+  "website": "amazon.science",
+  "github": [
+   "amazon-science"
+  ]
+ },
+ {
+  "id": "apple-machine-learning",
+  "name": "Apple Machine Learning",
+  "category": "Frontier labs (US/West)",
+  "website": "machinelearning.apple.com",
+  "github": [
+   "apple"
+  ]
+ },
+ {
+  "id": "mistral-ai",
+  "name": "Mistral AI",
+  "category": "Frontier labs (US/West)",
+  "website": "mistral.ai",
+  "github": [
+   "mistralai"
+  ]
+ },
+ {
+  "id": "cohere",
+  "name": "Cohere",
+  "category": "Frontier labs (US/West)",
+  "website": "cohere.com",
+  "github": [
+   "cohere-ai"
+  ]
+ },
+ {
+  "id": "safe-superintelligence-ssi",
+  "name": "Safe Superintelligence (SSI)",
+  "category": "Frontier labs (US/West)",
+  "website": "ssi.inc",
+  "github": []
+ },
+ {
+  "id": "thinking-machines-lab",
+  "name": "Thinking Machines Lab",
+  "category": "Frontier labs (US/West)",
+  "website": "thinkingmachines.ai",
+  "github": [
+   "thinking-machines-lab"
+  ]
+ },
+ {
+  "id": "reflection-ai",
+  "name": "Reflection AI",
+  "category": "Frontier labs (US/West)",
+  "website": "reflection.ai",
+  "github": []
+ },
+ {
+  "id": "ai21-labs",
+  "name": "AI21 Labs",
+  "category": "Frontier labs (US/West)",
+  "website": "ai21.com",
+  "github": [
+   "AI21Labs"
+  ]
+ },
+ {
+  "id": "reka",
+  "name": "Reka",
+  "category": "Frontier labs (US/West)",
+  "website": "reka.ai",
+  "github": [
+   "reka-ai"
+  ]
+ },
+ {
+  "id": "inflection-ai",
+  "name": "Inflection AI",
+  "category": "Frontier labs (US/West)",
+  "website": "inflection.ai",
+  "github": []
+ },
+ {
+  "id": "deepseek",
+  "name": "DeepSeek",
+  "category": "Frontier labs (China)",
+  "website": "deepseek.com",
+  "github": [
+   "deepseek-ai"
+  ]
+ },
+ {
+  "id": "alibaba-qwen",
+  "name": "Alibaba Qwen",
+  "category": "Frontier labs (China)",
+  "website": "qwen.ai",
+  "github": [
+   "QwenLM"
+  ]
+ },
+ {
+  "id": "moonshot-ai-kimi",
+  "name": "Moonshot AI (Kimi)",
+  "category": "Frontier labs (China)",
+  "website": "moonshot.ai",
+  "github": [
+   "MoonshotAI"
+  ]
+ },
+ {
+  "id": "zhipu-ai-z-ai-glm",
+  "name": "Zhipu AI (Z.ai / GLM)",
+  "category": "Frontier labs (China)",
+  "website": "z.ai",
+  "github": [
+   "zai-org",
+   "THUDM"
+  ]
+ },
+ {
+  "id": "minimax",
+  "name": "MiniMax",
+  "category": "Frontier labs (China)",
+  "website": "minimax.io",
+  "github": [
+   "MiniMax-AI"
+  ]
+ },
+ {
+  "id": "stepfun",
+  "name": "StepFun",
+  "category": "Frontier labs (China)",
+  "website": "stepfun.com",
+  "github": [
+   "stepfun-ai"
+  ]
+ },
+ {
+  "id": "baichuan",
+  "name": "Baichuan",
+  "category": "Frontier labs (China)",
+  "website": "baichuan-ai.com",
+  "github": [
+   "baichuan-inc"
+  ]
+ },
+ {
+  "id": "01-ai",
+  "name": "01.AI",
+  "category": "Frontier labs (China)",
+  "website": "01.ai",
+  "github": [
+   "01-ai"
+  ]
+ },
+ {
+  "id": "bytedance-seed-doubao",
+  "name": "ByteDance Seed (Doubao)",
+  "category": "Frontier labs (China)",
+  "website": "seed.bytedance.com",
+  "github": [
+   "ByteDance-Seed"
+  ]
+ },
+ {
+  "id": "baidu-ernie",
+  "name": "Baidu (Ernie)",
+  "category": "Frontier labs (China)",
+  "website": "yiyan.baidu.com",
+  "github": [
+   "PaddlePaddle"
+  ]
+ },
+ {
+  "id": "tencent-hunyuan",
+  "name": "Tencent Hunyuan",
+  "category": "Frontier labs (China)",
+  "website": "hunyuan.tencent.com",
+  "github": [
+   "Tencent-Hunyuan"
+  ]
+ },
+ {
+  "id": "huawei-noah-s-ark-pangu",
+  "name": "Huawei Noah's Ark (Pangu)",
+  "category": "Frontier labs (China)",
+  "website": "huawei.com",
+  "github": [
+   "huawei-noah"
+  ]
+ },
+ {
+  "id": "xiaomi-mimo",
+  "name": "Xiaomi MiMo",
+  "category": "Frontier labs (China)",
+  "website": "mi.com",
+  "github": [
+   "XiaomiMiMo"
+  ]
+ },
+ {
+  "id": "meituan-longcat",
+  "name": "Meituan LongCat",
+  "category": "Frontier labs (China)",
+  "website": "longcat.ai",
+  "github": [
+   "meituan-longcat"
+  ]
+ },
+ {
+  "id": "ant-group-inclusionai-ling",
+  "name": "Ant Group (inclusionAI / Ling)",
+  "category": "Frontier labs (China)",
+  "website": "antgroup.com",
+  "github": [
+   "inclusionAI"
+  ]
+ },
+ {
+  "id": "shanghai-ai-lab-internlm",
+  "name": "Shanghai AI Lab (InternLM)",
+  "category": "Frontier labs (China)",
+  "website": "www.shlab.org.cn",
+  "github": [
+   "InternLM"
+  ]
+ },
+ {
+  "id": "baai-beijing-academy-of-ai",
+  "name": "BAAI (Beijing Academy of AI)",
+  "category": "Frontier labs (China)",
+  "website": "www.baai.ac.cn",
+  "github": [
+   "FlagOpen",
+   "baaivision"
+  ]
+ },
+ {
+  "id": "skywork-kunlun-tech",
+  "name": "Skywork (Kunlun Tech)",
+  "category": "Frontier labs (China)",
+  "website": "skywork.ai",
+  "github": [
+   "SkyworkAI"
+  ]
+ },
+ {
+  "id": "modelbest-minicpm",
+  "name": "ModelBest (MiniCPM)",
+  "category": "Frontier labs (China)",
+  "website": "modelbest.cn",
+  "github": [
+   "OpenBMB"
+  ]
+ },
+ {
+  "id": "iflytek-spark",
+  "name": "iFlytek (Spark)",
+  "category": "Frontier labs (China)",
+  "website": "www.iflytek.com",
+  "github": [
+   "iflytek"
+  ]
+ },
+ {
+  "id": "sensetime-sensenova",
+  "name": "SenseTime (SenseNova)",
+  "category": "Frontier labs (China)",
+  "website": "sensetime.com",
+  "github": [
+   "OpenSenseNova"
+  ]
+ },
+ {
+  "id": "kuaishou-kwai-kolors",
+  "name": "Kuaishou (Kwai, Kolors)",
+  "category": "Frontier labs (China)",
+  "website": "kuaishou.com",
+  "github": [
+   "Kwai-Kolors"
+  ]
+ },
+ {
+  "id": "manus",
+  "name": "Manus",
+  "category": "Frontier labs (China)",
+  "website": "manus.im",
+  "github": []
+ },
+ {
+  "id": "sakana-ai",
+  "name": "Sakana AI",
+  "category": "Frontier labs (Rest of world)",
+  "website": "sakana.ai",
+  "github": [
+   "SakanaAI"
+  ]
+ },
+ {
+  "id": "aleph-alpha",
+  "name": "Aleph Alpha",
+  "category": "Frontier labs (Rest of world)",
+  "website": "aleph-alpha.com",
+  "github": [
+   "Aleph-Alpha"
+  ]
+ },
+ {
+  "id": "g42-core42",
+  "name": "G42 / Core42",
+  "category": "Frontier labs (Rest of world)",
+  "website": "g42.ai",
+  "github": []
+ },
+ {
+  "id": "tii-falcon",
+  "name": "TII (Falcon)",
+  "category": "Frontier labs (Rest of world)",
+  "website": "tii.ae",
+  "github": [
+   "tiiuae"
+  ]
+ },
+ {
+  "id": "sarvam-ai",
+  "name": "Sarvam AI",
+  "category": "Frontier labs (Rest of world)",
+  "website": "sarvam.ai",
+  "github": [
+   "sarvamai"
+  ]
+ },
+ {
+  "id": "krutrim",
+  "name": "Krutrim",
+  "category": "Frontier labs (Rest of world)",
+  "website": "olakrutrim.com",
+  "github": [
+   "ola-krutrim"
+  ]
+ },
+ {
+  "id": "naver-hyperclova",
+  "name": "Naver (HyperCLOVA)",
+  "category": "Frontier labs (Rest of world)",
+  "website": "clova.ai",
+  "github": [
+   "naver",
+   "naver-ai"
+  ]
+ },
+ {
+  "id": "lg-ai-research-exaone",
+  "name": "LG AI Research (Exaone)",
+  "category": "Frontier labs (Rest of world)",
+  "website": "lgresearch.ai",
+  "github": [
+   "LG-AI-EXAONE"
+  ]
+ },
+ {
+  "id": "upstage-solar",
+  "name": "Upstage (Solar)",
+  "category": "Frontier labs (Rest of world)",
+  "website": "upstage.ai",
+  "github": [
+   "UpstageAI"
+  ]
+ },
+ {
+  "id": "deepl",
+  "name": "DeepL",
+  "category": "Frontier labs (Rest of world)",
+  "website": "deepl.com",
+  "github": []
+ },
+ {
+  "id": "helsing",
+  "name": "Helsing",
+  "category": "Frontier labs (Rest of world)",
+  "website": "helsing.ai",
+  "github": []
+ },
+ {
+  "id": "h-company",
+  "name": "H Company",
+  "category": "Frontier labs (Rest of world)",
+  "website": "hcompany.ai",
+  "github": []
+ },
+ {
+  "id": "kyutai",
+  "name": "Kyutai",
+  "category": "Frontier labs (Rest of world)",
+  "website": "kyutai.org",
+  "github": [
+   "kyutai-labs"
+  ]
+ },
+ {
+  "id": "preferred-networks",
+  "name": "Preferred Networks",
+  "category": "Frontier labs (Rest of world)",
+  "website": "preferred.jp",
+  "github": [
+   "pfnet"
+  ]
+ },
+ {
+  "id": "kakao",
+  "name": "Kakao",
+  "category": "Frontier labs (Rest of world)",
+  "website": "kakaocorp.com",
+  "github": [
+   "kakao"
+  ]
+ },
+ {
+  "id": "humain",
+  "name": "Humain",
+  "category": "Frontier labs (Rest of world)",
+  "website": "humain.com",
+  "github": []
+ },
+ {
+  "id": "yandex-yandexgpt",
+  "name": "Yandex (YandexGPT)",
+  "category": "Russia",
+  "website": "yandex.com",
+  "github": [
+   "yandex"
+  ]
+ },
+ {
+  "id": "sber-gigachat-kandinsky",
+  "name": "Sber (GigaChat, Kandinsky)",
+  "category": "Russia",
+  "website": "sber.ru",
+  "github": [
+   "ai-forever"
+  ]
+ },
+ {
+  "id": "t-bank-t-pro-site-may-block-non-russian-visitors",
+  "name": "T-Bank (T-Pro; site may block non-Russian visitors)",
+  "category": "Russia",
+  "website": "tbank.ru",
+  "github": [
+   "Tinkoff"
+  ]
+ },
+ {
+  "id": "vk",
+  "name": "VK",
+  "category": "Russia",
+  "website": "vk.company",
+  "github": [
+   "VKCOM"
+  ]
+ },
+ {
+  "id": "kaspersky",
+  "name": "Kaspersky",
+  "category": "Russia",
+  "website": "kaspersky.com",
+  "github": [
+   "KasperskyLab"
+  ]
+ },
+ {
+  "id": "mts-ai",
+  "name": "MTS AI",
+  "category": "Russia",
+  "website": "mts.ai",
+  "github": []
+ },
+ {
+  "id": "alphabet-google",
+  "name": "Alphabet / Google",
+  "category": "Big Tech",
+  "website": "google.com",
+  "github": [
+   "google"
+  ]
+ },
+ {
+  "id": "microsoft",
+  "name": "Microsoft",
+  "category": "Big Tech",
+  "website": "microsoft.com",
+  "github": [
+   "microsoft"
+  ]
+ },
+ {
+  "id": "apple",
+  "name": "Apple",
+  "category": "Big Tech",
+  "website": "apple.com",
+  "github": [
+   "apple"
+  ]
+ },
+ {
+  "id": "amazon-aws",
+  "name": "Amazon / AWS",
+  "category": "Big Tech",
+  "website": "aws.amazon.com",
+  "github": [
+   "aws",
+   "amzn"
+  ]
+ },
+ {
+  "id": "meta",
+  "name": "Meta",
+  "category": "Big Tech",
+  "website": "meta.com",
+  "github": [
+   "facebookresearch"
+  ]
+ },
+ {
+  "id": "nvidia",
+  "name": "Nvidia",
+  "category": "Big Tech",
+  "website": "nvidia.com",
+  "github": [
+   "NVIDIA"
+  ]
+ },
+ {
+  "id": "tesla",
+  "name": "Tesla",
+  "category": "Big Tech",
+  "website": "tesla.com",
+  "github": [
+   "teslamotors"
+  ]
+ },
+ {
+  "id": "samsung",
+  "name": "Samsung",
+  "category": "Big Tech",
+  "website": "samsung.com",
+  "github": [
+   "Samsung"
+  ]
+ },
+ {
+  "id": "ibm",
+  "name": "IBM",
+  "category": "Big Tech",
+  "website": "ibm.com",
+  "github": [
+   "IBM"
+  ]
+ },
+ {
+  "id": "oracle",
+  "name": "Oracle",
+  "category": "Big Tech",
+  "website": "oracle.com",
+  "github": [
+   "oracle"
+  ]
+ },
+ {
+  "id": "salesforce",
+  "name": "Salesforce",
+  "category": "Big Tech",
+  "website": "salesforce.com",
+  "github": [
+   "salesforce"
+  ]
+ },
+ {
+  "id": "adobe",
+  "name": "Adobe",
+  "category": "Big Tech",
+  "website": "adobe.com",
+  "github": [
+   "adobe"
+  ]
+ },
+ {
+  "id": "tencent",
+  "name": "Tencent",
+  "category": "Big Tech",
+  "website": "www.tencent.com",
+  "github": [
+   "Tencent"
+  ]
+ },
+ {
+  "id": "alibaba",
+  "name": "Alibaba",
+  "category": "Big Tech",
+  "website": "alibabagroup.com",
+  "github": [
+   "alibaba"
+  ]
+ },
+ {
+  "id": "bytedance",
+  "name": "ByteDance",
+  "category": "Big Tech",
+  "website": "www.bytedance.com",
+  "github": [
+   "bytedance"
+  ]
+ },
+ {
+  "id": "baidu",
+  "name": "Baidu",
+  "category": "Big Tech",
+  "website": "baidu.com",
+  "github": [
+   "baidu"
+  ]
+ },
+ {
+  "id": "huawei",
+  "name": "Huawei",
+  "category": "Big Tech",
+  "website": "huawei.com",
+  "github": [
+   "huawei"
+  ]
+ },
+ {
+  "id": "softbank",
+  "name": "SoftBank",
+  "category": "Big Tech",
+  "website": "group.softbank",
+  "github": []
+ },
+ {
+  "id": "amd",
+  "name": "AMD",
+  "category": "Chips & hardware",
+  "website": "amd.com",
+  "github": [
+   "amd",
+   "ROCm"
+  ]
+ },
+ {
+  "id": "intel",
+  "name": "Intel",
+  "category": "Chips & hardware",
+  "website": "intel.com",
+  "github": [
+   "intel"
+  ]
+ },
+ {
+  "id": "tsmc",
+  "name": "TSMC",
+  "category": "Chips & hardware",
+  "website": "tsmc.com",
+  "github": []
+ },
+ {
+  "id": "asml",
+  "name": "ASML",
+  "category": "Chips & hardware",
+  "website": "asml.com",
+  "github": []
+ },
+ {
+  "id": "broadcom",
+  "name": "Broadcom",
+  "category": "Chips & hardware",
+  "website": "broadcom.com",
+  "github": [
+   "Broadcom"
+  ]
+ },
+ {
+  "id": "marvell",
+  "name": "Marvell",
+  "category": "Chips & hardware",
+  "website": "marvell.com",
+  "github": []
+ },
+ {
+  "id": "arm",
+  "name": "Arm",
+  "category": "Chips & hardware",
+  "website": "arm.com",
+  "github": [
+   "ARM-software"
+  ]
+ },
+ {
+  "id": "qualcomm",
+  "name": "Qualcomm",
+  "category": "Chips & hardware",
+  "website": "qualcomm.com",
+  "github": [
+   "quic"
+  ]
+ },
+ {
+  "id": "sk-hynix",
+  "name": "SK Hynix",
+  "category": "Chips & hardware",
+  "website": "skhynix.com",
+  "github": [
+   "skhynix"
+  ]
+ },
+ {
+  "id": "micron",
+  "name": "Micron",
+  "category": "Chips & hardware",
+  "website": "micron.com",
+  "github": []
+ },
+ {
+  "id": "groq-chips-not-grok",
+  "name": "Groq (chips, not Grok)",
+  "category": "Chips & hardware",
+  "website": "groq.com",
+  "github": [
+   "groq"
+  ]
+ },
+ {
+  "id": "cerebras",
+  "name": "Cerebras",
+  "category": "Chips & hardware",
+  "website": "cerebras.ai",
+  "github": [
+   "Cerebras"
+  ]
+ },
+ {
+  "id": "sambanova",
+  "name": "SambaNova",
+  "category": "Chips & hardware",
+  "website": "sambanova.ai",
+  "github": [
+   "sambanova"
+  ]
+ },
+ {
+  "id": "tenstorrent",
+  "name": "Tenstorrent",
+  "category": "Chips & hardware",
+  "website": "tenstorrent.com",
+  "github": [
+   "tenstorrent"
+  ]
+ },
+ {
+  "id": "etched",
+  "name": "Etched",
+  "category": "Chips & hardware",
+  "website": "etched.com",
+  "github": [
+   "etched-ai"
+  ]
+ },
+ {
+  "id": "d-matrix",
+  "name": "d-Matrix",
+  "category": "Chips & hardware",
+  "website": "d-matrix.ai",
+  "github": [
+   "d-matrix-ai"
+  ]
+ },
+ {
+  "id": "graphcore",
+  "name": "Graphcore",
+  "category": "Chips & hardware",
+  "website": "graphcore.ai",
+  "github": [
+   "graphcore"
+  ]
+ },
+ {
+  "id": "lightmatter",
+  "name": "Lightmatter",
+  "category": "Chips & hardware",
+  "website": "lightmatter.co",
+  "github": [
+   "Lightmatter"
+  ]
+ },
+ {
+  "id": "ayar-labs",
+  "name": "Ayar Labs",
+  "category": "Chips & hardware",
+  "website": "ayarlabs.com",
+  "github": []
+ },
+ {
+  "id": "cambricon",
+  "name": "Cambricon",
+  "category": "Chips & hardware",
+  "website": "cambricon.com",
+  "github": [
+   "Cambricon"
+  ]
+ },
+ {
+  "id": "smic",
+  "name": "SMIC",
+  "category": "Chips & hardware",
+  "website": "smics.com",
+  "github": []
+ },
+ {
+  "id": "synopsys",
+  "name": "Synopsys",
+  "category": "Chips & hardware",
+  "website": "synopsys.com",
+  "github": []
+ },
+ {
+  "id": "cadence",
+  "name": "Cadence",
+  "category": "Chips & hardware",
+  "website": "cadence.com",
+  "github": []
+ },
+ {
+  "id": "applied-materials",
+  "name": "Applied Materials",
+  "category": "Chips & hardware",
+  "website": "appliedmaterials.com",
+  "github": []
+ },
+ {
+  "id": "lam-research",
+  "name": "Lam Research",
+  "category": "Chips & hardware",
+  "website": "lamresearch.com",
+  "github": []
+ },
+ {
+  "id": "kla",
+  "name": "KLA",
+  "category": "Chips & hardware",
+  "website": "kla.com",
+  "github": []
+ },
+ {
+  "id": "moore-threads",
+  "name": "Moore Threads",
+  "category": "Chips & hardware",
+  "website": "mthreads.com",
+  "github": [
+   "MooreThreads"
+  ]
+ },
+ {
+  "id": "biren-technology",
+  "name": "Biren Technology",
+  "category": "Chips & hardware",
+  "website": "www.birentech.com",
+  "github": []
+ },
+ {
+  "id": "metax",
+  "name": "MetaX",
+  "category": "Chips & hardware",
+  "website": "metax-tech.com",
+  "github": []
+ },
+ {
+  "id": "microsoft-azure",
+  "name": "Microsoft Azure",
+  "category": "Cloud & compute",
+  "website": "azure.microsoft.com",
+  "github": [
+   "Azure"
+  ]
+ },
+ {
+  "id": "google-cloud",
+  "name": "Google Cloud",
+  "category": "Cloud & compute",
+  "website": "cloud.google.com",
+  "github": [
+   "GoogleCloudPlatform"
+  ]
+ },
+ {
+  "id": "oracle-cloud",
+  "name": "Oracle Cloud",
+  "category": "Cloud & compute",
+  "website": "oracle.com/cloud",
+  "github": [
+   "oracle"
+  ]
+ },
+ {
+  "id": "coreweave",
+  "name": "CoreWeave",
+  "category": "Cloud & compute",
+  "website": "coreweave.com",
+  "github": [
+   "coreweave"
+  ]
+ },
+ {
+  "id": "lambda",
+  "name": "Lambda",
+  "category": "Cloud & compute",
+  "website": "lambda.ai",
+  "github": [
+   "lambdal"
+  ]
+ },
+ {
+  "id": "nebius",
+  "name": "Nebius",
+  "category": "Cloud & compute",
+  "website": "nebius.com",
+  "github": [
+   "nebius"
+  ]
+ },
+ {
+  "id": "crusoe",
+  "name": "Crusoe",
+  "category": "Cloud & compute",
+  "website": "crusoe.ai",
+  "github": [
+   "crusoecloud"
+  ]
+ },
+ {
+  "id": "runpod",
+  "name": "RunPod",
+  "category": "Cloud & compute",
+  "website": "runpod.io",
+  "github": [
+   "runpod"
+  ]
+ },
+ {
+  "id": "vast-ai",
+  "name": "Vast.ai",
+  "category": "Cloud & compute",
+  "website": "vast.ai",
+  "github": [
+   "vast-ai"
+  ]
+ },
+ {
+  "id": "together-ai",
+  "name": "Together AI",
+  "category": "Cloud & compute",
+  "website": "together.ai",
+  "github": [
+   "togethercomputer"
+  ]
+ },
+ {
+  "id": "fireworks-ai",
+  "name": "Fireworks AI",
+  "category": "Cloud & compute",
+  "website": "fireworks.ai",
+  "github": [
+   "fw-ai"
+  ]
+ },
+ {
+  "id": "baseten",
+  "name": "Baseten",
+  "category": "Cloud & compute",
+  "website": "baseten.co",
+  "github": [
+   "basetenlabs"
+  ]
+ },
+ {
+  "id": "modal",
+  "name": "Modal",
+  "category": "Cloud & compute",
+  "website": "modal.com",
+  "github": [
+   "modal-labs"
+  ]
+ },
+ {
+  "id": "replicate",
+  "name": "Replicate",
+  "category": "Cloud & compute",
+  "website": "replicate.com",
+  "github": [
+   "replicate"
+  ]
+ },
+ {
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "category": "Cloud & compute",
+  "website": "openrouter.ai",
+  "github": [
+   "OpenRouterTeam"
+  ]
+ },
+ {
+  "id": "cloudflare",
+  "name": "Cloudflare",
+  "category": "Cloud & compute",
+  "website": "cloudflare.com",
+  "github": [
+   "cloudflare"
+  ]
+ },
+ {
+  "id": "vercel-v0",
+  "name": "Vercel (v0)",
+  "category": "Cloud & compute",
+  "website": "vercel.com",
+  "github": [
+   "vercel"
+  ]
+ },
+ {
+  "id": "supermicro",
+  "name": "Supermicro",
+  "category": "Cloud & compute",
+  "website": "supermicro.com",
+  "github": [
+   "supermicro"
+  ]
+ },
+ {
+  "id": "dell",
+  "name": "Dell",
+  "category": "Cloud & compute",
+  "website": "dell.com",
+  "github": [
+   "dell"
+  ]
+ },
+ {
+  "id": "hpe",
+  "name": "HPE",
+  "category": "Cloud & compute",
+  "website": "hpe.com",
+  "github": [
+   "HewlettPackard"
+  ]
+ },
+ {
+  "id": "arista",
+  "name": "Arista",
+  "category": "Cloud & compute",
+  "website": "arista.com",
+  "github": [
+   "aristanetworks"
+  ]
+ },
+ {
+  "id": "vertiv",
+  "name": "Vertiv",
+  "category": "Cloud & compute",
+  "website": "vertiv.com",
+  "github": []
+ },
+ {
+  "id": "equinix",
+  "name": "Equinix",
+  "category": "Cloud & compute",
+  "website": "equinix.com",
+  "github": [
+   "equinix"
+  ]
+ },
+ {
+  "id": "hugging-face",
+  "name": "Hugging Face",
+  "category": "Open source & dev",
+  "website": "huggingface.co",
+  "github": [
+   "huggingface"
+  ]
+ },
+ {
+  "id": "github",
+  "name": "GitHub",
+  "category": "Open source & dev",
+  "website": "github.com",
+  "github": [
+   "github"
+  ]
+ },
+ {
+  "id": "meta-llama",
+  "name": "Meta Llama",
+  "category": "Open source & dev",
+  "website": "llama.com",
+  "github": [
+   "meta-llama"
+  ]
+ },
+ {
+  "id": "ai2-allen-institute-for-ai",
+  "name": "Ai2 (Allen Institute for AI)",
+  "category": "Open source & dev",
+  "website": "allenai.org",
+  "github": [
+   "allenai"
+  ]
+ },
+ {
+  "id": "eleutherai",
+  "name": "EleutherAI",
+  "category": "Open source & dev",
+  "website": "eleuther.ai",
+  "github": [
+   "EleutherAI"
+  ]
+ },
+ {
+  "id": "nous-research",
+  "name": "Nous Research",
+  "category": "Open source & dev",
+  "website": "nousresearch.com",
+  "github": [
+   "NousResearch"
+  ]
+ },
+ {
+  "id": "laion",
+  "name": "LAION",
+  "category": "Open source & dev",
+  "website": "laion.ai",
+  "github": [
+   "LAION-AI"
+  ]
+ },
+ {
+  "id": "prime-intellect",
+  "name": "Prime Intellect",
+  "category": "Open source & dev",
+  "website": "primeintellect.ai",
+  "github": [
+   "PrimeIntellect-ai"
+  ]
+ },
+ {
+  "id": "stability-ai",
+  "name": "Stability AI",
+  "category": "Open source & dev",
+  "website": "stability.ai",
+  "github": [
+   "Stability-AI"
+  ]
+ },
+ {
+  "id": "black-forest-labs-flux",
+  "name": "Black Forest Labs (Flux)",
+  "category": "Open source & dev",
+  "website": "bfl.ai",
+  "github": [
+   "black-forest-labs"
+  ]
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "category": "Open source & dev",
+  "website": "ollama.com",
+  "github": [
+   "ollama"
+  ]
+ },
+ {
+  "id": "lm-studio",
+  "name": "LM Studio",
+  "category": "Open source & dev",
+  "website": "lmstudio.ai",
+  "github": [
+   "lmstudio-ai"
+  ]
+ },
+ {
+  "id": "ggml-llama-cpp",
+  "name": "ggml / llama.cpp",
+  "category": "Open source & dev",
+  "website": "ggml.ai",
+  "github": [
+   "ggml-org"
+  ]
+ },
+ {
+  "id": "vllm",
+  "name": "vLLM",
+  "category": "Open source & dev",
+  "website": "vllm.ai",
+  "github": [
+   "vllm-project"
+  ]
+ },
+ {
+  "id": "unsloth",
+  "name": "Unsloth",
+  "category": "Open source & dev",
+  "website": "unsloth.ai",
+  "github": [
+   "unslothai"
+  ]
+ },
+ {
+  "id": "pytorch-foundation",
+  "name": "PyTorch Foundation",
+  "category": "Open source & dev",
+  "website": "pytorch.org",
+  "github": [
+   "pytorch"
+  ]
+ },
+ {
+  "id": "linux-foundation",
+  "name": "Linux Foundation",
+  "category": "Open source & dev",
+  "website": "linuxfoundation.org",
+  "github": [
+   "linuxfoundation"
+  ]
+ },
+ {
+  "id": "apache-software-foundation",
+  "name": "Apache Software Foundation",
+  "category": "Open source & dev",
+  "website": "apache.org",
+  "github": [
+   "apache"
+  ]
+ },
+ {
+  "id": "mozilla-ai",
+  "name": "Mozilla.ai",
+  "category": "Open source & dev",
+  "website": "mozilla.ai",
+  "github": [
+   "mozilla-ai"
+  ]
+ },
+ {
+  "id": "red-hat",
+  "name": "Red Hat",
+  "category": "Open source & dev",
+  "website": "redhat.com",
+  "github": [
+   "RedHatOfficial"
+  ]
+ },
+ {
+  "id": "canonical-ubuntu",
+  "name": "Canonical (Ubuntu)",
+  "category": "Open source & dev",
+  "website": "canonical.com",
+  "github": [
+   "canonical"
+  ]
+ },
+ {
+  "id": "docker",
+  "name": "Docker",
+  "category": "Open source & dev",
+  "website": "docker.com",
+  "github": [
+   "docker"
+  ]
+ },
+ {
+  "id": "databricks",
+  "name": "Databricks",
+  "category": "Open source & dev",
+  "website": "databricks.com",
+  "github": [
+   "databricks"
+  ]
+ },
+ {
+  "id": "anyscale-ray",
+  "name": "Anyscale (Ray)",
+  "category": "Open source & dev",
+  "website": "anyscale.com",
+  "github": [
+   "ray-project",
+   "anyscale"
+  ]
+ },
+ {
+  "id": "langchain",
+  "name": "LangChain",
+  "category": "Open source & dev",
+  "website": "langchain.com",
+  "github": [
+   "langchain-ai"
+  ]
+ },
+ {
+  "id": "llamaindex",
+  "name": "LlamaIndex",
+  "category": "Open source & dev",
+  "website": "llamaindex.ai",
+  "github": [
+   "run-llama"
+  ]
+ },
+ {
+  "id": "crewai",
+  "name": "CrewAI",
+  "category": "Open source & dev",
+  "website": "crewai.com",
+  "github": [
+   "crewAIInc"
+  ]
+ },
+ {
+  "id": "weights-biases",
+  "name": "Weights & Biases",
+  "category": "Open source & dev",
+  "website": "wandb.ai",
+  "github": [
+   "wandb"
+  ]
+ },
+ {
+  "id": "modelscope",
+  "name": "ModelScope",
+  "category": "Open source & dev",
+  "website": "modelscope.cn",
+  "github": [
+   "modelscope"
+  ]
+ },
+ {
+  "id": "jetbrains-kotlin",
+  "name": "JetBrains (Kotlin)",
+  "category": "Open source & dev",
+  "website": "jetbrains.com",
+  "github": [
+   "JetBrains",
+   "Kotlin"
+  ]
+ },
+ {
+  "id": "clickhouse",
+  "name": "ClickHouse",
+  "category": "Open source & dev",
+  "website": "clickhouse.com",
+  "github": [
+   "ClickHouse"
+  ]
+ },
+ {
+  "id": "jan",
+  "name": "Jan",
+  "category": "Open source & dev",
+  "website": "jan.ai",
+  "github": [
+   "janhq"
+  ]
+ },
+ {
+  "id": "open-webui",
+  "name": "Open WebUI",
+  "category": "Open source & dev",
+  "website": "openwebui.com",
+  "github": [
+   "open-webui"
+  ]
+ },
+ {
+  "id": "litellm-berriai",
+  "name": "LiteLLM (BerriAI)",
+  "category": "Open source & dev",
+  "website": "litellm.ai",
+  "github": [
+   "BerriAI"
+  ]
+ },
+ {
+  "id": "dify-langgenius",
+  "name": "Dify (LangGenius)",
+  "category": "Open source & dev",
+  "website": "dify.ai",
+  "github": [
+   "langgenius"
+  ]
+ },
+ {
+  "id": "n8n",
+  "name": "n8n",
+  "category": "Open source & dev",
+  "website": "n8n.io",
+  "github": [
+   "n8n-io"
+  ]
+ },
+ {
+  "id": "cursor-anysphere",
+  "name": "Cursor (Anysphere)",
+  "category": "AI apps & agents",
+  "website": "cursor.com",
+  "github": [
+   "cursor"
+  ]
+ },
+ {
+  "id": "cognition-devin",
+  "name": "Cognition (Devin)",
+  "category": "AI apps & agents",
+  "website": "cognition.ai",
+  "github": [
+   "CognitionAI"
+  ]
+ },
+ {
+  "id": "windsurf",
+  "name": "Windsurf",
+  "category": "AI apps & agents",
+  "website": "windsurf.com",
+  "github": [
+   "Exafunction"
+  ]
+ },
+ {
+  "id": "replit",
+  "name": "Replit",
+  "category": "AI apps & agents",
+  "website": "replit.com",
+  "github": [
+   "replit"
+  ]
+ },
+ {
+  "id": "lovable",
+  "name": "Lovable",
+  "category": "AI apps & agents",
+  "website": "lovable.dev",
+  "github": [
+   "lovablelabs"
+  ]
+ },
+ {
+  "id": "bolt-new-stackblitz",
+  "name": "Bolt.new (StackBlitz)",
+  "category": "AI apps & agents",
+  "website": "bolt.new",
+  "github": [
+   "stackblitz"
+  ]
+ },
+ {
+  "id": "poolside",
+  "name": "Poolside",
+  "category": "AI apps & agents",
+  "website": "poolside.ai",
+  "github": [
+   "poolsideai"
+  ]
+ },
+ {
+  "id": "augment-code",
+  "name": "Augment Code",
+  "category": "AI apps & agents",
+  "website": "augmentcode.com",
+  "github": [
+   "augmentcode"
+  ]
+ },
+ {
+  "id": "factory",
+  "name": "Factory",
+  "category": "AI apps & agents",
+  "website": "factory.ai",
+  "github": [
+   "Factory-AI"
+  ]
+ },
+ {
+  "id": "sourcegraph",
+  "name": "Sourcegraph",
+  "category": "AI apps & agents",
+  "website": "sourcegraph.com",
+  "github": [
+   "sourcegraph"
+  ]
+ },
+ {
+  "id": "perplexity",
+  "name": "Perplexity",
+  "category": "AI apps & agents",
+  "website": "perplexity.ai",
+  "github": [
+   "perplexityai"
+  ]
+ },
+ {
+  "id": "character-ai",
+  "name": "Character.AI",
+  "category": "AI apps & agents",
+  "website": "character.ai",
+  "github": [
+   "character-ai"
+  ]
+ },
+ {
+  "id": "you-com",
+  "name": "You.com",
+  "category": "AI apps & agents",
+  "website": "you.com",
+  "github": []
+ },
+ {
+  "id": "midjourney",
+  "name": "Midjourney",
+  "category": "AI apps & agents",
+  "website": "midjourney.com",
+  "github": [
+   "midjourney"
+  ]
+ },
+ {
+  "id": "runway",
+  "name": "Runway",
+  "category": "AI apps & agents",
+  "website": "runwayml.com",
+  "github": [
+   "runwayml"
+  ]
+ },
+ {
+  "id": "pika",
+  "name": "Pika",
+  "category": "AI apps & agents",
+  "website": "pika.art",
+  "github": [
+   "Pika-Labs"
+  ]
+ },
+ {
+  "id": "luma-ai",
+  "name": "Luma AI",
+  "category": "AI apps & agents",
+  "website": "lumalabs.ai",
+  "github": [
+   "lumalabs"
+  ]
+ },
+ {
+  "id": "kling-ai-kuaishou",
+  "name": "Kling AI (Kuaishou)",
+  "category": "AI apps & agents",
+  "website": "klingai.com",
+  "github": []
+ },
+ {
+  "id": "higgsfield",
+  "name": "Higgsfield",
+  "category": "AI apps & agents",
+  "website": "higgsfield.ai",
+  "github": [
+   "higgsfield-ai"
+  ]
+ },
+ {
+  "id": "elevenlabs",
+  "name": "ElevenLabs",
+  "category": "AI apps & agents",
+  "website": "elevenlabs.io",
+  "github": [
+   "elevenlabs"
+  ]
+ },
+ {
+  "id": "suno",
+  "name": "Suno",
+  "category": "AI apps & agents",
+  "website": "suno.com",
+  "github": [
+   "suno-ai"
+  ]
+ },
+ {
+  "id": "udio",
+  "name": "Udio",
+  "category": "AI apps & agents",
+  "website": "udio.com",
+  "github": []
+ },
+ {
+  "id": "synthesia",
+  "name": "Synthesia",
+  "category": "AI apps & agents",
+  "website": "synthesia.io",
+  "github": []
+ },
+ {
+  "id": "heygen",
+  "name": "HeyGen",
+  "category": "AI apps & agents",
+  "website": "heygen.com",
+  "github": [
+   "heygen-com"
+  ]
+ },
+ {
+  "id": "harvey",
+  "name": "Harvey",
+  "category": "AI apps & agents",
+  "website": "harvey.ai",
+  "github": [
+   "harveyai"
+  ]
+ },
+ {
+  "id": "glean",
+  "name": "Glean",
+  "category": "AI apps & agents",
+  "website": "glean.com",
+  "github": [
+   "gleanwork"
+  ]
+ },
+ {
+  "id": "sierra",
+  "name": "Sierra",
+  "category": "AI apps & agents",
+  "website": "sierra.ai",
+  "github": [
+   "sierra-research"
+  ]
+ },
+ {
+  "id": "decagon",
+  "name": "Decagon",
+  "category": "AI apps & agents",
+  "website": "decagon.ai",
+  "github": []
+ },
+ {
+  "id": "writer",
+  "name": "Writer",
+  "category": "AI apps & agents",
+  "website": "writer.com",
+  "github": [
+   "writer"
+  ]
+ },
+ {
+  "id": "hebbia",
+  "name": "Hebbia",
+  "category": "AI apps & agents",
+  "website": "hebbia.ai",
+  "github": [
+   "hebbia"
+  ]
+ },
+ {
+  "id": "notion",
+  "name": "Notion",
+  "category": "AI apps & agents",
+  "website": "notion.com",
+  "github": [
+   "makenotion"
+  ]
+ },
+ {
+  "id": "figma",
+  "name": "Figma",
+  "category": "AI apps & agents",
+  "website": "figma.com",
+  "github": [
+   "figma"
+  ]
+ },
+ {
+  "id": "canva",
+  "name": "Canva",
+  "category": "AI apps & agents",
+  "website": "canva.com",
+  "github": [
+   "canva"
+  ]
+ },
+ {
+  "id": "opencode",
+  "name": "OpenCode",
+  "category": "AI apps & agents",
+  "website": "opencode.ai",
+  "github": [
+   "anomalyco"
+  ]
+ },
+ {
+  "id": "cline",
+  "name": "Cline",
+  "category": "AI apps & agents",
+  "website": "cline.bot",
+  "github": [
+   "cline"
+  ]
+ },
+ {
+  "id": "roo-code-roomote",
+  "name": "Roo Code (Roomote)",
+  "category": "AI apps & agents",
+  "website": "roomote.dev",
+  "github": [
+   "RooCodeInc"
+  ]
+ },
+ {
+  "id": "kilo-code",
+  "name": "Kilo Code",
+  "category": "AI apps & agents",
+  "website": "kilo.ai",
+  "github": [
+   "Kilo-Org"
+  ]
+ },
+ {
+  "id": "aider",
+  "name": "Aider",
+  "category": "AI apps & agents",
+  "website": "aider.chat",
+  "github": [
+   "Aider-AI"
+  ]
+ },
+ {
+  "id": "continue",
+  "name": "Continue",
+  "category": "AI apps & agents",
+  "website": "continue.dev",
+  "github": [
+   "continuedev"
+  ]
+ },
+ {
+  "id": "zed",
+  "name": "Zed",
+  "category": "AI apps & agents",
+  "website": "zed.dev",
+  "github": [
+   "zed-industries"
+  ]
+ },
+ {
+  "id": "warp",
+  "name": "Warp",
+  "category": "AI apps & agents",
+  "website": "warp.dev",
+  "github": [
+   "warpdotdev"
+  ]
+ },
+ {
+  "id": "openhands-formerly-all-hands-ai",
+  "name": "OpenHands (formerly All Hands AI)",
+  "category": "AI apps & agents",
+  "website": "openhands.dev",
+  "github": [
+   "OpenHands",
+   "All-Hands-AI"
+  ]
+ },
+ {
+  "id": "goose-block",
+  "name": "Goose (Block)",
+  "category": "AI apps & agents",
+  "website": "block.github.io/goose",
+  "github": [
+   "block"
+  ]
+ },
+ {
+  "id": "tabnine-now-part-of-tricentis",
+  "name": "Tabnine (now part of Tricentis)",
+  "category": "AI apps & agents",
+  "website": "tabnine.com",
+  "github": [
+   "codota"
+  ]
+ },
+ {
+  "id": "qodo",
+  "name": "Qodo",
+  "category": "AI apps & agents",
+  "website": "qodo.ai",
+  "github": [
+   "qodo-ai"
+  ]
+ },
+ {
+  "id": "kiro-aws",
+  "name": "Kiro (AWS)",
+  "category": "AI apps & agents",
+  "website": "kiro.dev",
+  "github": [
+   "kirodotdev"
+  ]
+ },
+ {
+  "id": "scale-ai",
+  "name": "Scale AI",
+  "category": "Data & enterprise",
+  "website": "scale.com",
+  "github": [
+   "scaleapi"
+  ]
+ },
+ {
+  "id": "surge-ai",
+  "name": "Surge AI",
+  "category": "Data & enterprise",
+  "website": "surgehq.ai",
+  "github": []
+ },
+ {
+  "id": "mercor",
+  "name": "Mercor",
+  "category": "Data & enterprise",
+  "website": "mercor.com",
+  "github": []
+ },
+ {
+  "id": "labelbox",
+  "name": "Labelbox",
+  "category": "Data & enterprise",
+  "website": "labelbox.com",
+  "github": [
+   "Labelbox"
+  ]
+ },
+ {
+  "id": "turing",
+  "name": "Turing",
+  "category": "Data & enterprise",
+  "website": "turing.com",
+  "github": []
+ },
+ {
+  "id": "snowflake",
+  "name": "Snowflake",
+  "category": "Data & enterprise",
+  "website": "snowflake.com",
+  "github": [
+   "snowflakedb"
+  ]
+ },
+ {
+  "id": "palantir",
+  "name": "Palantir",
+  "category": "Data & enterprise",
+  "website": "palantir.com",
+  "github": [
+   "palantir"
+  ]
+ },
+ {
+  "id": "servicenow",
+  "name": "ServiceNow",
+  "category": "Data & enterprise",
+  "website": "servicenow.com",
+  "github": [
+   "ServiceNow"
+  ]
+ },
+ {
+  "id": "uipath",
+  "name": "UiPath",
+  "category": "Data & enterprise",
+  "website": "uipath.com",
+  "github": [
+   "UiPath"
+  ]
+ },
+ {
+  "id": "c3-ai",
+  "name": "C3.ai",
+  "category": "Data & enterprise",
+  "website": "c3.ai",
+  "github": []
+ },
+ {
+  "id": "pinecone",
+  "name": "Pinecone",
+  "category": "Data & enterprise",
+  "website": "pinecone.io",
+  "github": [
+   "pinecone-io"
+  ]
+ },
+ {
+  "id": "weaviate",
+  "name": "Weaviate",
+  "category": "Data & enterprise",
+  "website": "weaviate.io",
+  "github": [
+   "weaviate"
+  ]
+ },
+ {
+  "id": "qdrant",
+  "name": "Qdrant",
+  "category": "Data & enterprise",
+  "website": "qdrant.tech",
+  "github": [
+   "qdrant"
+  ]
+ },
+ {
+  "id": "chroma",
+  "name": "Chroma",
+  "category": "Data & enterprise",
+  "website": "trychroma.com",
+  "github": [
+   "chroma-core"
+  ]
+ },
+ {
+  "id": "mongodb",
+  "name": "MongoDB",
+  "category": "Data & enterprise",
+  "website": "mongodb.com",
+  "github": [
+   "mongodb"
+  ]
+ },
+ {
+  "id": "elastic",
+  "name": "Elastic",
+  "category": "Data & enterprise",
+  "website": "elastic.co",
+  "github": [
+   "elastic"
+  ]
+ },
+ {
+  "id": "figure-ai",
+  "name": "Figure AI",
+  "category": "Robotics & self-driving",
+  "website": "figure.ai",
+  "github": []
+ },
+ {
+  "id": "agility-robotics",
+  "name": "Agility Robotics",
+  "category": "Robotics & self-driving",
+  "website": "agilityrobotics.com",
+  "github": [
+   "agilityrobotics"
+  ]
+ },
+ {
+  "id": "1x",
+  "name": "1X",
+  "category": "Robotics & self-driving",
+  "website": "1x.tech",
+  "github": [
+   "1x-technologies"
+  ]
+ },
+ {
+  "id": "apptronik",
+  "name": "Apptronik",
+  "category": "Robotics & self-driving",
+  "website": "apptronik.com",
+  "github": []
+ },
+ {
+  "id": "boston-dynamics",
+  "name": "Boston Dynamics",
+  "category": "Robotics & self-driving",
+  "website": "bostondynamics.com",
+  "github": [
+   "boston-dynamics"
+  ]
+ },
+ {
+  "id": "unitree",
+  "name": "Unitree",
+  "category": "Robotics & self-driving",
+  "website": "unitree.com",
+  "github": [
+   "unitreerobotics"
+  ]
+ },
+ {
+  "id": "ubtech",
+  "name": "UBTech",
+  "category": "Robotics & self-driving",
+  "website": "ubtrobot.com",
+  "github": []
+ },
+ {
+  "id": "sanctuary-ai",
+  "name": "Sanctuary AI",
+  "category": "Robotics & self-driving",
+  "website": "sanctuary.ai",
+  "github": []
+ },
+ {
+  "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "category": "Robotics & self-driving",
+  "website": "physicalintelligence.company",
+  "github": [
+   "Physical-Intelligence"
+  ]
+ },
+ {
+  "id": "skild-ai",
+  "name": "Skild AI",
+  "category": "Robotics & self-driving",
+  "website": "skild.ai",
+  "github": [
+   "skild-ai"
+  ]
+ },
+ {
+  "id": "waymo",
+  "name": "Waymo",
+  "category": "Robotics & self-driving",
+  "website": "waymo.com",
+  "github": [
+   "waymo-research"
+  ]
+ },
+ {
+  "id": "zoox",
+  "name": "Zoox",
+  "category": "Robotics & self-driving",
+  "website": "zoox.com",
+  "github": []
+ },
+ {
+  "id": "wayve",
+  "name": "Wayve",
+  "category": "Robotics & self-driving",
+  "website": "wayve.ai",
+  "github": [
+   "wayveai"
+  ]
+ },
+ {
+  "id": "aurora",
+  "name": "Aurora",
+  "category": "Robotics & self-driving",
+  "website": "aurora.tech",
+  "github": [
+   "aurora-opensource"
+  ]
+ },
+ {
+  "id": "mobileye",
+  "name": "Mobileye",
+  "category": "Robotics & self-driving",
+  "website": "mobileye.com",
+  "github": []
+ },
+ {
+  "id": "pony-ai",
+  "name": "Pony.ai",
+  "category": "Robotics & self-driving",
+  "website": "pony.ai",
+  "github": []
+ },
+ {
+  "id": "weride",
+  "name": "WeRide",
+  "category": "Robotics & self-driving",
+  "website": "weride.ai",
+  "github": []
+ },
+ {
+  "id": "baidu-apollo",
+  "name": "Baidu Apollo",
+  "category": "Robotics & self-driving",
+  "website": "apollo.auto",
+  "github": [
+   "ApolloAuto"
+  ]
+ },
+ {
+  "id": "horizon-robotics",
+  "name": "Horizon Robotics",
+  "category": "Robotics & self-driving",
+  "website": "horizon.auto",
+  "github": [
+   "HorizonRobotics"
+  ]
+ },
+ {
+  "id": "agibot",
+  "name": "AgiBot",
+  "category": "Robotics & self-driving",
+  "website": "agibot.com",
+  "github": [
+   "AgibotTech"
+  ]
+ },
+ {
+  "id": "galbot",
+  "name": "Galbot",
+  "category": "Robotics & self-driving",
+  "website": "www.galbot.com",
+  "github": []
+ },
+ {
+  "id": "fourier",
+  "name": "Fourier",
+  "category": "Robotics & self-driving",
+  "website": "fftai.com",
+  "github": [
+   "FFTAI"
+  ]
+ },
+ {
+  "id": "xpeng",
+  "name": "XPeng",
+  "category": "Robotics & self-driving",
+  "website": "xpeng.com",
+  "github": []
+ },
+ {
+  "id": "isomorphic-labs",
+  "name": "Isomorphic Labs",
+  "category": "Science & bio AI",
+  "website": "isomorphiclabs.com",
+  "github": [
+   "isomorphiclabs"
+  ]
+ },
+ {
+  "id": "recursion",
+  "name": "Recursion",
+  "category": "Science & bio AI",
+  "website": "recursion.com",
+  "github": [
+   "recursionpharma"
+  ]
+ },
+ {
+  "id": "insilico-medicine",
+  "name": "Insilico Medicine",
+  "category": "Science & bio AI",
+  "website": "insilico.com",
+  "github": [
+   "insilicomedicine"
+  ]
+ },
+ {
+  "id": "xaira-therapeutics",
+  "name": "Xaira Therapeutics",
+  "category": "Science & bio AI",
+  "website": "xaira.com",
+  "github": []
+ },
+ {
+  "id": "generate-biomedicines",
+  "name": "Generate Biomedicines",
+  "category": "Science & bio AI",
+  "website": "generatebiomedicines.com",
+  "github": [
+   "generatebio"
+  ]
+ },
+ {
+  "id": "evolutionaryscale",
+  "name": "EvolutionaryScale",
+  "category": "Science & bio AI",
+  "website": "evolutionaryscale.ai",
+  "github": [
+   "evolutionaryscale"
+  ]
+ },
+ {
+  "id": "arc-institute",
+  "name": "Arc Institute",
+  "category": "Science & bio AI",
+  "website": "arcinstitute.org",
+  "github": [
+   "ArcInstitute"
+  ]
+ },
+ {
+  "id": "lila-sciences",
+  "name": "Lila Sciences",
+  "category": "Science & bio AI",
+  "website": "lila.ai",
+  "github": []
+ },
+ {
+  "id": "periodic-labs",
+  "name": "Periodic Labs",
+  "category": "Science & bio AI",
+  "website": "periodic.com",
+  "github": []
+ },
+ {
+  "id": "tempus-ai",
+  "name": "Tempus AI",
+  "category": "Science & bio AI",
+  "website": "tempus.com",
+  "github": []
+ },
+ {
+  "id": "ibm-quantum-qiskit",
+  "name": "IBM Quantum (Qiskit)",
+  "category": "Quantum",
+  "website": "quantum.ibm.com",
+  "github": [
+   "Qiskit"
+  ]
+ },
+ {
+  "id": "google-quantum-ai",
+  "name": "Google Quantum AI",
+  "category": "Quantum",
+  "website": "quantumai.google",
+  "github": [
+   "quantumlib"
+  ]
+ },
+ {
+  "id": "microsoft-quantum",
+  "name": "Microsoft Quantum",
+  "category": "Quantum",
+  "website": "quantum.microsoft.com",
+  "github": [
+   "microsoft"
+  ]
+ },
+ {
+  "id": "quantinuum",
+  "name": "Quantinuum",
+  "category": "Quantum",
+  "website": "quantinuum.com",
+  "github": [
+   "Quantinuum"
+  ]
+ },
+ {
+  "id": "ionq",
+  "name": "IonQ",
+  "category": "Quantum",
+  "website": "ionq.com",
+  "github": [
+   "ionq"
+  ]
+ },
+ {
+  "id": "psiquantum",
+  "name": "PsiQuantum",
+  "category": "Quantum",
+  "website": "psiquantum.com",
+  "github": []
+ },
+ {
+  "id": "rigetti",
+  "name": "Rigetti",
+  "category": "Quantum",
+  "website": "rigetti.com",
+  "github": [
+   "rigetti"
+  ]
+ },
+ {
+  "id": "d-wave",
+  "name": "D-Wave",
+  "category": "Quantum",
+  "website": "dwavequantum.com",
+  "github": [
+   "dwavesystems"
+  ]
+ },
+ {
+  "id": "quera",
+  "name": "QuEra",
+  "category": "Quantum",
+  "website": "quera.com",
+  "github": [
+   "QuEraComputing"
+  ]
+ },
+ {
+  "id": "pasqal",
+  "name": "Pasqal",
+  "category": "Quantum",
+  "website": "pasqal.com",
+  "github": [
+   "pasqal-io"
+  ]
+ },
+ {
+  "id": "xanadu-pennylane",
+  "name": "Xanadu (PennyLane)",
+  "category": "Quantum",
+  "website": "xanadu.ai",
+  "github": [
+   "XanaduAI",
+   "PennyLaneAI"
+  ]
+ },
+ {
+  "id": "atom-computing",
+  "name": "Atom Computing",
+  "category": "Quantum",
+  "website": "atom-computing.com",
+  "github": [
+   "atom-computing"
+  ]
+ },
+ {
+  "id": "neuralink",
+  "name": "Neuralink",
+  "category": "Brain-computer interfaces",
+  "website": "neuralink.com",
+  "github": [
+   "neuralink"
+  ]
+ },
+ {
+  "id": "synchron",
+  "name": "Synchron",
+  "category": "Brain-computer interfaces",
+  "website": "synchron.com",
+  "github": []
+ },
+ {
+  "id": "precision-neuroscience",
+  "name": "Precision Neuroscience",
+  "category": "Brain-computer interfaces",
+  "website": "precisionneuro.io",
+  "github": []
+ },
+ {
+  "id": "blackrock-neurotech",
+  "name": "Blackrock Neurotech",
+  "category": "Brain-computer interfaces",
+  "website": "blackrockneurotech.com",
+  "github": []
+ },
+ {
+  "id": "merge-labs",
+  "name": "Merge Labs",
+  "category": "Brain-computer interfaces",
+  "website": "merge.io",
+  "github": []
+ },
+ {
+  "id": "spacex",
+  "name": "SpaceX",
+  "category": "Space",
+  "website": "spacex.com",
+  "github": []
+ },
+ {
+  "id": "starlink",
+  "name": "Starlink",
+  "category": "Space",
+  "website": "starlink.com",
+  "github": []
+ },
+ {
+  "id": "blue-origin",
+  "name": "Blue Origin",
+  "category": "Space",
+  "website": "blueorigin.com",
+  "github": []
+ },
+ {
+  "id": "rocket-lab",
+  "name": "Rocket Lab",
+  "category": "Space",
+  "website": "rocketlabcorp.com",
+  "github": []
+ },
+ {
+  "id": "helion",
+  "name": "Helion",
+  "category": "Energy",
+  "website": "helionenergy.com",
+  "github": []
+ },
+ {
+  "id": "commonwealth-fusion-systems",
+  "name": "Commonwealth Fusion Systems",
+  "category": "Energy",
+  "website": "cfs.energy",
+  "github": []
+ },
+ {
+  "id": "tae-technologies",
+  "name": "TAE Technologies",
+  "category": "Energy",
+  "website": "tae.com",
+  "github": []
+ },
+ {
+  "id": "oklo",
+  "name": "Oklo",
+  "category": "Energy",
+  "website": "oklo.com",
+  "github": []
+ },
+ {
+  "id": "terrapower",
+  "name": "TerraPower",
+  "category": "Energy",
+  "website": "terrapower.com",
+  "github": []
+ },
+ {
+  "id": "kairos-power",
+  "name": "Kairos Power",
+  "category": "Energy",
+  "website": "kairospower.com",
+  "github": []
+ },
+ {
+  "id": "x-energy",
+  "name": "X-energy",
+  "category": "Energy",
+  "website": "x-energy.com",
+  "github": []
+ },
+ {
+  "id": "softbank-vision-fund",
+  "name": "SoftBank Vision Fund",
+  "category": "Investors",
+  "website": "visionfund.com",
+  "github": []
+ },
+ {
+  "id": "andreessen-horowitz-a16z",
+  "name": "Andreessen Horowitz (a16z)",
+  "category": "Investors",
+  "website": "a16z.com",
+  "github": [
+   "a16z"
+  ]
+ },
+ {
+  "id": "sequoia-capital",
+  "name": "Sequoia Capital",
+  "category": "Investors",
+  "website": "sequoiacap.com",
+  "github": []
+ },
+ {
+  "id": "thrive-capital",
+  "name": "Thrive Capital",
+  "category": "Investors",
+  "website": "thrivecap.com",
+  "github": []
+ },
+ {
+  "id": "y-combinator",
+  "name": "Y Combinator",
+  "category": "Investors",
+  "website": "ycombinator.com",
+  "github": []
+ },
+ {
+  "id": "founders-fund",
+  "name": "Founders Fund",
+  "category": "Investors",
+  "website": "foundersfund.com",
+  "github": []
+ },
+ {
+  "id": "lightspeed",
+  "name": "Lightspeed",
+  "category": "Investors",
+  "website": "lsvp.com",
+  "github": []
+ }
+]

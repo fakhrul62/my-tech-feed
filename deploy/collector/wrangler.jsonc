@@ -1,0 +1,15 @@
+{
+  // Background Worker that runs the collector every minute. It has no public address.
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "my-tech-feed-collector",
+  "main": "../../worker/index.ts",
+  "compatibility_date": "2025-09-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "d1_databases": [
+    { "binding": "DB", "database_name": "my-tech-feed", "database_id": "aaf0f4cb-1205-4a79-8976-632df28efdc9", "migrations_dir": "../../db/migrations" }
+  ],
+  "triggers": { "crons": ["* * * * *"] },
+  "vars": { "BATCH_SIZE": "25" },
+  "observability": { "enabled": true }
+}

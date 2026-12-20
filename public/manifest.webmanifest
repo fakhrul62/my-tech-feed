@@ -1,0 +1,10 @@
+{
+  "name": "my-feed",
+  "short_name": "my-feed",
+  "description": "A personal live feed of what AI and tech companies publish.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

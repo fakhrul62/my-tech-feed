@@ -1,0 +1,670 @@
+{
+ "openai": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "anthropic": {
+  "color": "#d97757",
+  "source": "curated"
+ },
+ "google-deepmind": {
+  "color": "#4285f4",
+  "source": "curated"
+ },
+ "xai-grok": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "meta-ai": {
+  "color": "#0081fb",
+  "source": "curated"
+ },
+ "microsoft-ai": {
+  "color": "#00a4ef",
+  "source": "curated"
+ },
+ "amazon-agi-nova": {
+  "color": "#ff9900",
+  "source": "curated"
+ },
+ "apple-machine-learning": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "mistral-ai": {
+  "color": "#fa520f",
+  "source": "curated"
+ },
+ "cohere": {
+  "color": "#ff7759",
+  "source": "curated"
+ },
+ "ai21-labs": {
+  "color": "#e72164",
+  "source": "logo"
+ },
+ "deepseek": {
+  "color": "#4d6bfe",
+  "source": "curated"
+ },
+ "alibaba-qwen": {
+  "color": "#615ced",
+  "source": "curated"
+ },
+ "moonshot-ai-kimi": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "zhipu-ai-z-ai-glm": {
+  "color": "#3859ff",
+  "source": "curated"
+ },
+ "minimax": {
+  "color": "#f23f5d",
+  "source": "curated"
+ },
+ "baichuan": {
+  "color": "#ff6933",
+  "source": "logo"
+ },
+ "bytedance-seed-doubao": {
+  "color": "#3c8cff",
+  "source": "curated"
+ },
+ "baidu-ernie": {
+  "color": "#2932e1",
+  "source": "curated"
+ },
+ "tencent-hunyuan": {
+  "color": "#0052d9",
+  "source": "curated"
+ },
+ "huawei-noah-s-ark-pangu": {
+  "color": "#c7000b",
+  "source": "curated"
+ },
+ "xiaomi-mimo": {
+  "color": "#ff6900",
+  "source": "curated"
+ },
+ "meituan-longcat": {
+  "color": "#29e154",
+  "source": "logo"
+ },
+ "skywork-kunlun-tech": {
+  "color": "#4d5eff",
+  "source": "logo"
+ },
+ "modelbest-minicpm": {
+  "color": "#3d4ac6",
+  "source": "logo"
+ },
+ "iflytek-spark": {
+  "color": "#0d3552",
+  "source": "logo"
+ },
+ "kuaishou-kwai-kolors": {
+  "color": "#ff4906",
+  "source": "curated"
+ },
+ "naver-hyperclova": {
+  "color": "#c634d8",
+  "source": "logo"
+ },
+ "upstage-solar": {
+  "color": "#b0bfff",
+  "source": "logo"
+ },
+ "deepl": {
+  "color": "#42a2ff",
+  "source": "logo"
+ },
+ "yandex-yandexgpt": {
+  "color": "#fc3f1d",
+  "source": "curated"
+ },
+ "sber-gigachat-kandinsky": {
+  "color": "#21a038",
+  "source": "curated"
+ },
+ "vk": {
+  "color": "#0077ff",
+  "source": "curated"
+ },
+ "kaspersky": {
+  "color": "#00a88e",
+  "source": "curated"
+ },
+ "mts-ai": {
+  "color": "#fe0033",
+  "source": "logo"
+ },
+ "alphabet-google": {
+  "color": "#4285f4",
+  "source": "curated"
+ },
+ "microsoft": {
+  "color": "#00a4ef",
+  "source": "curated"
+ },
+ "apple": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "amazon-aws": {
+  "color": "#ff9900",
+  "source": "curated"
+ },
+ "meta": {
+  "color": "#0081fb",
+  "source": "curated"
+ },
+ "nvidia": {
+  "color": "#76b900",
+  "source": "curated"
+ },
+ "tesla": {
+  "color": "#e31937",
+  "source": "curated"
+ },
+ "samsung": {
+  "color": "#1428a0",
+  "source": "curated"
+ },
+ "ibm": {
+  "color": "#0f62fe",
+  "source": "curated"
+ },
+ "oracle": {
+  "color": "#c74634",
+  "source": "curated"
+ },
+ "salesforce": {
+  "color": "#00a1e0",
+  "source": "curated"
+ },
+ "adobe": {
+  "color": "#fa0f00",
+  "source": "curated"
+ },
+ "tencent": {
+  "color": "#0052d9",
+  "source": "curated"
+ },
+ "alibaba": {
+  "color": "#ff6a00",
+  "source": "curated"
+ },
+ "bytedance": {
+  "color": "#3c8cff",
+  "source": "curated"
+ },
+ "baidu": {
+  "color": "#2932e1",
+  "source": "curated"
+ },
+ "huawei": {
+  "color": "#c7000b",
+  "source": "curated"
+ },
+ "amd": {
+  "color": "#ed1c24",
+  "source": "curated"
+ },
+ "intel": {
+  "color": "#0068b5",
+  "source": "curated"
+ },
+ "tsmc": {
+  "color": "#c8102e",
+  "source": "curated"
+ },
+ "asml": {
+  "color": "#10069f",
+  "source": "curated"
+ },
+ "broadcom": {
+  "color": "#cc092f",
+  "source": "curated"
+ },
+ "arm": {
+  "color": "#0091bd",
+  "source": "curated"
+ },
+ "qualcomm": {
+  "color": "#3253dc",
+  "source": "curated"
+ },
+ "groq-chips-not-grok": {
+  "color": "#f55036",
+  "source": "curated"
+ },
+ "cerebras": {
+  "color": "#ef5a28",
+  "source": "logo"
+ },
+ "sambanova": {
+  "color": "#cd90f4",
+  "source": "logo"
+ },
+ "d-matrix": {
+  "color": "#ff002f",
+  "source": "logo"
+ },
+ "lightmatter": {
+  "color": "#ff3300",
+  "source": "logo"
+ },
+ "smic": {
+  "color": "#213e98",
+  "source": "logo"
+ },
+ "applied-materials": {
+  "color": "#347da2",
+  "source": "logo"
+ },
+ "moore-threads": {
+  "color": "#ff671d",
+  "source": "logo"
+ },
+ "microsoft-azure": {
+  "color": "#0078d4",
+  "source": "curated"
+ },
+ "google-cloud": {
+  "color": "#4285f4",
+  "source": "curated"
+ },
+ "oracle-cloud": {
+  "color": "#c74634",
+  "source": "curated"
+ },
+ "coreweave": {
+  "color": "#2741e7",
+  "source": "curated"
+ },
+ "nebius": {
+  "color": "#d9fe00",
+  "source": "curated"
+ },
+ "runpod": {
+  "color": "#5d29f0",
+  "source": "logo"
+ },
+ "together-ai": {
+  "color": "#caaef5",
+  "source": "logo"
+ },
+ "baseten": {
+  "color": "#19e76e",
+  "source": "logo"
+ },
+ "modal": {
+  "color": "#09af58",
+  "source": "logo"
+ },
+ "replicate": {
+  "color": "#e2181b",
+  "source": "logo"
+ },
+ "openrouter": {
+  "color": "#c8ff00",
+  "source": "logo"
+ },
+ "cloudflare": {
+  "color": "#f38020",
+  "source": "curated"
+ },
+ "vercel-v0": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "dell": {
+  "color": "#0672cb",
+  "source": "logo"
+ },
+ "hpe": {
+  "color": "#01a982",
+  "source": "logo"
+ },
+ "equinix": {
+  "color": "#ff0000",
+  "source": "logo"
+ },
+ "hugging-face": {
+  "color": "#ffd21e",
+  "source": "curated"
+ },
+ "github": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "meta-llama": {
+  "color": "#0081fb",
+  "source": "curated"
+ },
+ "ai2-allen-institute-for-ai": {
+  "color": "#f0529c",
+  "source": "curated"
+ },
+ "laion": {
+  "color": "#1d374e",
+  "source": "theme-color"
+ },
+ "stability-ai": {
+  "color": "#9d4edd",
+  "source": "curated"
+ },
+ "ollama": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "lm-studio": {
+  "color": "#5d46d7",
+  "source": "logo"
+ },
+ "vllm": {
+  "color": "#fdb515",
+  "source": "logo"
+ },
+ "pytorch-foundation": {
+  "color": "#ee4c2c",
+  "source": "curated"
+ },
+ "linux-foundation": {
+  "color": "#0094ff",
+  "source": "curated"
+ },
+ "apache-software-foundation": {
+  "color": "#d22128",
+  "source": "curated"
+ },
+ "red-hat": {
+  "color": "#ee0000",
+  "source": "curated"
+ },
+ "canonical-ubuntu": {
+  "color": "#e95420",
+  "source": "curated"
+ },
+ "docker": {
+  "color": "#2496ed",
+  "source": "curated"
+ },
+ "databricks": {
+  "color": "#ff3621",
+  "source": "curated"
+ },
+ "anyscale-ray": {
+  "color": "#028cf0",
+  "source": "curated"
+ },
+ "langchain": {
+  "color": "#2f8f8f",
+  "source": "curated"
+ },
+ "llamaindex": {
+  "color": "#a855f7",
+  "source": "curated"
+ },
+ "weights-biases": {
+  "color": "#ffbe00",
+  "source": "curated"
+ },
+ "jetbrains-kotlin": {
+  "color": "#7f52ff",
+  "source": "curated"
+ },
+ "clickhouse": {
+  "color": "#faff69",
+  "source": "curated"
+ },
+ "litellm-berriai": {
+  "color": "#0117be",
+  "source": "logo"
+ },
+ "dify-langgenius": {
+  "color": "#0033ff",
+  "source": "theme-color"
+ },
+ "n8n": {
+  "color": "#ea4b71",
+  "source": "curated"
+ },
+ "cursor-anysphere": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "replit": {
+  "color": "#f26207",
+  "source": "curated"
+ },
+ "poolside": {
+  "color": "#4137ff",
+  "source": "logo"
+ },
+ "sourcegraph": {
+  "color": "#ff5543",
+  "source": "logo"
+ },
+ "perplexity": {
+  "color": "#20808d",
+  "source": "curated"
+ },
+ "you-com": {
+  "color": "#5368ee",
+  "source": "logo"
+ },
+ "midjourney": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "runway": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "kling-ai-kuaishou": {
+  "color": "#ff4906",
+  "source": "curated"
+ },
+ "higgsfield": {
+  "color": "#d1fe17",
+  "source": "manifest"
+ },
+ "elevenlabs": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "suno": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "synthesia": {
+  "color": "#3e57da",
+  "source": "logo"
+ },
+ "harvey": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "glean": {
+  "color": "#343ced",
+  "source": "logo"
+ },
+ "sierra": {
+  "color": "#14673a",
+  "source": "logo"
+ },
+ "notion": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "figma": {
+  "color": "#a259ff",
+  "source": "curated"
+ },
+ "canva": {
+  "color": "#00c4cc",
+  "source": "curated"
+ },
+ "roo-code-roomote": {
+  "color": "#d8f14b",
+  "source": "logo"
+ },
+ "kilo-code": {
+  "color": "#ffdd00",
+  "source": "logo"
+ },
+ "openhands-formerly-all-hands-ai": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "tabnine-now-part-of-tricentis": {
+  "color": "#004c97",
+  "source": "logo"
+ },
+ "kiro-aws": {
+  "color": "#9046ff",
+  "source": "curated"
+ },
+ "snowflake": {
+  "color": "#29b5e8",
+  "source": "curated"
+ },
+ "palantir": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "servicenow": {
+  "color": "#62d84e",
+  "source": "curated"
+ },
+ "uipath": {
+  "color": "#fa4616",
+  "source": "curated"
+ },
+ "qdrant": {
+  "color": "#dc244c",
+  "source": "curated"
+ },
+ "mongodb": {
+  "color": "#00ed64",
+  "source": "curated"
+ },
+ "elastic": {
+  "color": "#00bfb3",
+  "source": "curated"
+ },
+ "figure-ai": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "unitree": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "waymo": {
+  "color": "#00e8bf",
+  "source": "curated"
+ },
+ "aurora": {
+  "color": "#006aed",
+  "source": "logo"
+ },
+ "pony-ai": {
+  "color": "#69d9e4",
+  "source": "logo"
+ },
+ "baidu-apollo": {
+  "color": "#2932e1",
+  "source": "curated"
+ },
+ "fourier": {
+  "color": "#7a24f7",
+  "source": "logo"
+ },
+ "isomorphic-labs": {
+  "color": "#01c6e8",
+  "source": "logo"
+ },
+ "insilico-medicine": {
+  "color": "#4ba045",
+  "source": "logo"
+ },
+ "xaira-therapeutics": {
+  "color": "#ff6948",
+  "source": "logo"
+ },
+ "arc-institute": {
+  "color": "#0073e6",
+  "source": "logo"
+ },
+ "lila-sciences": {
+  "color": "#4b2c17",
+  "source": "logo"
+ },
+ "ibm-quantum-qiskit": {
+  "color": "#0f62fe",
+  "source": "curated"
+ },
+ "google-quantum-ai": {
+  "color": "#4285f4",
+  "source": "curated"
+ },
+ "microsoft-quantum": {
+  "color": "#00a4ef",
+  "source": "curated"
+ },
+ "ionq": {
+  "color": "#ffb600",
+  "source": "logo"
+ },
+ "d-wave": {
+  "color": "#2a7de1",
+  "source": "logo"
+ },
+ "atom-computing": {
+  "color": "#ee5d22",
+  "source": "logo"
+ },
+ "neuralink": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "spacex": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "starlink": {
+  "color": "#f2f2f2",
+  "source": "curated"
+ },
+ "helion": {
+  "color": "#cd2683",
+  "source": "logo"
+ },
+ "tae-technologies": {
+  "color": "#0091b2",
+  "source": "logo"
+ },
+ "kairos-power": {
+  "color": "#0089c7",
+  "source": "logo"
+ },
+ "sequoia-capital": {
+  "color": "#007451",
+  "source": "logo"
+ },
+ "thrive-capital": {
+  "color": "#b3121f",
+  "source": "logo"
+ },
+ "y-combinator": {
+  "color": "#f26522",
+  "source": "curated"
+ },
+ "founders-fund": {
+  "color": "#ed2024",
+  "source": "logo"
+ }
+}

@@ -1,0 +1,2570 @@
+[
+ {
+  "company": "openai",
+  "kind": "rss",
+  "target": "https://openai.com/news/rss.xml",
+  "label": "OpenAI News"
+ },
+ {
+  "company": "openai",
+  "kind": "youtube",
+  "target": "UCXZCJLdBC09xxGZ6gcdrc6A",
+  "label": "OpenAI"
+ },
+ {
+  "company": "openai",
+  "kind": "hf",
+  "target": "openai",
+  "label": "huggingface.co/openai"
+ },
+ {
+  "company": "anthropic",
+  "kind": "youtube",
+  "target": "UCrDwWp7EBBv4NwvScIpBDOA",
+  "label": "Anthropic"
+ },
+ {
+  "company": "google-deepmind",
+  "kind": "rss",
+  "target": "https://deepmind.google/blog/rss.xml",
+  "label": "Google DeepMind News"
+ },
+ {
+  "company": "google-deepmind",
+  "kind": "youtube",
+  "target": "UCP7jMXSY2xbc3KCAE0MHQ-A",
+  "label": "Google DeepMind"
+ },
+ {
+  "company": "google-deepmind",
+  "kind": "hf",
+  "target": "google",
+  "label": "huggingface.co/google"
+ },
+ {
+  "company": "xai-grok",
+  "kind": "hf",
+  "target": "xai-org",
+  "label": "huggingface.co/xai-org"
+ },
+ {
+  "company": "meta-ai",
+  "kind": "youtube",
+  "target": "UC5qxlwEKM7-5YZudb24l0bg",
+  "label": "AI at Meta"
+ },
+ {
+  "company": "meta-ai",
+  "kind": "hf",
+  "target": "meta-llama",
+  "label": "huggingface.co/meta-llama"
+ },
+ {
+  "company": "meta-ai",
+  "kind": "hf",
+  "target": "facebook",
+  "label": "huggingface.co/facebook"
+ },
+ {
+  "company": "microsoft-ai",
+  "kind": "hf",
+  "target": "microsoft",
+  "label": "huggingface.co/microsoft"
+ },
+ {
+  "company": "amazon-agi-nova",
+  "kind": "rss",
+  "target": "https://www.amazon.science/index.rss",
+  "label": "Amazon Science homepage"
+ },
+ {
+  "company": "amazon-agi-nova",
+  "kind": "youtube",
+  "target": "UCteBj6K-B3PSaOYsqLVs3XQ",
+  "label": "Amazon Science"
+ },
+ {
+  "company": "amazon-agi-nova",
+  "kind": "hf",
+  "target": "amazon",
+  "label": "huggingface.co/amazon"
+ },
+ {
+  "company": "apple-machine-learning",
+  "kind": "rss",
+  "target": "https://machinelearning.apple.com/rss.xml",
+  "label": "Apple Machine Learning Research"
+ },
+ {
+  "company": "apple-machine-learning",
+  "kind": "hf",
+  "target": "apple",
+  "label": "huggingface.co/apple"
+ },
+ {
+  "company": "mistral-ai",
+  "kind": "rss",
+  "target": "https://mistral.ai/news/rss",
+  "label": "Mistral Blog"
+ },
+ {
+  "company": "mistral-ai",
+  "kind": "youtube",
+  "target": "UC5-pBdfdA3KUo-vq72l-umA",
+  "label": "Mistral"
+ },
+ {
+  "company": "mistral-ai",
+  "kind": "hf",
+  "target": "mistralai",
+  "label": "huggingface.co/mistralai"
+ },
+ {
+  "company": "cohere",
+  "kind": "youtube",
+  "target": "UCAKTUy0tz47ZY02DFpxMqoQ",
+  "label": "Cohere"
+ },
+ {
+  "company": "cohere",
+  "kind": "hf",
+  "target": "CohereLabs",
+  "label": "huggingface.co/CohereLabs"
+ },
+ {
+  "company": "thinking-machines-lab",
+  "kind": "youtube",
+  "target": "UCzqvNA2Dh6PvU1_kfOH6vmQ",
+  "label": "Thinking Machines Lab"
+ },
+ {
+  "company": "reflection-ai",
+  "kind": "youtube",
+  "target": "UCXl9-g-PVkJnSb6ANb8b5VQ",
+  "label": "Reflection AI"
+ },
+ {
+  "company": "ai21-labs",
+  "kind": "youtube",
+  "target": "UCoqHrjrnbO08brm9DInBkFg",
+  "label": "AI21 Labs"
+ },
+ {
+  "company": "ai21-labs",
+  "kind": "hf",
+  "target": "ai21labs",
+  "label": "huggingface.co/ai21labs"
+ },
+ {
+  "company": "reka",
+  "kind": "youtube",
+  "target": "UCPh33rD7BOJXTshOW0ZLupQ",
+  "label": "Reka"
+ },
+ {
+  "company": "reka",
+  "kind": "hf",
+  "target": "RekaAI",
+  "label": "huggingface.co/RekaAI"
+ },
+ {
+  "company": "deepseek",
+  "kind": "hf",
+  "target": "deepseek-ai",
+  "label": "huggingface.co/deepseek-ai"
+ },
+ {
+  "company": "alibaba-qwen",
+  "kind": "rss",
+  "target": "https://qwen.ai/research/rss",
+  "label": "Qwen Research"
+ },
+ {
+  "company": "alibaba-qwen",
+  "kind": "hf",
+  "target": "Qwen",
+  "label": "huggingface.co/Qwen"
+ },
+ {
+  "company": "moonshot-ai-kimi",
+  "kind": "hf",
+  "target": "moonshotai",
+  "label": "huggingface.co/moonshotai"
+ },
+ {
+  "company": "zhipu-ai-z-ai-glm",
+  "kind": "hf",
+  "target": "zai-org",
+  "label": "huggingface.co/zai-org"
+ },
+ {
+  "company": "minimax",
+  "kind": "hf",
+  "target": "MiniMaxAI",
+  "label": "huggingface.co/MiniMaxAI"
+ },
+ {
+  "company": "stepfun",
+  "kind": "hf",
+  "target": "stepfun-ai",
+  "label": "huggingface.co/stepfun-ai"
+ },
+ {
+  "company": "baichuan",
+  "kind": "hf",
+  "target": "baichuan-inc",
+  "label": "huggingface.co/baichuan-inc"
+ },
+ {
+  "company": "01-ai",
+  "kind": "hf",
+  "target": "01-ai",
+  "label": "huggingface.co/01-ai"
+ },
+ {
+  "company": "bytedance-seed-doubao",
+  "kind": "hf",
+  "target": "ByteDance-Seed",
+  "label": "huggingface.co/ByteDance-Seed"
+ },
+ {
+  "company": "baidu-ernie",
+  "kind": "hf",
+  "target": "baidu",
+  "label": "huggingface.co/baidu"
+ },
+ {
+  "company": "tencent-hunyuan",
+  "kind": "hf",
+  "target": "tencent",
+  "label": "huggingface.co/tencent"
+ },
+ {
+  "company": "huawei-noah-s-ark-pangu",
+  "kind": "hf",
+  "target": "huawei-noah",
+  "label": "huggingface.co/huawei-noah"
+ },
+ {
+  "company": "xiaomi-mimo",
+  "kind": "hf",
+  "target": "XiaomiMiMo",
+  "label": "huggingface.co/XiaomiMiMo"
+ },
+ {
+  "company": "meituan-longcat",
+  "kind": "hf",
+  "target": "meituan-longcat",
+  "label": "huggingface.co/meituan-longcat"
+ },
+ {
+  "company": "ant-group-inclusionai-ling",
+  "kind": "hf",
+  "target": "inclusionAI",
+  "label": "huggingface.co/inclusionAI"
+ },
+ {
+  "company": "shanghai-ai-lab-internlm",
+  "kind": "hf",
+  "target": "internlm",
+  "label": "huggingface.co/internlm"
+ },
+ {
+  "company": "baai-beijing-academy-of-ai",
+  "kind": "hf",
+  "target": "BAAI",
+  "label": "huggingface.co/BAAI"
+ },
+ {
+  "company": "skywork-kunlun-tech",
+  "kind": "hf",
+  "target": "Skywork",
+  "label": "huggingface.co/Skywork"
+ },
+ {
+  "company": "modelbest-minicpm",
+  "kind": "hf",
+  "target": "openbmb",
+  "label": "huggingface.co/openbmb"
+ },
+ {
+  "company": "iflytek-spark",
+  "kind": "youtube",
+  "target": "UC6yxz-i1YY-uvT0GkEyLlwA",
+  "label": "iFLYTEK"
+ },
+ {
+  "company": "kuaishou-kwai-kolors",
+  "kind": "hf",
+  "target": "Kwai-Kolors",
+  "label": "huggingface.co/Kwai-Kolors"
+ },
+ {
+  "company": "manus",
+  "kind": "youtube",
+  "target": "UCQgFQdqiFQ_LfFBGP6z9dqQ",
+  "label": "Manus AI"
+ },
+ {
+  "company": "sakana-ai",
+  "kind": "rss",
+  "target": "https://sakana.ai/feed.xml",
+  "label": "Blog"
+ },
+ {
+  "company": "sakana-ai",
+  "kind": "hf",
+  "target": "SakanaAI",
+  "label": "huggingface.co/SakanaAI"
+ },
+ {
+  "company": "aleph-alpha",
+  "kind": "hf",
+  "target": "Aleph-Alpha",
+  "label": "huggingface.co/Aleph-Alpha"
+ },
+ {
+  "company": "tii-falcon",
+  "kind": "hf",
+  "target": "tiiuae",
+  "label": "huggingface.co/tiiuae"
+ },
+ {
+  "company": "sarvam-ai",
+  "kind": "rss",
+  "target": "https://www.sarvam.ai/rss.xml",
+  "label": "Sarvam AI Blog"
+ },
+ {
+  "company": "sarvam-ai",
+  "kind": "youtube",
+  "target": "UCG1IWU_277tjLyR4yh3Ullg",
+  "label": "Sarvam"
+ },
+ {
+  "company": "sarvam-ai",
+  "kind": "hf",
+  "target": "sarvamai",
+  "label": "huggingface.co/sarvamai"
+ },
+ {
+  "company": "krutrim",
+  "kind": "youtube",
+  "target": "UC74YVlYZsumWSBIAJKpIC2w",
+  "label": "Krutrim"
+ },
+ {
+  "company": "krutrim",
+  "kind": "hf",
+  "target": "krutrim-ai-labs",
+  "label": "huggingface.co/krutrim-ai-labs"
+ },
+ {
+  "company": "naver-hyperclova",
+  "kind": "hf",
+  "target": "naver-hyperclovax",
+  "label": "huggingface.co/naver-hyperclovax"
+ },
+ {
+  "company": "lg-ai-research-exaone",
+  "kind": "youtube",
+  "target": "UCaoWx-ScnGYSrfKKcOn-YqA",
+  "label": "LG AI Research"
+ },
+ {
+  "company": "lg-ai-research-exaone",
+  "kind": "hf",
+  "target": "LGAI-EXAONE",
+  "label": "huggingface.co/LGAI-EXAONE"
+ },
+ {
+  "company": "upstage-solar",
+  "kind": "hf",
+  "target": "upstage",
+  "label": "huggingface.co/upstage"
+ },
+ {
+  "company": "deepl",
+  "kind": "rss",
+  "target": "https://www.deepl.com/en/blog/rss.xml",
+  "label": "DeepL Blog - Find the latest insights on language AI tools"
+ },
+ {
+  "company": "deepl",
+  "kind": "youtube",
+  "target": "UCVGLi1x_hedAsw2asIL0_-Q",
+  "label": "DeepL"
+ },
+ {
+  "company": "h-company",
+  "kind": "rss",
+  "target": "https://hcompany.ai/rss.xml",
+  "label": "H Newsroom"
+ },
+ {
+  "company": "h-company",
+  "kind": "hf",
+  "target": "Hcompany",
+  "label": "huggingface.co/Hcompany"
+ },
+ {
+  "company": "kyutai",
+  "kind": "hf",
+  "target": "kyutai",
+  "label": "huggingface.co/kyutai"
+ },
+ {
+  "company": "preferred-networks",
+  "kind": "youtube",
+  "target": "UCAQtQhYPHkslielNswSMrYw",
+  "label": "Preferred Networks (PFN)"
+ },
+ {
+  "company": "preferred-networks",
+  "kind": "hf",
+  "target": "pfnet",
+  "label": "huggingface.co/pfnet"
+ },
+ {
+  "company": "kakao",
+  "kind": "youtube",
+  "target": "UCBjvBJgIp3NGkrTBEfWBUVw",
+  "label": "카카오"
+ },
+ {
+  "company": "kakao",
+  "kind": "hf",
+  "target": "kakaocorp",
+  "label": "huggingface.co/kakaocorp"
+ },
+ {
+  "company": "yandex-yandexgpt",
+  "kind": "hf",
+  "target": "yandex",
+  "label": "huggingface.co/yandex"
+ },
+ {
+  "company": "sber-gigachat-kandinsky",
+  "kind": "hf",
+  "target": "ai-sage",
+  "label": "huggingface.co/ai-sage"
+ },
+ {
+  "company": "sber-gigachat-kandinsky",
+  "kind": "hf",
+  "target": "ai-forever",
+  "label": "huggingface.co/ai-forever"
+ },
+ {
+  "company": "t-bank-t-pro-site-may-block-non-russian-visitors",
+  "kind": "hf",
+  "target": "t-tech",
+  "label": "huggingface.co/t-tech"
+ },
+ {
+  "company": "kaspersky",
+  "kind": "rss",
+  "target": "https://www.kaspersky.com/blog/feed/",
+  "label": "Kaspersky official blog"
+ },
+ {
+  "company": "mts-ai",
+  "kind": "rss",
+  "target": "https://mts.ai/feed/",
+  "label": "MWS AI"
+ },
+ {
+  "company": "alphabet-google",
+  "kind": "rss",
+  "target": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+  "label": "AI"
+ },
+ {
+  "company": "alphabet-google",
+  "kind": "youtube",
+  "target": "UCK8sQmJBp8GCxrOtXWBpyEA",
+  "label": "Google"
+ },
+ {
+  "company": "microsoft",
+  "kind": "rss",
+  "target": "https://blogs.microsoft.com/feed/",
+  "label": "The Official Microsoft Blog"
+ },
+ {
+  "company": "microsoft",
+  "kind": "youtube",
+  "target": "UCFtEEv80fQVKkD4h1PF-Xqw",
+  "label": "Microsoft"
+ },
+ {
+  "company": "apple",
+  "kind": "rss",
+  "target": "https://www.apple.com/newsroom/rss-feed.rss",
+  "label": "Apple Newsroom"
+ },
+ {
+  "company": "apple",
+  "kind": "youtube",
+  "target": "UCE_M8A5yxnLfW0KghEeajjw",
+  "label": "Apple"
+ },
+ {
+  "company": "amazon-aws",
+  "kind": "rss",
+  "target": "https://aws.amazon.com/blogs/machine-learning/feed/",
+  "label": "Artificial Intelligence"
+ },
+ {
+  "company": "amazon-aws",
+  "kind": "rss",
+  "target": "https://www.aboutamazon.com/rss/feed.rss",
+  "label": "Amazon News"
+ },
+ {
+  "company": "amazon-aws",
+  "kind": "youtube",
+  "target": "UCd6MoB9NC6uYN2grvUNT-Zg",
+  "label": "Amazon Web Services"
+ },
+ {
+  "company": "meta",
+  "kind": "rss",
+  "target": "https://engineering.fb.com/feed/",
+  "label": "Engineering at Meta"
+ },
+ {
+  "company": "nvidia",
+  "kind": "rss",
+  "target": "https://blogs.nvidia.com/feed/",
+  "label": "NVIDIA Blog"
+ },
+ {
+  "company": "nvidia",
+  "kind": "rss",
+  "target": "https://developer.nvidia.com/blog/feed/",
+  "label": "NVIDIA Technical Blog"
+ },
+ {
+  "company": "nvidia",
+  "kind": "youtube",
+  "target": "UCHuiy8bXnmK5nisYHUd1J5g",
+  "label": "NVIDIA"
+ },
+ {
+  "company": "nvidia",
+  "kind": "hf",
+  "target": "nvidia",
+  "label": "huggingface.co/nvidia"
+ },
+ {
+  "company": "tesla",
+  "kind": "youtube",
+  "target": "UC5WjFrtBdufl6CZojX3D8dQ",
+  "label": "Tesla"
+ },
+ {
+  "company": "ibm",
+  "kind": "rss",
+  "target": "https://research.ibm.com/rss",
+  "label": "IBM Research"
+ },
+ {
+  "company": "ibm",
+  "kind": "youtube",
+  "target": "UC8cc4pVKVHG7A9fbNsRNrLQ",
+  "label": "IBM"
+ },
+ {
+  "company": "ibm",
+  "kind": "hf",
+  "target": "ibm-granite",
+  "label": "huggingface.co/ibm-granite"
+ },
+ {
+  "company": "salesforce",
+  "kind": "rss",
+  "target": "https://www.salesforce.com/news/feed/",
+  "label": "Salesforce"
+ },
+ {
+  "company": "salesforce",
+  "kind": "hf",
+  "target": "Salesforce",
+  "label": "huggingface.co/Salesforce"
+ },
+ {
+  "company": "adobe",
+  "kind": "youtube",
+  "target": "UC5_SBQbLA9Kg7Jh5GpXoP3g",
+  "label": "Adobe"
+ },
+ {
+  "company": "softbank",
+  "kind": "youtube",
+  "target": "UCamllJQ7YaqaDNMCWgonj2w",
+  "label": "ソフトバンクグループ株式会社 (SoftBank Group Corp.)"
+ },
+ {
+  "company": "amd",
+  "kind": "youtube",
+  "target": "UCHQDjDDW8w2RieO-IuqYlyg",
+  "label": "AMD"
+ },
+ {
+  "company": "amd",
+  "kind": "hf",
+  "target": "amd",
+  "label": "huggingface.co/amd"
+ },
+ {
+  "company": "intel",
+  "kind": "youtube",
+  "target": "UCk7SjrXVXAj8m8BLgzh6dGA",
+  "label": "Intel"
+ },
+ {
+  "company": "intel",
+  "kind": "hf",
+  "target": "Intel",
+  "label": "huggingface.co/Intel"
+ },
+ {
+  "company": "asml",
+  "kind": "youtube",
+  "target": "UCIT9d3JjHEnsVi_w9guSXvA",
+  "label": "ASML"
+ },
+ {
+  "company": "marvell",
+  "kind": "youtube",
+  "target": "UCP8Fn5UIZvjALoNKDGIvUDw",
+  "label": "Marvell Technology"
+ },
+ {
+  "company": "arm",
+  "kind": "youtube",
+  "target": "UCvcBJFXTzCfU_sILnYVd4gg",
+  "label": "Arm®"
+ },
+ {
+  "company": "qualcomm",
+  "kind": "hf",
+  "target": "qualcomm",
+  "label": "huggingface.co/qualcomm"
+ },
+ {
+  "company": "sk-hynix",
+  "kind": "youtube",
+  "target": "UCltyil2FaQZZ4kUNinKkKmw",
+  "label": "SK하이닉스 [SK hynix"
+ },
+ {
+  "company": "micron",
+  "kind": "youtube",
+  "target": "UCBqcI352Dc2ExKq1uSdwZvg",
+  "label": "Micron Technology"
+ },
+ {
+  "company": "cerebras",
+  "kind": "youtube",
+  "target": "UCAAJD_MScghZj9R1cUZ3c8w",
+  "label": "Cerebras"
+ },
+ {
+  "company": "cerebras",
+  "kind": "hf",
+  "target": "cerebras",
+  "label": "huggingface.co/cerebras"
+ },
+ {
+  "company": "sambanova",
+  "kind": "rss",
+  "target": "https://sambanova.ai/blog/rss.xml",
+  "label": "Blog"
+ },
+ {
+  "company": "sambanova",
+  "kind": "youtube",
+  "target": "UCuu0tV6DbiI1tYiSsXI_KeA",
+  "label": "sambanova"
+ },
+ {
+  "company": "sambanova",
+  "kind": "hf",
+  "target": "sambanovasystems",
+  "label": "huggingface.co/sambanovasystems"
+ },
+ {
+  "company": "d-matrix",
+  "kind": "rss",
+  "target": "https://www.d-matrix.ai/feed/",
+  "label": "d-Matrix"
+ },
+ {
+  "company": "d-matrix",
+  "kind": "youtube",
+  "target": "UCmdPrJYgR6f41bIwHnOC2YA",
+  "label": "d-Matrix AI"
+ },
+ {
+  "company": "graphcore",
+  "kind": "youtube",
+  "target": "UCBX_e0R_EPhAlDNJTMi4Svw",
+  "label": "Graphcore"
+ },
+ {
+  "company": "lightmatter",
+  "kind": "rss",
+  "target": "https://lightmatter.com/feed/",
+  "label": "Lightmatter®"
+ },
+ {
+  "company": "lightmatter",
+  "kind": "youtube",
+  "target": "UCbHQNr66WqQv12VXBHvkSzA",
+  "label": "Lightmatter"
+ },
+ {
+  "company": "applied-materials",
+  "kind": "youtube",
+  "target": "UCRtDxSpmTncPvzBvXLurThA",
+  "label": "Applied Materials"
+ },
+ {
+  "company": "moore-threads",
+  "kind": "hf",
+  "target": "MooreThreads",
+  "label": "huggingface.co/MooreThreads"
+ },
+ {
+  "company": "microsoft-azure",
+  "kind": "rss",
+  "target": "https://azure.microsoft.com/en-us/blog/feed/",
+  "label": "Microsoft Azure Blog"
+ },
+ {
+  "company": "google-cloud",
+  "kind": "rss",
+  "target": "https://cloudblog.withgoogle.com/rss/",
+  "label": "Cloud Blog"
+ },
+ {
+  "company": "coreweave",
+  "kind": "rss",
+  "target": "https://coreweave.com/blog/rss.xml",
+  "label": "Coreweave Blog Posts"
+ },
+ {
+  "company": "coreweave",
+  "kind": "youtube",
+  "target": "UCBp3w4DCEC64FZr4k9ROxig",
+  "label": "CoreWeave"
+ },
+ {
+  "company": "lambda",
+  "kind": "rss",
+  "target": "https://lambda.com/blog/rss.xml",
+  "label": "The Lambda deep learning blog"
+ },
+ {
+  "company": "lambda",
+  "kind": "youtube",
+  "target": "UCkk5uBm3ZT3GNBA_XfJmSjg",
+  "label": "Lambda"
+ },
+ {
+  "company": "nebius",
+  "kind": "youtube",
+  "target": "UCetC1ApSQ4JwIfbjxIGrVUQ",
+  "label": "Nebius"
+ },
+ {
+  "company": "nebius",
+  "kind": "hf",
+  "target": "nebius",
+  "label": "huggingface.co/nebius"
+ },
+ {
+  "company": "crusoe",
+  "kind": "youtube",
+  "target": "UCFKvMIkL20rlt9-u6evBA5g",
+  "label": "Crusoe AI"
+ },
+ {
+  "company": "runpod",
+  "kind": "rss",
+  "target": "https://www.runpod.io/blog/rss.xml",
+  "label": "Runpod Blog."
+ },
+ {
+  "company": "runpod",
+  "kind": "youtube",
+  "target": "UCrrgg7pwLmCfpF4nlj1cg0Q",
+  "label": "Runpod"
+ },
+ {
+  "company": "vast-ai",
+  "kind": "youtube",
+  "target": "UCAzDs5P_RmFN0BS8AEKdAFg",
+  "label": "Vast AI"
+ },
+ {
+  "company": "together-ai",
+  "kind": "rss",
+  "target": "https://www.together.ai/blog/rss.xml",
+  "label": "Together.ai"
+ },
+ {
+  "company": "together-ai",
+  "kind": "hf",
+  "target": "togethercomputer",
+  "label": "huggingface.co/togethercomputer"
+ },
+ {
+  "company": "fireworks-ai",
+  "kind": "youtube",
+  "target": "UCHCffBTGYa1Ut72h03ldtGA",
+  "label": "Fireworks"
+ },
+ {
+  "company": "baseten",
+  "kind": "hf",
+  "target": "basetenlabs",
+  "label": "huggingface.co/basetenlabs"
+ },
+ {
+  "company": "modal",
+  "kind": "rss",
+  "target": "https://modal.com/blog/atom.xml",
+  "label": "Modal Blog"
+ },
+ {
+  "company": "modal",
+  "kind": "youtube",
+  "target": "UC477UdoLR2Js3RHhRWSXsQA",
+  "label": "Modal"
+ },
+ {
+  "company": "modal",
+  "kind": "hf",
+  "target": "modal-labs",
+  "label": "huggingface.co/modal-labs"
+ },
+ {
+  "company": "replicate",
+  "kind": "rss",
+  "target": "https://replicate.com/blog/rss",
+  "label": "Replicate's blog"
+ },
+ {
+  "company": "replicate",
+  "kind": "hf",
+  "target": "replicate",
+  "label": "huggingface.co/replicate"
+ },
+ {
+  "company": "openrouter",
+  "kind": "rss",
+  "target": "https://openrouter.ai/blog/feed.xml",
+  "label": "OpenRouter Blog"
+ },
+ {
+  "company": "openrouter",
+  "kind": "youtube",
+  "target": "UC9dJwjRL5rHn-2t-rHlwNpg",
+  "label": "OpenRouter"
+ },
+ {
+  "company": "cloudflare",
+  "kind": "rss",
+  "target": "https://blog.cloudflare.com/rss/",
+  "label": "Cloudflare Blog"
+ },
+ {
+  "company": "cloudflare",
+  "kind": "youtube",
+  "target": "UCgv3xMy6kECn0boYP9d2o-g",
+  "label": "Cloudflare"
+ },
+ {
+  "company": "vercel-v0",
+  "kind": "rss",
+  "target": "https://vercel.com/atom",
+  "label": "Vercel News"
+ },
+ {
+  "company": "vercel-v0",
+  "kind": "youtube",
+  "target": "UCLq8gNoee7oXM7MvTdjyQvA",
+  "label": "Vercel"
+ },
+ {
+  "company": "hpe",
+  "kind": "youtube",
+  "target": "UCAdEqOhSnzlLBtaapu567AQ",
+  "label": "HPE"
+ },
+ {
+  "company": "equinix",
+  "kind": "youtube",
+  "target": "UC9xshmMk-FKjqKCLOKklQQw",
+  "label": "Equinix"
+ },
+ {
+  "company": "hugging-face",
+  "kind": "rss",
+  "target": "https://huggingface.co/blog/feed.xml",
+  "label": "Hugging Face - Blog"
+ },
+ {
+  "company": "hugging-face",
+  "kind": "youtube",
+  "target": "UCHlNU7kIZhRgSbhHvFoy72w",
+  "label": "Hugging Face"
+ },
+ {
+  "company": "hugging-face",
+  "kind": "hf",
+  "target": "HuggingFaceTB",
+  "label": "huggingface.co/HuggingFaceTB"
+ },
+ {
+  "company": "github",
+  "kind": "rss",
+  "target": "https://blog.github.com/feed/",
+  "label": "The GitHub Blog"
+ },
+ {
+  "company": "github",
+  "kind": "youtube",
+  "target": "UC7c3Kb6jYCRj4JOHHZTxKsQ",
+  "label": "GitHub"
+ },
+ {
+  "company": "ai2-allen-institute-for-ai",
+  "kind": "rss",
+  "target": "https://allenai.org/rss.xml",
+  "label": "Ai2 Blog"
+ },
+ {
+  "company": "ai2-allen-institute-for-ai",
+  "kind": "hf",
+  "target": "allenai",
+  "label": "huggingface.co/allenai"
+ },
+ {
+  "company": "eleutherai",
+  "kind": "hf",
+  "target": "EleutherAI",
+  "label": "huggingface.co/EleutherAI"
+ },
+ {
+  "company": "nous-research",
+  "kind": "youtube",
+  "target": "UCbJ0HWoxu2nbs9xewjF96UQ",
+  "label": "Nous Research"
+ },
+ {
+  "company": "nous-research",
+  "kind": "hf",
+  "target": "NousResearch",
+  "label": "huggingface.co/NousResearch"
+ },
+ {
+  "company": "prime-intellect",
+  "kind": "hf",
+  "target": "PrimeIntellect",
+  "label": "huggingface.co/PrimeIntellect"
+ },
+ {
+  "company": "stability-ai",
+  "kind": "rss",
+  "target": "https://stability.ai/news-updates?format=rss",
+  "label": "News &#x26; Updates - Stability AI"
+ },
+ {
+  "company": "stability-ai",
+  "kind": "youtube",
+  "target": "UCrhOqMww3ItTHOKxtYM56cg",
+  "label": "Stability AI"
+ },
+ {
+  "company": "stability-ai",
+  "kind": "hf",
+  "target": "stabilityai",
+  "label": "huggingface.co/stabilityai"
+ },
+ {
+  "company": "black-forest-labs-flux",
+  "kind": "youtube",
+  "target": "UC2jdiaewtw_F1EDTOiuTqdA",
+  "label": "Black Forest Labs"
+ },
+ {
+  "company": "black-forest-labs-flux",
+  "kind": "hf",
+  "target": "black-forest-labs",
+  "label": "huggingface.co/black-forest-labs"
+ },
+ {
+  "company": "ollama",
+  "kind": "rss",
+  "target": "https://ollama.com/blog/rss.xml",
+  "label": "Ollama"
+ },
+ {
+  "company": "lm-studio",
+  "kind": "rss",
+  "target": "https://lmstudio.ai/rss.xml",
+  "label": "LM Studio Blog"
+ },
+ {
+  "company": "lm-studio",
+  "kind": "hf",
+  "target": "lmstudio-community",
+  "label": "huggingface.co/lmstudio-community"
+ },
+ {
+  "company": "ggml-llama-cpp",
+  "kind": "hf",
+  "target": "ggml-org",
+  "label": "huggingface.co/ggml-org"
+ },
+ {
+  "company": "vllm",
+  "kind": "rss",
+  "target": "https://vllm.ai/blog/rss.xml",
+  "label": "vLLM Blog"
+ },
+ {
+  "company": "unsloth",
+  "kind": "hf",
+  "target": "unsloth",
+  "label": "huggingface.co/unsloth"
+ },
+ {
+  "company": "pytorch-foundation",
+  "kind": "rss",
+  "target": "https://pytorch.org/feed/",
+  "label": "PyTorch"
+ },
+ {
+  "company": "pytorch-foundation",
+  "kind": "hf",
+  "target": "pytorch",
+  "label": "huggingface.co/pytorch"
+ },
+ {
+  "company": "linux-foundation",
+  "kind": "rss",
+  "target": "https://www.linuxfoundation.org/blog/rss.xml",
+  "label": "Linux Foundation - Blog"
+ },
+ {
+  "company": "linux-foundation",
+  "kind": "youtube",
+  "target": "UCfX55Sx5hEFjoC3cNs6mCUQ",
+  "label": "The Linux Foundation"
+ },
+ {
+  "company": "apache-software-foundation",
+  "kind": "youtube",
+  "target": "UCLDJ_V9KUOdOFSbDvPfGBxw",
+  "label": "The ASF"
+ },
+ {
+  "company": "mozilla-ai",
+  "kind": "rss",
+  "target": "https://blog.mozilla.ai/rss/",
+  "label": "Mozilla.ai"
+ },
+ {
+  "company": "mozilla-ai",
+  "kind": "hf",
+  "target": "mozilla-ai",
+  "label": "huggingface.co/mozilla-ai"
+ },
+ {
+  "company": "red-hat",
+  "kind": "rss",
+  "target": "https://www.redhat.com/en/rss/blog",
+  "label": "Red Hat Blog"
+ },
+ {
+  "company": "red-hat",
+  "kind": "youtube",
+  "target": "UCp6NUFV9mSEK6RxUiEVymVg",
+  "label": "Red Hat"
+ },
+ {
+  "company": "canonical-ubuntu",
+  "kind": "rss",
+  "target": "https://canonical.com/blog/feed",
+  "label": "Blog"
+ },
+ {
+  "company": "canonical-ubuntu",
+  "kind": "youtube",
+  "target": "UCJ65UG_WgFa_O_odbiBWZoA",
+  "label": "Canonical Ubuntu"
+ },
+ {
+  "company": "docker",
+  "kind": "rss",
+  "target": "https://www.docker.com/feed/",
+  "label": "Docker"
+ },
+ {
+  "company": "docker",
+  "kind": "youtube",
+  "target": "UC76AVf2JkrwjxNKMuPpscHQ",
+  "label": "Docker"
+ },
+ {
+  "company": "databricks",
+  "kind": "rss",
+  "target": "https://www.databricks.com/feed",
+  "label": "Databricks"
+ },
+ {
+  "company": "databricks",
+  "kind": "youtube",
+  "target": "UC3q8O3Bh2Le8Rj1-Q-_UUbA",
+  "label": "Databricks"
+ },
+ {
+  "company": "anyscale-ray",
+  "kind": "rss",
+  "target": "https://www.anyscale.com/rss.xml",
+  "label": "Anyscale blog posts | RSS Feed"
+ },
+ {
+  "company": "langchain",
+  "kind": "rss",
+  "target": "https://www.langchain.com/blog/rss.xml",
+  "label": "LangChain Blog"
+ },
+ {
+  "company": "langchain",
+  "kind": "youtube",
+  "target": "UCC-lyoTfSrcJzA1ab3APAgw",
+  "label": "LangChain"
+ },
+ {
+  "company": "llamaindex",
+  "kind": "youtube",
+  "target": "UCeRjipR4_SsCddq9VZ2AeKg",
+  "label": "LlamaIndex"
+ },
+ {
+  "company": "weights-biases",
+  "kind": "youtube",
+  "target": "UCAoex7Afqs1bWf5Xy8xaSfQ",
+  "label": "Weights&amp;Biases"
+ },
+ {
+  "company": "weights-biases",
+  "kind": "hf",
+  "target": "wandb",
+  "label": "huggingface.co/wandb"
+ },
+ {
+  "company": "modelscope",
+  "kind": "hf",
+  "target": "modelscope",
+  "label": "huggingface.co/modelscope"
+ },
+ {
+  "company": "jetbrains-kotlin",
+  "kind": "rss",
+  "target": "https://blog.jetbrains.com/feed/",
+  "label": "The JetBrains Blog"
+ },
+ {
+  "company": "jetbrains-kotlin",
+  "kind": "youtube",
+  "target": "UCGp4UBwpTNegd_4nCpuBcow",
+  "label": "JetBrains"
+ },
+ {
+  "company": "jetbrains-kotlin",
+  "kind": "hf",
+  "target": "JetBrains",
+  "label": "huggingface.co/JetBrains"
+ },
+ {
+  "company": "clickhouse",
+  "kind": "rss",
+  "target": "https://clickhouse.com/rss.xml",
+  "label": "ClickHouse Blog"
+ },
+ {
+  "company": "clickhouse",
+  "kind": "youtube",
+  "target": "UChtmrD-dsdpspr42P_PyRAw",
+  "label": "ClickHouse"
+ },
+ {
+  "company": "jan",
+  "kind": "hf",
+  "target": "janhq",
+  "label": "huggingface.co/janhq"
+ },
+ {
+  "company": "jan",
+  "kind": "hf",
+  "target": "Menlo",
+  "label": "huggingface.co/Menlo"
+ },
+ {
+  "company": "litellm-berriai",
+  "kind": "youtube",
+  "target": "UCueFq8D6NQhwkE74toQd2-g",
+  "label": "LiteLLM AI Gateway"
+ },
+ {
+  "company": "dify-langgenius",
+  "kind": "youtube",
+  "target": "UC2JZCsZSOudXA08cMMRCL9g",
+  "label": "Dify"
+ },
+ {
+  "company": "n8n",
+  "kind": "rss",
+  "target": "https://blog.n8n.io/rss/",
+  "label": "n8n Blog"
+ },
+ {
+  "company": "n8n",
+  "kind": "youtube",
+  "target": "UCiHVTkJtWSdc9N3h0nUGWLg",
+  "label": "n8n"
+ },
+ {
+  "company": "cursor-anysphere",
+  "kind": "rss",
+  "target": "https://cursor.com/changelog/rss.xml",
+  "label": "Cursor Changelog"
+ },
+ {
+  "company": "cognition-devin",
+  "kind": "rss",
+  "target": "https://devin.ai/rss.xml",
+  "label": "Devin Blog"
+ },
+ {
+  "company": "cognition-devin",
+  "kind": "youtube",
+  "target": "UCk_Il3HoK3qTz1tvzyphozg",
+  "label": "Cognition"
+ },
+ {
+  "company": "replit",
+  "kind": "rss",
+  "target": "https://replit.com/blog/feed.xml",
+  "label": "Replit Blog"
+ },
+ {
+  "company": "replit",
+  "kind": "youtube",
+  "target": "UCgoJjdR6-7AMu9fDitb6nVw",
+  "label": "Replit"
+ },
+ {
+  "company": "replit",
+  "kind": "hf",
+  "target": "replit",
+  "label": "huggingface.co/replit"
+ },
+ {
+  "company": "lovable",
+  "kind": "rss",
+  "target": "https://lovable.dev/blog/rss.xml",
+  "label": "Lovable Blog"
+ },
+ {
+  "company": "bolt-new-stackblitz",
+  "kind": "youtube",
+  "target": "UCXaqQn8trToX6rC84PSRp9A",
+  "label": "Bolt․new"
+ },
+ {
+  "company": "augment-code",
+  "kind": "rss",
+  "target": "https://www.augmentcode.com/blog/rss.xml",
+  "label": "Augment Code Blog"
+ },
+ {
+  "company": "augment-code",
+  "kind": "youtube",
+  "target": "UC0OAswXJ91F1GSFGe3p2HeQ",
+  "label": "Augment Code"
+ },
+ {
+  "company": "factory",
+  "kind": "rss",
+  "target": "https://factory.com/news/rss",
+  "label": "Factory News | RSS Feed"
+ },
+ {
+  "company": "sourcegraph",
+  "kind": "rss",
+  "target": "https://sourcegraph.com/blog/feed.rss",
+  "label": "Sourcegraph Blog"
+ },
+ {
+  "company": "sourcegraph",
+  "kind": "youtube",
+  "target": "UCOy2N25-AHqE43XupT9mwZQ",
+  "label": "Sourcegraph"
+ },
+ {
+  "company": "perplexity",
+  "kind": "hf",
+  "target": "perplexity-ai",
+  "label": "huggingface.co/perplexity-ai"
+ },
+ {
+  "company": "runway",
+  "kind": "youtube",
+  "target": "UCUBqu_z5uP0AZhYtuyFZB3g",
+  "label": "Runway"
+ },
+ {
+  "company": "runway",
+  "kind": "hf",
+  "target": "runwayml",
+  "label": "huggingface.co/runwayml"
+ },
+ {
+  "company": "pika",
+  "kind": "rss",
+  "target": "https://pika.art/blog/feed.xml",
+  "label": "Pika Blog"
+ },
+ {
+  "company": "pika",
+  "kind": "youtube",
+  "target": "UC0SclYU4iiQRihtmDnak-gQ",
+  "label": "Pika Labs"
+ },
+ {
+  "company": "pika",
+  "kind": "hf",
+  "target": "Pika-Labs",
+  "label": "huggingface.co/Pika-Labs"
+ },
+ {
+  "company": "luma-ai",
+  "kind": "youtube",
+  "target": "UC45T0I4p7A3dI0XvhivafZQ",
+  "label": "Luma"
+ },
+ {
+  "company": "higgsfield",
+  "kind": "rss",
+  "target": "https://higgsfield.ai/blog/rss.xml",
+  "label": "Higgsfield Blog"
+ },
+ {
+  "company": "higgsfield",
+  "kind": "youtube",
+  "target": "UCh13OyDSm-Kb8ij3yZArtFg",
+  "label": "Higgsfield AI"
+ },
+ {
+  "company": "elevenlabs",
+  "kind": "rss",
+  "target": "https://elevenlabs.io/blog/rss.xml",
+  "label": "ElevenLabs Blog"
+ },
+ {
+  "company": "elevenlabs",
+  "kind": "youtube",
+  "target": "UC-ew9TfeD887qUSiWWAAj1w",
+  "label": "ElevenLabs"
+ },
+ {
+  "company": "suno",
+  "kind": "rss",
+  "target": "https://suno.com/blog/rss.xml",
+  "label": "Suno Blog"
+ },
+ {
+  "company": "suno",
+  "kind": "youtube",
+  "target": "UCB80OYIR33HGCc-_cT0AsUA",
+  "label": "Suno Music"
+ },
+ {
+  "company": "suno",
+  "kind": "hf",
+  "target": "suno",
+  "label": "huggingface.co/suno"
+ },
+ {
+  "company": "synthesia",
+  "kind": "youtube",
+  "target": "UC0Rqs6pyPoGaMT5HFMFdslg",
+  "label": "Synthesia"
+ },
+ {
+  "company": "heygen",
+  "kind": "youtube",
+  "target": "UCV0FmNF3iM-022BF1KbVtxA",
+  "label": "HeyGen"
+ },
+ {
+  "company": "harvey",
+  "kind": "youtube",
+  "target": "UCdl-MjCX2RJCXDEWY5SEEdg",
+  "label": "Harvey"
+ },
+ {
+  "company": "glean",
+  "kind": "youtube",
+  "target": "UCY0JDJWRBXrR0m1SqWPVB9A",
+  "label": "Glean"
+ },
+ {
+  "company": "sierra",
+  "kind": "rss",
+  "target": "https://sierra.ai/rss.xml",
+  "label": "Sierra blog"
+ },
+ {
+  "company": "sierra",
+  "kind": "youtube",
+  "target": "UC4vO1hA1s63OpA4TQxFRVow",
+  "label": "Sierra"
+ },
+ {
+  "company": "writer",
+  "kind": "rss",
+  "target": "https://writer.com/feed/",
+  "label": "WRITER"
+ },
+ {
+  "company": "writer",
+  "kind": "hf",
+  "target": "Writer",
+  "label": "huggingface.co/Writer"
+ },
+ {
+  "company": "hebbia",
+  "kind": "youtube",
+  "target": "UCbRgej7RPpeLn2-AEH_2xqw",
+  "label": "Hebbia"
+ },
+ {
+  "company": "notion",
+  "kind": "youtube",
+  "target": "UCoSvlWS5XcwaSzIcbuJ-Ysg",
+  "label": "Notion"
+ },
+ {
+  "company": "figma",
+  "kind": "rss",
+  "target": "https://www.figma.com/blog/feed/atom.xml",
+  "label": "Figma Blog | Shortcut"
+ },
+ {
+  "company": "figma",
+  "kind": "youtube",
+  "target": "UCQsVmhSa4X-G3lHlUtejzLA",
+  "label": "Figma"
+ },
+ {
+  "company": "cline",
+  "kind": "rss",
+  "target": "https://cline.ghost.io/rss/",
+  "label": "Cline"
+ },
+ {
+  "company": "kilo-code",
+  "kind": "rss",
+  "target": "https://blog.kilo.ai/feed",
+  "label": "Kilo Blog"
+ },
+ {
+  "company": "kilo-code",
+  "kind": "youtube",
+  "target": "UCoynHO1wWaoVkTMUZ-WNO4g",
+  "label": "Kilo"
+ },
+ {
+  "company": "aider",
+  "kind": "rss",
+  "target": "https://aider.chat/feed.xml",
+  "label": "aider"
+ },
+ {
+  "company": "continue",
+  "kind": "hf",
+  "target": "continuedev",
+  "label": "huggingface.co/continuedev"
+ },
+ {
+  "company": "zed",
+  "kind": "rss",
+  "target": "https://zed.dev/blog.rss",
+  "label": "Zed Industries - Blog"
+ },
+ {
+  "company": "zed",
+  "kind": "youtube",
+  "target": "UCXYwRX_RB_qQ7sij1sgW-Cg",
+  "label": "Zed Industries"
+ },
+ {
+  "company": "zed",
+  "kind": "hf",
+  "target": "zed-industries",
+  "label": "huggingface.co/zed-industries"
+ },
+ {
+  "company": "warp",
+  "kind": "rss",
+  "target": "https://www.warp.dev/blog/feed.xml",
+  "label": "Warp Blog"
+ },
+ {
+  "company": "warp",
+  "kind": "youtube",
+  "target": "UCKONdcQCTP3aozARj1ntKhw",
+  "label": "Warp"
+ },
+ {
+  "company": "openhands-formerly-all-hands-ai",
+  "kind": "hf",
+  "target": "OpenHands",
+  "label": "huggingface.co/OpenHands"
+ },
+ {
+  "company": "qodo",
+  "kind": "rss",
+  "target": "https://www.qodo.ai/feed/",
+  "label": "Qodo"
+ },
+ {
+  "company": "qodo",
+  "kind": "youtube",
+  "target": "UCO0cSLw9qQI6vOeccLNAa7g",
+  "label": "Qodo"
+ },
+ {
+  "company": "kiro-aws",
+  "kind": "rss",
+  "target": "https://kiro.dev/blog/feed.rss",
+  "label": "Kiro Blog"
+ },
+ {
+  "company": "kiro-aws",
+  "kind": "youtube",
+  "target": "UCXouiHXUN8mba_K-jn1gqVg",
+  "label": "Kiro"
+ },
+ {
+  "company": "turing",
+  "kind": "youtube",
+  "target": "UCLfxdtB3H0JdnniBnd4DoNA",
+  "label": "Turing"
+ },
+ {
+  "company": "snowflake",
+  "kind": "rss",
+  "target": "https://publish-p57963-e462109.adobeaemcloud.com/feed/?lang=en",
+  "label": "Blog"
+ },
+ {
+  "company": "snowflake",
+  "kind": "hf",
+  "target": "Snowflake",
+  "label": "huggingface.co/Snowflake"
+ },
+ {
+  "company": "palantir",
+  "kind": "youtube",
+  "target": "UCQRc3PMlCsoodxbR4IsglKQ",
+  "label": "Palantir Developers"
+ },
+ {
+  "company": "servicenow",
+  "kind": "youtube",
+  "target": "UCLukrOQYSgsHUR_NSiVZndQ",
+  "label": "ServiceNow"
+ },
+ {
+  "company": "servicenow",
+  "kind": "hf",
+  "target": "ServiceNow-AI",
+  "label": "huggingface.co/ServiceNow-AI"
+ },
+ {
+  "company": "uipath",
+  "kind": "rss",
+  "target": "https://www.uipath.com/blog/rss.xml",
+  "label": "UiPath RSS Feed"
+ },
+ {
+  "company": "uipath",
+  "kind": "hf",
+  "target": "UiPath",
+  "label": "huggingface.co/UiPath"
+ },
+ {
+  "company": "c3-ai",
+  "kind": "youtube",
+  "target": "UCrG82oiDaJa5-43cdfMYY5w",
+  "label": "C3 AI"
+ },
+ {
+  "company": "pinecone",
+  "kind": "rss",
+  "target": "https://www.pinecone.io/rss/",
+  "label": "Pinecone"
+ },
+ {
+  "company": "pinecone",
+  "kind": "youtube",
+  "target": "UC02IWPisqHk2nsWfurnl-mQ",
+  "label": "Pinecone"
+ },
+ {
+  "company": "weaviate",
+  "kind": "rss",
+  "target": "https://weaviate.io/blog/rss.xml",
+  "label": "Weaviate Blog"
+ },
+ {
+  "company": "weaviate",
+  "kind": "youtube",
+  "target": "UCJKT6kJ3IFYybWnL7jbXxhQ",
+  "label": "Weaviate vector database"
+ },
+ {
+  "company": "weaviate",
+  "kind": "hf",
+  "target": "weaviate",
+  "label": "huggingface.co/weaviate"
+ },
+ {
+  "company": "qdrant",
+  "kind": "rss",
+  "target": "https://qdrant.tech/blog/index.xml",
+  "label": "Qdrant Blog on Qdrant - Vector Search Engine"
+ },
+ {
+  "company": "qdrant",
+  "kind": "youtube",
+  "target": "UC6ftm8PwH1RU_LM1jwG0LQA",
+  "label": "Qdrant Vector Search"
+ },
+ {
+  "company": "chroma",
+  "kind": "youtube",
+  "target": "UCL6BAd8VmEBB16-2YCNvl2g",
+  "label": "Chroma"
+ },
+ {
+  "company": "chroma",
+  "kind": "hf",
+  "target": "chroma-core",
+  "label": "huggingface.co/chroma-core"
+ },
+ {
+  "company": "mongodb",
+  "kind": "rss",
+  "target": "https://www.mongodb.com/company/blog/rss",
+  "label": "MongoDB | Blog"
+ },
+ {
+  "company": "mongodb",
+  "kind": "youtube",
+  "target": "UCK_m2976Yvbx-TyDLw7n1WA",
+  "label": "MongoDB"
+ },
+ {
+  "company": "elastic",
+  "kind": "rss",
+  "target": "https://www.elastic.co/blog/feed",
+  "label": "Elastic Blog - Elasticsearch, Kibana, and ELK Stack"
+ },
+ {
+  "company": "elastic",
+  "kind": "youtube",
+  "target": "UCIy5GtVvLEiLik0T2bZwm7g",
+  "label": "Elastic"
+ },
+ {
+  "company": "elastic",
+  "kind": "hf",
+  "target": "elastic",
+  "label": "huggingface.co/elastic"
+ },
+ {
+  "company": "figure-ai",
+  "kind": "youtube",
+  "target": "UCYlq-KmwPjc1DtsGmthFqSQ",
+  "label": "Figure"
+ },
+ {
+  "company": "agility-robotics",
+  "kind": "youtube",
+  "target": "UCN-StetwWuVYf-MU2_NVj4A",
+  "label": "Agility"
+ },
+ {
+  "company": "1x",
+  "kind": "youtube",
+  "target": "UCoHslVexR2q57wUoCRfdUsg",
+  "label": "1X"
+ },
+ {
+  "company": "1x",
+  "kind": "hf",
+  "target": "1x-technologies",
+  "label": "huggingface.co/1x-technologies"
+ },
+ {
+  "company": "apptronik",
+  "kind": "youtube",
+  "target": "UCo9jdosoSQtDgyTThukoCgg",
+  "label": "Apptronik"
+ },
+ {
+  "company": "boston-dynamics",
+  "kind": "youtube",
+  "target": "UC7vVhkEfw4nOGp8TyDk7RcQ",
+  "label": "Boston Dynamics"
+ },
+ {
+  "company": "unitree",
+  "kind": "youtube",
+  "target": "UCsMbp4V8oxzHCMdOUP-3oWw",
+  "label": "Unitree Robotics"
+ },
+ {
+  "company": "unitree",
+  "kind": "hf",
+  "target": "unitreerobotics",
+  "label": "huggingface.co/unitreerobotics"
+ },
+ {
+  "company": "sanctuary-ai",
+  "kind": "rss",
+  "target": "https://sanctuary.ai/feed/",
+  "label": "Sanctuary AI"
+ },
+ {
+  "company": "physical-intelligence",
+  "kind": "youtube",
+  "target": "UCCVlN4Yra0QOz71FeVHbXhA",
+  "label": "Physical Intelligence"
+ },
+ {
+  "company": "waymo",
+  "kind": "rss",
+  "target": "https://waymo.com/blog/rss.xml",
+  "label": "Waypoint"
+ },
+ {
+  "company": "waymo",
+  "kind": "youtube",
+  "target": "UCh5Yo6HN5b2Hco70HosIzZA",
+  "label": "Waymo"
+ },
+ {
+  "company": "zoox",
+  "kind": "youtube",
+  "target": "UCh5q-FtihPqzTbgEkZQRy3g",
+  "label": "Zoox"
+ },
+ {
+  "company": "wayve",
+  "kind": "hf",
+  "target": "wayveai",
+  "label": "huggingface.co/wayveai"
+ },
+ {
+  "company": "aurora",
+  "kind": "rss",
+  "target": "https://aurora.tech/rss.xml",
+  "label": "Aurora Newsroom"
+ },
+ {
+  "company": "aurora",
+  "kind": "youtube",
+  "target": "UCD1rpodLgMqvw82XvKPIuog",
+  "label": "Aurora"
+ },
+ {
+  "company": "mobileye",
+  "kind": "youtube",
+  "target": "UCnSW3S9jmHFYxI2ZCJXFFDQ",
+  "label": "Mobileye"
+ },
+ {
+  "company": "weride",
+  "kind": "youtube",
+  "target": "UCE5dpHV6khQbtZ6kv_dNT6w",
+  "label": "WeRide"
+ },
+ {
+  "company": "horizon-robotics",
+  "kind": "rss",
+  "target": "https://www.horizon.auto/rss.xml",
+  "label": "地平线HorizonRobotics"
+ },
+ {
+  "company": "horizon-robotics",
+  "kind": "hf",
+  "target": "HorizonRobotics",
+  "label": "huggingface.co/HorizonRobotics"
+ },
+ {
+  "company": "agibot",
+  "kind": "youtube",
+  "target": "UCuKcqTxz_fe1PbrsIAQXr5A",
+  "label": "AGIBOT"
+ },
+ {
+  "company": "galbot",
+  "kind": "youtube",
+  "target": "UCtWK-1gf-HoocxS-DUirRow",
+  "label": "Galbot"
+ },
+ {
+  "company": "xpeng",
+  "kind": "youtube",
+  "target": "UCDw84qg11Stw6RgH7JkG6xQ",
+  "label": "XPENG"
+ },
+ {
+  "company": "recursion",
+  "kind": "youtube",
+  "target": "UCXZs32Pik1MWsT9zLQ-K7iA",
+  "label": "Recursion"
+ },
+ {
+  "company": "recursion",
+  "kind": "hf",
+  "target": "recursionpharma",
+  "label": "huggingface.co/recursionpharma"
+ },
+ {
+  "company": "insilico-medicine",
+  "kind": "youtube",
+  "target": "UCdOEPN17winJ-PlXYukXwNA",
+  "label": "Insilico Medicine"
+ },
+ {
+  "company": "insilico-medicine",
+  "kind": "hf",
+  "target": "insilicomedicine",
+  "label": "huggingface.co/insilicomedicine"
+ },
+ {
+  "company": "generate-biomedicines",
+  "kind": "youtube",
+  "target": "UCOrjVqdtkrxDy4MHX5WEVGA",
+  "label": "Generate:Biomedicines"
+ },
+ {
+  "company": "arc-institute",
+  "kind": "hf",
+  "target": "arcinstitute",
+  "label": "huggingface.co/arcinstitute"
+ },
+ {
+  "company": "lila-sciences",
+  "kind": "rss",
+  "target": "https://www.lila.ai/news/rss.xml",
+  "label": "Lila News"
+ },
+ {
+  "company": "quantinuum",
+  "kind": "rss",
+  "target": "https://www.quantinuum.com/blog/rss.xml",
+  "label": "Quantum Computing Blogs | Quantinuum"
+ },
+ {
+  "company": "quantinuum",
+  "kind": "youtube",
+  "target": "UCeH_XFJv2ZuxOtaNTrPhqZg",
+  "label": "Quantinuum"
+ },
+ {
+  "company": "ionq",
+  "kind": "rss",
+  "target": "https://ionq.com/blog/rss.xml",
+  "label": "IonQ Blogs"
+ },
+ {
+  "company": "psiquantum",
+  "kind": "youtube",
+  "target": "UC1aYYEXGAI5iLfMBEe3qgIA",
+  "label": "PsiQuantum"
+ },
+ {
+  "company": "rigetti",
+  "kind": "youtube",
+  "target": "UC4opLNY6fMaSfVtmO3UWmjQ",
+  "label": "Rigetti Computing"
+ },
+ {
+  "company": "d-wave",
+  "kind": "youtube",
+  "target": "UC6_etbfDnWMxAuYj9qD1qmA",
+  "label": "D-Wave"
+ },
+ {
+  "company": "quera",
+  "kind": "rss",
+  "target": "https://www.quera.com/news/rss.xml",
+  "label": "QuEra in the News"
+ },
+ {
+  "company": "quera",
+  "kind": "youtube",
+  "target": "UCr3z5-LluWgF7fgxBHTg43g",
+  "label": "QuEra Computing"
+ },
+ {
+  "company": "pasqal",
+  "kind": "rss",
+  "target": "https://www.pasqal.com/feed/",
+  "label": "Pasqal"
+ },
+ {
+  "company": "pasqal",
+  "kind": "youtube",
+  "target": "UCax__bkVBIeTZX7Ro2lSPhg",
+  "label": "Pasqal - Quantum Computing"
+ },
+ {
+  "company": "xanadu-pennylane",
+  "kind": "youtube",
+  "target": "UC6ugvpIW6v6atEbnp4x0kHg",
+  "label": "Xanadu"
+ },
+ {
+  "company": "atom-computing",
+  "kind": "youtube",
+  "target": "UCN9UBkmEs7aIGfFPrYFd9ZQ",
+  "label": "Atom Computing"
+ },
+ {
+  "company": "neuralink",
+  "kind": "youtube",
+  "target": "UCLt4d8cACHzrVvAz9gtaARA",
+  "label": "Neuralink"
+ },
+ {
+  "company": "synchron",
+  "kind": "youtube",
+  "target": "UCWao4UCMenzvHOHdx_KImBg",
+  "label": "Synchron BCI"
+ },
+ {
+  "company": "precision-neuroscience",
+  "kind": "youtube",
+  "target": "UCv9ckwPCVEYeQuGiF8qdlQA",
+  "label": "Precision Neuroscience"
+ },
+ {
+  "company": "blackrock-neurotech",
+  "kind": "rss",
+  "target": "https://blackrockneurotech.com/feed/",
+  "label": "Blackrock Neurotech"
+ },
+ {
+  "company": "blackrock-neurotech",
+  "kind": "youtube",
+  "target": "UCCmR94imeI3Y8E9JfPbp2cw",
+  "label": "Blackrock Neurotech"
+ },
+ {
+  "company": "spacex",
+  "kind": "youtube",
+  "target": "UCtI0Hodo5o5dUb67FeUjDeA",
+  "label": "SpaceX"
+ },
+ {
+  "company": "helion",
+  "kind": "youtube",
+  "target": "UCxWS8jladixCxZCcp2G_cCw",
+  "label": "Helion"
+ },
+ {
+  "company": "commonwealth-fusion-systems",
+  "kind": "youtube",
+  "target": "UCeBWQxwcx_pXKQgBOUrr5lw",
+  "label": "Commonwealth Fusion Systems"
+ },
+ {
+  "company": "tae-technologies",
+  "kind": "rss",
+  "target": "https://tae.com/feed/",
+  "label": "TAE Technologies | Fusion Power Clean Energy Company"
+ },
+ {
+  "company": "tae-technologies",
+  "kind": "youtube",
+  "target": "UC-LHpK7z8vjMq2-pt4wG4ug",
+  "label": "TAE Technologies"
+ },
+ {
+  "company": "kairos-power",
+  "kind": "youtube",
+  "target": "UChOl6hpppbrmJLhlDb5NKvA",
+  "label": "Kairos Power"
+ },
+ {
+  "company": "x-energy",
+  "kind": "rss",
+  "target": "https://x-energy.com/news/feed/",
+  "label": "News - X-energy"
+ },
+ {
+  "company": "x-energy",
+  "kind": "youtube",
+  "target": "UCYWL7D7Uxyq7Zpfk0ADVlhA",
+  "label": "X-energy"
+ },
+ {
+  "company": "andreessen-horowitz-a16z",
+  "kind": "youtube",
+  "target": "UC9cn0TuPq4dnbTY-CBsm8XA",
+  "label": "a16z"
+ },
+ {
+  "company": "sequoia-capital",
+  "kind": "rss",
+  "target": "https://framerusercontent.com/assets/P7vTLdaCT4e8iUniRNWpr0XzrQo.xml",
+  "label": "Sequoia Capital — Stories"
+ },
+ {
+  "company": "sequoia-capital",
+  "kind": "youtube",
+  "target": "UCWrF0oN6unbXrWsTN7RctTw",
+  "label": "Sequoia Capital"
+ },
+ {
+  "company": "y-combinator",
+  "kind": "rss",
+  "target": "https://www.ycombinator.com/blog/feed",
+  "label": "Y Combinator Blog"
+ },
+ {
+  "company": "y-combinator",
+  "kind": "youtube",
+  "target": "UCcefcZRL2oaA_uBNeo5UOWg",
+  "label": "Y Combinator"
+ },
+ {
+  "company": "lightspeed",
+  "kind": "youtube",
+  "target": "UCwBTFE_6Bsb_EtmXlW2aTlg",
+  "label": "Lightspeed"
+ },
+ {
+  "company": "thinking-machines-lab",
+  "kind": "page",
+  "target": "https://thinkingmachines.ai/blog/",
+  "label": "thinkingmachines.ai/blog"
+ },
+ {
+  "company": "inflection-ai",
+  "kind": "page",
+  "target": "https://inflection.ai/blog",
+  "label": "inflection.ai/blog"
+ },
+ {
+  "company": "reka",
+  "kind": "page",
+  "target": "https://reka.ai/news",
+  "label": "reka.ai/news"
+ },
+ {
+  "company": "reflection-ai",
+  "kind": "page",
+  "target": "https://reflection.ai/newsroom",
+  "label": "reflection.ai/newsroom"
+ },
+ {
+  "company": "ai21-labs",
+  "kind": "page",
+  "target": "https://www.ai21.com/blog/",
+  "label": "www.ai21.com/blog"
+ },
+ {
+  "company": "anthropic",
+  "kind": "page",
+  "target": "https://www.anthropic.com/news",
+  "label": "www.anthropic.com/news"
+ },
+ {
+  "company": "microsoft-ai",
+  "kind": "page",
+  "target": "https://microsoft.ai/blog/",
+  "label": "microsoft.ai/blog"
+ },
+ {
+  "company": "anthropic",
+  "kind": "page",
+  "target": "https://www.anthropic.com/engineering",
+  "label": "www.anthropic.com/engineering"
+ },
+ {
+  "company": "anthropic",
+  "kind": "page",
+  "target": "https://www.anthropic.com/research",
+  "label": "www.anthropic.com/research"
+ },
+ {
+  "company": "cohere",
+  "kind": "page",
+  "target": "https://cohere.com/blog",
+  "label": "cohere.com/blog"
+ },
+ {
+  "company": "minimax",
+  "kind": "page",
+  "target": "https://www.minimax.io/news",
+  "label": "www.minimax.io/news"
+ },
+ {
+  "company": "meta-ai",
+  "kind": "page",
+  "target": "https://ai.meta.com/blog/",
+  "label": "ai.meta.com/blog"
+ },
+ {
+  "company": "skywork-kunlun-tech",
+  "kind": "page",
+  "target": "https://skywork.ai/blog",
+  "label": "skywork.ai/blog"
+ },
+ {
+  "company": "manus",
+  "kind": "page",
+  "target": "https://manus.im/blog",
+  "label": "manus.im/blog"
+ },
+ {
+  "company": "aleph-alpha",
+  "kind": "page",
+  "target": "https://aleph-alpha.com/news/",
+  "label": "aleph-alpha.com/news"
+ },
+ {
+  "company": "tii-falcon",
+  "kind": "page",
+  "target": "https://www.tii.ae/news",
+  "label": "www.tii.ae/news"
+ },
+ {
+  "company": "bytedance-seed-doubao",
+  "kind": "page",
+  "target": "https://seed.bytedance.com/en/research",
+  "label": "seed.bytedance.com/en/research"
+ },
+ {
+  "company": "upstage-solar",
+  "kind": "page",
+  "target": "https://www.upstage.ai/news",
+  "label": "www.upstage.ai/news"
+ },
+ {
+  "company": "kyutai",
+  "kind": "page",
+  "target": "https://kyutai.org/blog/",
+  "label": "kyutai.org/blog"
+ },
+ {
+  "company": "preferred-networks",
+  "kind": "page",
+  "target": "https://www.preferred.jp/ja/news",
+  "label": "www.preferred.jp/ja/news"
+ },
+ {
+  "company": "oracle",
+  "kind": "page",
+  "target": "https://www.oracle.com/news/",
+  "label": "www.oracle.com/news"
+ },
+ {
+  "company": "bytedance",
+  "kind": "page",
+  "target": "https://www.bytedance.com/newsroom",
+  "label": "www.bytedance.com/newsroom"
+ },
+ {
+  "company": "adobe",
+  "kind": "page",
+  "target": "https://research.adobe.com/",
+  "label": "research.adobe.com"
+ },
+ {
+  "company": "softbank",
+  "kind": "page",
+  "target": "https://group.softbank/news",
+  "label": "group.softbank/news"
+ },
+ {
+  "company": "amd",
+  "kind": "page",
+  "target": "https://newsroom.amd.com/",
+  "label": "newsroom.amd.com"
+ },
+ {
+  "company": "tencent",
+  "kind": "page",
+  "target": "https://www.tencent.com/newsroom/",
+  "label": "www.tencent.com/newsroom"
+ },
+ {
+  "company": "groq-chips-not-grok",
+  "kind": "page",
+  "target": "https://groq.com/blog",
+  "label": "groq.com/blog"
+ },
+ {
+  "company": "cerebras",
+  "kind": "page",
+  "target": "https://www.cerebras.ai/blog",
+  "label": "www.cerebras.ai/blog"
+ },
+ {
+  "company": "graphcore",
+  "kind": "page",
+  "target": "https://www.graphcore.ai/blog",
+  "label": "www.graphcore.ai/blog"
+ },
+ {
+  "company": "biren-technology",
+  "kind": "page",
+  "target": "https://www.birentech.com/news",
+  "label": "www.birentech.com/news"
+ },
+ {
+  "company": "crusoe",
+  "kind": "page",
+  "target": "https://www.crusoe.ai/resources/blog",
+  "label": "www.crusoe.ai/resources/blog"
+ },
+ {
+  "company": "nebius",
+  "kind": "page",
+  "target": "https://nebius.com/blog",
+  "label": "nebius.com/blog"
+ },
+ {
+  "company": "vast-ai",
+  "kind": "page",
+  "target": "https://vast.ai/blog",
+  "label": "vast.ai/blog"
+ },
+ {
+  "company": "fireworks-ai",
+  "kind": "page",
+  "target": "https://fireworks.ai/blog",
+  "label": "fireworks.ai/blog"
+ },
+ {
+  "company": "baseten",
+  "kind": "page",
+  "target": "https://www.baseten.co/blog/",
+  "label": "www.baseten.co/blog"
+ },
+ {
+  "company": "eleutherai",
+  "kind": "page",
+  "target": "https://eleuther.ai/news/",
+  "label": "eleuther.ai/news"
+ },
+ {
+  "company": "dell",
+  "kind": "page",
+  "target": "https://www.dell.com/en-us/blog/",
+  "label": "www.dell.com/en-us/blog"
+ },
+ {
+  "company": "prime-intellect",
+  "kind": "page",
+  "target": "https://www.primeintellect.ai/blog",
+  "label": "www.primeintellect.ai/blog"
+ },
+ {
+  "company": "black-forest-labs-flux",
+  "kind": "page",
+  "target": "https://bfl.ai/blog",
+  "label": "bfl.ai/blog"
+ },
+ {
+  "company": "llamaindex",
+  "kind": "page",
+  "target": "https://www.llamaindex.ai/blog",
+  "label": "www.llamaindex.ai/blog"
+ },
+ {
+  "company": "crewai",
+  "kind": "page",
+  "target": "https://crewai.com/blog",
+  "label": "crewai.com/blog"
+ },
+ {
+  "company": "jan",
+  "kind": "page",
+  "target": "https://www.jan.ai/blog",
+  "label": "www.jan.ai/blog"
+ },
+ {
+  "company": "dify-langgenius",
+  "kind": "page",
+  "target": "https://dify.ai/blog",
+  "label": "dify.ai/blog"
+ },
+ {
+  "company": "poolside",
+  "kind": "page",
+  "target": "https://poolside.ai/blog",
+  "label": "poolside.ai/blog"
+ },
+ {
+  "company": "character-ai",
+  "kind": "page",
+  "target": "https://blog.character.ai/",
+  "label": "blog.character.ai"
+ },
+ {
+  "company": "open-webui",
+  "kind": "page",
+  "target": "https://openwebui.com/blog",
+  "label": "openwebui.com/blog"
+ },
+ {
+  "company": "bolt-new-stackblitz",
+  "kind": "page",
+  "target": "https://bolt.new/blog",
+  "label": "bolt.new/blog"
+ },
+ {
+  "company": "you-com",
+  "kind": "page",
+  "target": "https://you.com/resources",
+  "label": "you.com/resources"
+ },
+ {
+  "company": "runway",
+  "kind": "page",
+  "target": "https://runway.com/news",
+  "label": "runway.com/news"
+ },
+ {
+  "company": "runway",
+  "kind": "page",
+  "target": "https://runway.com/research",
+  "label": "runway.com/research"
+ },
+ {
+  "company": "synthesia",
+  "kind": "page",
+  "target": "https://www.synthesia.io/blog",
+  "label": "www.synthesia.io/blog"
+ },
+ {
+  "company": "heygen",
+  "kind": "page",
+  "target": "https://www.heygen.com/blog",
+  "label": "www.heygen.com/blog"
+ },
+ {
+  "company": "harvey",
+  "kind": "page",
+  "target": "https://www.harvey.ai/blog",
+  "label": "www.harvey.ai/blog"
+ },
+ {
+  "company": "glean",
+  "kind": "page",
+  "target": "https://www.glean.com/blog",
+  "label": "www.glean.com/blog"
+ },
+ {
+  "company": "hebbia",
+  "kind": "page",
+  "target": "https://www.hebbia.com/blog",
+  "label": "www.hebbia.com/blog"
+ },
+ {
+  "company": "notion",
+  "kind": "page",
+  "target": "https://www.notion.com/blog",
+  "label": "www.notion.com/blog"
+ },
+ {
+  "company": "notion",
+  "kind": "page",
+  "target": "https://www.notion.com/releases",
+  "label": "www.notion.com/releases"
+ },
+ {
+  "company": "luma-ai",
+  "kind": "page",
+  "target": "https://lumalabs.ai/news",
+  "label": "lumalabs.ai/news"
+ },
+ {
+  "company": "decagon",
+  "kind": "page",
+  "target": "https://decagon.ai/resources/blog",
+  "label": "decagon.ai/resources/blog"
+ },
+ {
+  "company": "udio",
+  "kind": "page",
+  "target": "https://www.udio.com/blog",
+  "label": "www.udio.com/blog"
+ },
+ {
+  "company": "scale-ai",
+  "kind": "page",
+  "target": "https://scale.com/blog",
+  "label": "scale.com/blog"
+ },
+ {
+  "company": "surge-ai",
+  "kind": "page",
+  "target": "https://surgehq.ai/blog",
+  "label": "surgehq.ai/blog"
+ },
+ {
+  "company": "openhands-formerly-all-hands-ai",
+  "kind": "page",
+  "target": "https://www.openhands.dev/blog",
+  "label": "www.openhands.dev/blog"
+ },
+ {
+  "company": "labelbox",
+  "kind": "page",
+  "target": "https://labelbox.com/blog/",
+  "label": "labelbox.com/blog"
+ },
+ {
+  "company": "turing",
+  "kind": "page",
+  "target": "https://www.turing.com/news",
+  "label": "www.turing.com/news"
+ },
+ {
+  "company": "c3-ai",
+  "kind": "page",
+  "target": "https://c3.ai/news",
+  "label": "c3.ai/news"
+ },
+ {
+  "company": "figure-ai",
+  "kind": "page",
+  "target": "https://www.figure.ai/news",
+  "label": "www.figure.ai/news"
+ },
+ {
+  "company": "boston-dynamics",
+  "kind": "page",
+  "target": "https://bostondynamics.com/news",
+  "label": "bostondynamics.com/news"
+ },
+ {
+  "company": "mobileye",
+  "kind": "page",
+  "target": "https://www.mobileye.com/news/",
+  "label": "www.mobileye.com/news"
+ },
+ {
+  "company": "pony-ai",
+  "kind": "page",
+  "target": "https://pony.ai/news",
+  "label": "pony.ai/news"
+ },
+ {
+  "company": "agibot",
+  "kind": "page",
+  "target": "https://agibot.com/news",
+  "label": "agibot.com/news"
+ },
+ {
+  "company": "weride",
+  "kind": "page",
+  "target": "https://weride.ai/press",
+  "label": "weride.ai/press"
+ },
+ {
+  "company": "xpeng",
+  "kind": "page",
+  "target": "https://www.xpeng.com/news",
+  "label": "www.xpeng.com/news"
+ },
+ {
+  "company": "insilico-medicine",
+  "kind": "page",
+  "target": "https://insilico.com/blog",
+  "label": "insilico.com/blog"
+ },
+ {
+  "company": "arc-institute",
+  "kind": "page",
+  "target": "https://arcinstitute.org/news",
+  "label": "arcinstitute.org/news"
+ },
+ {
+  "company": "periodic-labs",
+  "kind": "page",
+  "target": "https://periodic.com/news",
+  "label": "periodic.com/news"
+ },
+ {
+  "company": "sensetime-sensenova",
+  "kind": "page",
+  "target": "https://sensetime.com/en/news",
+  "label": "sensetime.com/en/news"
+ },
+ {
+  "company": "d-wave",
+  "kind": "page",
+  "target": "https://www.dwavequantum.com/news",
+  "label": "www.dwavequantum.com/news"
+ },
+ {
+  "company": "neuralink",
+  "kind": "page",
+  "target": "https://neuralink.com/updates/",
+  "label": "neuralink.com/updates"
+ },
+ {
+  "company": "xanadu-pennylane",
+  "kind": "page",
+  "target": "https://xanadu.ai/news",
+  "label": "xanadu.ai/news"
+ },
+ {
+  "company": "helion",
+  "kind": "page",
+  "target": "https://www.helionenergy.com/newsroom",
+  "label": "www.helionenergy.com/newsroom"
+ },
+ {
+  "company": "oklo",
+  "kind": "page",
+  "target": "https://oklo.com/blog",
+  "label": "oklo.com/blog"
+ },
+ {
+  "company": "kairos-power",
+  "kind": "page",
+  "target": "https://www.kairospower.com/updates",
+  "label": "www.kairospower.com/updates"
+ }
+]

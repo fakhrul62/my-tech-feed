@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>my-feed</title>
+<meta name="claude:search" content="A personal live feed that tracks what AI and tech companies publish: model launches, releases, blog posts, papers, new repos, videos and commits. A grid of update cards on a black background, with categories and companies in a left sidebar, a page for each update and each company, and a soft button that loads new updates. Minimal dark design, like a news reader or activity dashboard.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;
+  --bg:#0a0a0a;--panel:#101010;--card:#131313;--hover:#1a1a1a;--line:#242424;--line2:#303030;
+  --ink:#ececec;--mute:#8c8c8c;--dim:#5e5e5e;--acc:#e5583f}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow:hidden}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+svg{display:block}
+
+.app{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%}
+.cols{display:grid;grid-template-columns:248px minmax(0,1fr)}
+header{background:var(--panel);border-bottom:1px solid var(--line)}
+header>div{display:flex;align-items:center;gap:14px;padding:0 20px;min-height:60px}
+header>div+div{border-left:1px solid var(--line)}
+.mark{font-weight:700;font-size:20px;letter-spacing:-.02em;text-decoration:none}
+.menu{display:none;width:44px;height:44px;margin-left:-12px;align-items:center;justify-content:center}
+.search{flex:1;display:flex;align-items:center;gap:8px;height:40px;border:1px solid var(--line);background:var(--bg);padding:0 12px;max-width:380px;color:var(--mute)}
+.search:focus-within{border-color:var(--line2)}
+.search input{border:0;background:none;outline:0;width:100%;font-size:16px;color:var(--ink)}
+.search kbd{font:12px/1 inherit;color:var(--dim);border:1px solid var(--line);padding:3px 6px}
+.tabs{display:flex;align-self:stretch}
+.tabs a{display:flex;align-items:center;padding:0 14px;text-decoration:none;color:var(--mute);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs a:hover{color:var(--ink)}
+.tabs a[aria-current]{color:var(--ink);border-color:var(--ink);font-weight:600}
+.status{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);white-space:nowrap}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--acc);animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.25}}
+
+main{min-height:0}
+main>*{overflow:auto;min-height:0}
+aside{border-right:1px solid var(--line);background:var(--panel)}
+.lab{font-size:13px;color:var(--dim);padding:18px 20px 6px;display:flex;justify-content:space-between}
+.nav a,.nav summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:40px;padding:0 20px;text-decoration:none;cursor:pointer;color:var(--mute)}
+.nav a:hover,.nav summary:hover{background:var(--hover);color:var(--ink)}
+.nav a[aria-current]{background:var(--hover);box-shadow:inset 2px 0 var(--ink);color:var(--ink);font-weight:600}
+.nav .n{font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums}
+.nav .n.u{color:var(--ink);font-weight:600}
+.sec{border-bottom:1px solid var(--line);padding-bottom:10px}
+details summary{list-style:none}
+details summary::-webkit-details-marker{display:none}
+.chev{transition:transform .15s;color:var(--dim)}
+details[open] .chev{transform:rotate(90deg)}
+.sub a{padding-left:40px;font-size:14px;min-height:34px}
+.find{margin:4px 20px 8px;display:flex;height:40px;border:1px solid var(--line);background:var(--bg);padding:0 10px}
+.find input{border:0;background:none;outline:0;width:100%;font-size:16px}
+
+section.c{background:var(--bg);position:relative}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--line);background:var(--panel)}
+.strip div{padding:16px 20px}
+.strip div+div{border-left:1px solid var(--line)}
+.strip b{display:block;font-size:28px;line-height:1.1;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.strip span{font-size:13px;color:var(--mute)}
+.bar{position:sticky;top:0;z-index:3;background:var(--panel);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:4px;padding:0 12px;min-height:52px;overflow-x:auto}
+.chip{height:32px;padding:0 12px;border:1px solid transparent;white-space:nowrap;color:var(--mute)}
+.chip:hover{color:var(--ink)}
+.chip[aria-pressed=true]{border-color:var(--line2);background:var(--hover);color:var(--ink);font-weight:600}
+.tog{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute);white-space:nowrap;padding:0 8px;min-height:44px;cursor:pointer}
+.tog input{width:16px;height:16px;accent-color:#bbb}
+.newwrap{position:sticky;top:64px;height:0;z-index:4;display:flex;justify-content:center}
+.new{height:38px;padding:0 18px;border-radius:19px;background:#1d1d1d;border:1px solid var(--line2);color:var(--ink);font-size:14px;box-shadow:0 6px 24px rgb(0 0 0/.6);display:flex;align-items:center;gap:8px;animation:drop .3s ease-out}
+.new:hover{background:#262626}
+.new .dot{animation:none}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+.note{font-size:13px;color:var(--dim);padding:10px 20px;border-bottom:1px solid var(--line)}
+.head{padding:28px 20px 22px;border-bottom:1px solid var(--line);background:var(--panel)}
+.head h1{font-size:clamp(28px,4vw,42px);line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
+.head p{margin:0 0 14px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border:1px solid var(--line2);text-decoration:none;font-size:14px;color:var(--ink);background:var(--card)}
+.btn:hover{background:var(--hover);border-color:#444}
+.btn.pri{background:var(--ink);color:#0a0a0a;border-color:var(--ink);font-weight:600}
+.btn.pri:hover{background:#fff}
+.btn[aria-pressed=true]{border-color:var(--acc);color:var(--acc)}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1px;background:var(--line);border-bottom:1px solid var(--line)}
+.gh{grid-column:1/-1;background:var(--bg);padding:10px 20px;font-size:13px;font-weight:600;display:flex;justify-content:space-between}
+.gh span{color:var(--dim);font-weight:400}
+.card{position:relative;background:var(--card);padding:16px 18px 14px;display:flex;flex-direction:column;gap:8px;min-height:212px}
+.card:hover{background:var(--hover)}
+.card.sel{box-shadow:inset 0 0 0 1px var(--ink)}
+.card.fresh{animation:fresh 2.5s ease-out}
+@keyframes fresh{from{background:#262626}}
+.ch{display:flex;align-items:center;gap:10px}
+.logo{width:28px;height:28px;flex:none;border:1px solid var(--line2);display:grid;place-items:center;font-size:11px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--bg)}
+.co{font-weight:600;font-size:14px;text-decoration:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.co:hover{text-decoration:underline}
+.t{margin-left:auto;font-size:13px;color:var(--dim);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ty{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--mute)}
+.ty i{width:7px;height:7px;flex:none;border:1.5px solid var(--dim)}
+.ty i.i3{background:var(--acc);border-color:var(--acc)}
+.ty i.i2{background:var(--mute);border-color:var(--mute)}
+.ti{font-weight:600;font-size:16px;line-height:1.3;text-decoration:none;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.ti::after{content:"";position:absolute;inset:0}
+.card.read .ti{color:var(--mute)}
+.s{margin:0;color:var(--mute);font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.repos{margin:0;padding:0;list-style:none;font-size:13px;color:var(--mute)}
+.repos li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-top:1px solid var(--line)}
+.repos li span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cf{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:6px;border-top:1px solid var(--line)}
+.src{font-size:12.5px;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.co,.logo,.act{position:relative;z-index:1}
+.act{width:36px;height:32px;display:grid;place-items:center;margin:-4px -10px -4px 0;color:var(--dim)}
+.act:hover{color:var(--ink)}
+.act[aria-pressed=true]{color:var(--acc)}
+.act[aria-pressed=true] path{fill:currentColor}
+.empty{grid-column:1/-1;background:var(--bg);padding:64px 20px;text-align:center;color:var(--mute)}
+.keys{font-size:13px;color:var(--dim);padding:16px 20px}
+
+.det{max-width:860px;padding:24px 20px 32px}
+.back{display:inline-flex;align-items:center;gap:6px;color:var(--mute);text-decoration:none;font-size:14px;min-height:40px}
+.back:hover{color:var(--ink)}
+.det .ch{margin:14px 0 18px}
+.det h1{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.02em;margin:0 0 16px}
+.lead{font-size:18px;line-height:1.55;color:#cfcfcf;margin:0 0 22px;max-width:65ch}
+.meta{width:100%;border-collapse:collapse;margin:26px 0 8px;font-size:14px}
+.meta td{border-top:1px solid var(--line);padding:10px 0;vertical-align:top}
+.meta tr:last-child td{border-bottom:1px solid var(--line)}
+.meta td:first-child{color:var(--dim);width:120px}
+.meta a{overflow-wrap:anywhere}
+.sub2{font-size:13px;color:var(--dim);margin:8px 0 0}
+.more{padding:22px 20px 10px;font-weight:600;border-top:1px solid var(--line)}
+
+.scrim{display:none}
+@media (max-width:900px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.strip div:nth-child(n+3){border-top:1px solid var(--line)}}
+@media (max-width:760px){
+  .cols{grid-template-columns:minmax(0,1fr)}
+  header>div:first-child{border-bottom:1px solid var(--line)}
+  header>div+div{border-left:0;flex-wrap:wrap;padding-block:8px;gap:4px 14px}
+  .menu{display:flex}
+  .search{max-width:none;flex-basis:100%}
+  .search kbd{display:none}
+  .tabs{min-height:44px}.tabs a:first-child{padding-left:0}
+  aside{position:fixed;inset:0 auto 0 0;width:min(86vw,320px);z-index:10;transform:translateX(-100%);transition:transform .2s}
+  body.open aside{transform:none}
+  body.open .scrim{display:block;position:fixed;inset:0;background:rgb(0 0 0/.6);z-index:9}
+  .newwrap{top:60px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="cols">
+    <div>
+      <button class="menu" id="menu" aria-label="Open menu"><svg width="20" height="20" viewBox="0 0 20 20"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.6"/></svg></button>
+      <a class="mark" href="#live">my-feed</a>
+    </div>
+    <div>
+      <label class="search"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.5"/></svg><input id="q" type="search" placeholder="Search updates" aria-label="Search updates" autocomplete="off"><kbd>/</kbd></label>
+      <nav class="tabs" id="tabs">
+        <a href="#live" data-v="live">Live</a>
+        <a href="#big-news" data-v="big">Big news</a>
+        <a href="#saved" data-v="saved">Saved</a>
+      </nav>
+      <div class="status"><i class="dot"></i><span id="checked">Checked just now</span></div>
+    </div>
+  </header>
+  <main class="cols">
+    <aside id="left" aria-label="Companies and categories"></aside>
+    <section class="c" id="center" aria-label="Updates"></section>
+  </main>
+</div>
+<div class="scrim" id="scrim"></div>
+
+<script src="companies.js"></script>
+<script>
+{
+// Sample updates for the mockup. The real version loads these from the collector API,
+// and each one carries the exact URL of the post, release or paper it came from.
+const SAMPLE = [
+  {co:"OpenAI",t:"release",m:2,ti:"openai-python v2.9.0",s:"Adds streaming helpers for the Responses API and fixes retry handling.",u:"github.com/openai/openai-python/releases"},
+  {co:"Anthropic",t:"blog",m:5,ti:"Notes on evaluating long-running agents",s:"How the team measures reliability when agents work for hours on one task.",u:"anthropic.com/engineering"},
+  {co:"DeepSeek",t:"model",m:9,ti:"New reasoning checkpoint on Hugging Face",s:"Open weights under the MIT license, with a technical report and evaluations.",u:"huggingface.co/deepseek-ai"},
+  {co:"Nvidia",t:"commits",m:12,n:14,sub:[["NVIDIA/TensorRT-LLM",7],["NVIDIA/cutlass",4],["NVIDIA/Megatron-LM",3]]},
+  {co:"Hugging Face",t:"release",m:15,ti:"transformers v5.2.0",s:"New model architectures, faster tokenizer loading and quantization fixes.",u:"github.com/huggingface/transformers/releases"},
+  {co:"Google DeepMind",t:"paper",m:21,ti:"Scaling test-time search for scientific problems",s:"arXiv preprint on search-based reasoning for math and biology tasks.",u:"arxiv.org/list/cs.LG/recent"},
+  {co:"Mistral AI",t:"model",m:28,ti:"Small open model for on-device use",s:"Apache 2.0 weights, long context, tuned for function calling.",u:"huggingface.co/mistralai"},
+  {co:"xAI (Grok)",t:"blog",m:34,ti:"Grok API: batch endpoint and cached input pricing",s:"Lower prices for repeated prompts and a new asynchronous batch API.",u:"x.ai/news"},
+  {co:"Ollama",t:"release",m:41,ti:"ollama v0.14.2",s:"Support for new vision models and better GPU memory estimates.",u:"github.com/ollama/ollama/releases"},
+  {co:"Meta AI",t:"repo",m:47,ti:"facebookresearch: new repository",s:"Code and checkpoints for a self-supervised video model.",u:"github.com/facebookresearch"},
+  {co:"Alibaba Qwen",t:"model",m:55,ti:"Qwen coder update",s:"New sizes published on Hugging Face and ModelScope.",u:"huggingface.co/Qwen"},
+  {co:"vLLM",t:"release",m:68,ti:"vllm v0.13.0",s:"Faster prefix caching and support for more MoE architectures.",u:"github.com/vllm-project/vllm/releases"},
+  {co:"Cursor (Anysphere)",t:"blog",m:80,ti:"Changelog: background agents",s:"Agents can now run in the cloud while you keep editing locally.",u:"cursor.com/changelog"},
+  {co:"Physical Intelligence",t:"video",m:95,ti:"Robot folding laundry, unedited",s:"Twelve-minute continuous run of a general-purpose robot policy.",u:"www.youtube.com/@physicalintelligence"},
+  {co:"Microsoft",t:"commits",m:110,n:38,sub:[["microsoft/vscode",19],["microsoft/TypeScript",8],["microsoft/autogen",6],["microsoft/semantic-kernel",5]]},
+  {co:"Moonshot AI (Kimi)",t:"model",m:130,ti:"Kimi model weights released",s:"Open-weight mixture-of-experts model with an agentic coding focus.",u:"huggingface.co/moonshotai"},
+  {co:"LangChain",t:"release",m:150,ti:"langgraph v1.1.0",s:"Durable execution improvements and a new streaming mode.",u:"github.com/langchain-ai/langgraph/releases"},
+  {co:"Groq (chips, not Grok)",t:"blog",m:170,ti:"Inference speed benchmarks for open models",s:"Tokens-per-second numbers across popular open-weight models.",u:"groq.com/blog"},
+  {co:"Stability AI",t:"model",m:200,ti:"Image model update",s:"Better text rendering and a smaller distilled variant.",u:"huggingface.co/stabilityai"},
+  {co:"Cohere",t:"blog",m:230,ti:"Retrieval models for enterprise search",s:"New embedding and rerank models with multilingual support.",u:"cohere.com/blog"},
+  {co:"Apple Machine Learning",t:"paper",m:300,ti:"Efficient on-device language models",s:"Research on quantization and caching for phone-sized models.",u:"machinelearning.apple.com/research"},
+  {co:"Amazon / AWS",t:"commits",m:340,n:9,sub:[["aws/aws-cli",5],["aws/aws-cdk",4]]},
+  {co:"Perplexity",t:"blog",m:380,ti:"Product update: research mode improvements",s:"Longer reports with clearer source citations.",u:"perplexity.ai/hub"},
+  {co:"Unitree",t:"video",m:420,ti:"Humanoid agility demo",s:"New footage of balance and recovery tests.",u:"www.youtube.com/@unitreerobotics"},
+  {co:"Black Forest Labs (Flux)",t:"release",m:470,ti:"flux inference code update",s:"Lower memory use for local image generation.",u:"github.com/black-forest-labs/flux"},
+  {co:"ElevenLabs",t:"blog",m:520,ti:"Voice agents: lower latency",s:"Faster turn-taking for real-time conversations.",u:"elevenlabs.io/blog"},
+  {co:"Quantinuum",t:"paper",m:600,ti:"Error-corrected logical qubit results",s:"Preprint on improved logical error rates.",u:"arxiv.org/list/quant-ph/recent"},
+  {co:"Ai2 (Allen Institute for AI)",t:"model",m:700,ti:"Fully open model release",s:"Weights, training data and code all published together.",u:"huggingface.co/allenai"},
+  {co:"Tesla",t:"video",m:800,ti:"Optimus progress update",s:"Footage of the humanoid robot doing factory tasks.",u:"www.youtube.com/@tesla"},
+  {co:"OpenAI",t:"blog",m:1500,ti:"Research update on reasoning models",s:"Notes on training methods and evaluation.",u:"openai.com/research"},
+  {co:"Anthropic",t:"release",m:1600,ti:"anthropic-sdk-python release",s:"New helpers for tool use and bug fixes.",u:"github.com/anthropics/anthropic-sdk-python/releases"},
+  {co:"Zhipu AI (Z.ai / GLM)",t:"model",m:1700,ti:"GLM model update",s:"New open weights with a vision variant.",u:"huggingface.co/zai-org"},
+  {co:"CoreWeave",t:"blog",m:1800,ti:"New data center capacity",s:"Additional GPU clusters coming online.",u:"coreweave.com/blog"},
+  {co:"Figure AI",t:"video",m:1900,ti:"Humanoid robot at work",s:"Footage of a robot handling logistics tasks.",u:"www.youtube.com/@figureai"},
+  {co:"Google DeepMind",t:"commits",m:2000,n:21,sub:[["google-deepmind/gemma",9],["google-deepmind/mujoco",12]]},
+  {co:"MiniMax",t:"model",m:2100,ti:"MiniMax open model update",s:"Long-context model with new agent benchmarks.",u:"huggingface.co/MiniMaxAI"},
+  {co:"Cerebras",t:"blog",m:2200,ti:"Serving large models at wafer scale",s:"How the company runs frontier-size models on its chips.",u:"cerebras.ai/blog"},
+  {co:"EvolutionaryScale",t:"paper",m:2400,ti:"Protein language model study",s:"Generating functional proteins with a new model.",u:"arxiv.org/list/q-bio/recent"}
+];
+const POOL = [
+  {co:"Anthropic",t:"release",ti:"anthropic-sdk-typescript release",s:"New streaming events and type fixes.",u:"github.com/anthropics/anthropic-sdk-typescript/releases"},
+  {co:"Hugging Face",t:"repo",ti:"huggingface: new repository",s:"A lightweight library for evaluating agents.",u:"github.com/huggingface"},
+  {co:"Nvidia",t:"blog",ti:"Developer blog: faster inference on new GPUs",s:"Benchmarks and tuning tips for open models.",u:"developer.nvidia.com/blog"},
+  {co:"DeepSeek",t:"release",ti:"DeepSeek-V3 inference code update",s:"Kernel optimizations for long context.",u:"github.com/deepseek-ai/DeepSeek-V3"},
+  {co:"OpenRouter",t:"blog",ti:"New models available",s:"Several open-weight models added to the router.",u:"openrouter.ai/announcements"},
+  {co:"Google DeepMind",t:"blog",ti:"Research blog post",s:"A new result in AI for science.",u:"deepmind.google/discover/blog"}
+];
+const TYPES = {model:"Model",release:"Release",blog:"Blog",paper:"Paper",repo:"New repo",video:"Video",commits:"Commits"};
+const IMP = {model:3,blog:3,release:2,paper:2,repo:2,video:2,commits:1};
+const FILTERS = [["all","All"],["model","Models"],["release","Releases"],["blog","Blog"],["paper","Papers"],["repo","Repos"],["video","Videos"]];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const load = (k,d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } };
+const keep = (k,v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catch {} };
+
+const CO = (window.COMPANIES || []).map(([c,n,w,g]) => ({c, n, w, g: g ? g.split(" ") : [], id: slug(n)}));
+const byName = Object.fromEntries(CO.map(x => [x.n, x]));
+const byId = Object.fromEntries(CO.map(x => [x.id, x]));
+const CATS = [...new Set(CO.map(x => x.c))].map(c => ({c, id: slug(c), list: CO.filter(x => x.c === c)}));
+
+const initials = n => {
+  const w = n.replace(/\(.*?\)/g,"").trim().split(/[\s\/]+/).filter(Boolean);
+  if (w.length > 1) return (w[0][0] + w[1][0]).toUpperCase();
+  const cap = w[0].slice(1).match(/[A-Z0-9]/);
+  return w[0][0].toUpperCase() + (cap ? cap[0] : w[0][1] || "");
+};
+// Exact link for an update: its own URL, or for commits the first repo's commit list.
+const urlOf = it => it.u ? "https://" + it.u : it.sub ? "https://github.com/" + it.sub[0][0] + "/commits" : "https://" + (byName[it.co]?.w || "");
+const srcOf = it => it.u || (it.sub ? "github.com/" + it.sub[0][0].split("/")[0] : "");
+
+let seq = 0;
+const make = (x, ts) => ({...x, id: "u" + (seq++), ts, imp: IMP[x.t]});
+const now0 = Date.now();
+let items = SAMPLE.map(x => make(x, now0 - x.m * 60000));
+let pending = [], fresh = new Set(), poolAt = 0, lastCheck = Date.now();
+
+const S = {view:"live", co:null, cat:null, item:null, type:"all", commits: load("mf.commits", false), q:"", sel:-1};
+const fav = new Set(load("mf.fav", ["openai","anthropic","google-deepmind","deepseek","nvidia"]));
+const saved = new Set(load("mf.saved", []));
+const read = new Set(load("mf.read", []));
+let prevHash = "#live";
+
+const ago = ts => {
+  const m = Math.max(0, Math.round((Date.now() - ts) / 60000));
+  if (m < 1) return "now";
+  if (m < 60) return m + "m ago";
+  if (m < 1440) return Math.floor(m / 60) + "h ago";
+  return Math.floor(m / 1440) + "d ago";
+};
+const dayKey = d => d.getFullYear() + "-" + d.getMonth() + "-" + d.getDate();
+const group = ts => {
+  const d = new Date(ts), t = new Date(), y = new Date(); y.setDate(t.getDate() - 1);
+  if (Date.now() - ts < 3600000) return "Last hour";
+  if (dayKey(d) === dayKey(t)) return "Earlier today";
+  if (dayKey(d) === dayKey(y)) return "Yesterday";
+  return "Older";
+};
+const isToday = ts => dayKey(new Date(ts)) === dayKey(new Date());
+
+function visible() {
+  const q = S.q.trim().toLowerCase();
+  return items.filter(it => {
+    const c = byName[it.co];
+    if (S.view === "big" && it.imp < 3) return false;
+    if (S.view === "saved" && !saved.has(it.id)) return false;
+    if (S.view === "co" && c?.id !== S.co) return false;
+    if (S.view === "cat" && c?.c !== S.cat) return false;
+    if (S.type !== "all" && it.t !== S.type) return false;
+    if (it.t === "commits" && !S.commits && S.view !== "co") return false;
+    if (q && !(it.co + " " + (it.ti || "") + " " + (it.s || "") + " " + (it.sub || []).map(r => r[0]).join(" ")).toLowerCase().includes(q)) return false;
+    return true;
+  }).sort((a, b) => b.ts - a.ts);
+}
+
+function renderLeft() {
+  const last24 = id => items.filter(it => byName[it.co]?.id === id && Date.now() - it.ts < 86400000).length;
+  const nl = (href, label, n, cur, u) => `<a href="${href}"${cur ? ' aria-current="page"' : ""}><span>${esc(label)}</span><span class="n${u ? " u" : ""}">${n}</span></a>`;
+  const favs = [...fav].map(id => byId[id]).filter(Boolean);
+  const fq = ($("find")?.value || "").trim().toLowerCase();
+  $("left").innerHTML = `
+    <div class="sec nav">
+      <div class="lab">Views</div>
+      ${nl("#live", "Live", items.filter(i => S.commits || i.t !== "commits").length, S.view === "live")}
+      ${nl("#big-news", "Big news", items.filter(i => i.imp === 3).length, S.view === "big")}
+      ${nl("#saved", "Saved", saved.size, S.view === "saved")}
+    </div>
+    <div class="sec nav">
+      <div class="lab"><span>Favorites</span><span>24h</span></div>
+      ${favs.length ? favs.map(c => nl("#co-" + c.id, c.n, last24(c.id), S.view === "co" && S.co === c.id, last24(c.id) > 0)).join("") : '<div class="lab">Open a company and add it to favorites.</div>'}
+    </div>
+    <div class="nav">
+      <div class="lab"><span>Companies</span><span>${CO.length}</span></div>
+      <label class="find"><input id="find" type="search" placeholder="Find a company" aria-label="Find a company" autocomplete="off" value="${esc(fq)}"></label>
+      ${CATS.map(cat => {
+        const list = fq ? cat.list.filter(c => c.n.toLowerCase().includes(fq)) : cat.list;
+        if (fq && !list.length) return "";
+        const cur = S.view === "co" ? byId[S.co]?.c : S.cat;
+        const open = fq || (["cat","co"].includes(S.view) && cur === cat.c);
+        return `<details${open ? " open" : ""}><summary><span style="display:flex;gap:10px;align-items:center"><svg class="chev" width="10" height="10" viewBox="0 0 10 10"><path d="m3 1.5 3.5 3.5L3 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>${esc(cat.c)}</span><span class="n">${cat.list.length}</span></summary>
+          <div class="sub">${nl("#cat-" + cat.id, "All in " + cat.c.replace(/ \(.*\)/, ""), "", S.view === "cat" && S.cat === cat.c)}
+          ${list.map(c => nl("#co-" + c.id, c.n, fav.has(c.id) ? "★" : "", S.view === "co" && S.co === c.id)).join("")}</div></details>`;
+      }).join("")}
+    </div>`;
+}
+
+function card(it, i) {
+  const c = byName[it.co] || {n: it.co, id: ""};
+  const cls = ["card", i === S.sel && "sel", read.has(it.id) && "read", fresh.has(it.id) && "fresh"].filter(Boolean).join(" ");
+  const body = it.t === "commits"
+    ? `<a class="ti" href="#${it.id}">${it.n} commits across ${it.sub.length} repos</a>
+       <ul class="repos">${it.sub.slice(0, 3).map(([r, n]) => `<li><span>${esc(r.split("/")[1])}</span><span>${n}</span></li>`).join("")}</ul>`
+    : `<a class="ti" href="#${it.id}">${esc(it.ti)}</a><p class="s">${esc(it.s)}</p>`;
+  return `<article class="${cls}" data-id="${it.id}">
+    <div class="ch"><a class="logo" href="#co-${c.id}" tabindex="-1" aria-hidden="true">${esc(initials(c.n))}</a><a class="co" href="#co-${c.id}">${esc(c.n)}</a><span class="t">${ago(it.ts)}</span></div>
+    <div class="ty"><i class="i${it.imp}"></i>${TYPES[it.t]}</div>
+    ${body}
+    <div class="cf"><span class="src">${esc(srcOf(it))}</span><button class="act" data-save="${it.id}" aria-pressed="${saved.has(it.id)}" aria-label="Save"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2h8v12l-4-3-4 3z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></button></div>
+  </article>`;
+}
+
+function grid(list, grouped) {
+  if (!list.length) return "";
+  let out = "", g = "";
+  list.forEach((it, i) => {
+    if (grouped) {
+      const gg = group(it.ts);
+      if (gg !== g) { g = gg; out += `<div class="gh">${gg}<span>${list.filter(x => group(x.ts) === gg).length} updates</span></div>`; }
+    }
+    out += card(it, i);
+  });
+  return `<div class="grid">${out}</div>`;
+}
+
+function strip() {
+  const today = items.filter(i => isToday(i.ts));
+  const counts = {};
+  today.forEach(i => counts[i.co] = (counts[i.co] || 0) + 1);
+  const top = Object.entries(counts).sort((a, b) => b[1] - a[1])[0];
+  return `<div class="strip">
+    <div><b>${today.length}</b><span>Updates today</span></div>
+    <div><b>${today.filter(i => i.imp === 3).length}</b><span>Big news today</span></div>
+    <div><b>${new Set(today.map(i => i.co)).size}</b><span>Companies active</span></div>
+    <div><b>${top ? esc(top[0].replace(/ \(.*\)/, "")) : "None"}</b><span>Most active, ${top ? top[1] : 0} item${top && top[1] === 1 ? "" : "s"}</span></div>
+  </div>`;
+}
+
+function renderList() {
+  const list = visible();
+  let head = "";
+  if (S.view === "co") {
+    const c = byId[S.co];
+    head = `<div class="head"><h1>${esc(c.n)}</h1><p>${esc(c.c)}</p><div class="links">
+      <a class="btn" href="https://${esc(c.w)}" target="_blank" rel="noopener">${esc(c.w)} ↗</a>
+      ${c.g.map(g => `<a class="btn" href="https://github.com/${esc(g)}" target="_blank" rel="noopener">github.com/${esc(g)} ↗</a>`).join("")}
+      <button class="btn" data-fav="${c.id}" aria-pressed="${fav.has(c.id)}">${fav.has(c.id) ? "★ Favorite" : "☆ Add to favorites"}</button></div></div>`;
+  } else if (S.view === "cat") {
+    head = `<div class="head"><h1>${esc(S.cat)}</h1><p>${CO.filter(c => c.c === S.cat).length} companies</p></div>`;
+  } else if (S.view === "live") head = strip();
+  const bar = `<div class="bar">${FILTERS.map(([k, l]) => `<button class="chip" data-type="${k}" aria-pressed="${S.type === k}">${l}</button>`).join("")}
+    <label class="tog"><input type="checkbox" id="commits"${S.commits ? " checked" : ""}> Show commits</label></div>`;
+  const nw = pending.length && ["live","big"].includes(S.view)
+    ? `<div class="newwrap"><button class="new" id="shownew"><i class="dot"></i>${pending.length} new update${pending.length > 1 ? "s" : ""} · show</button></div>` : "";
+  const empty = S.view === "saved" ? "Nothing saved yet. Use the bookmark on any card." : S.view === "co" ? "No updates from this company in the last 48 hours." : "No updates match these filters.";
+  $("center").innerHTML = head + bar + nw +
+    `<div class="note">Sample updates for this mockup, not real news. Links go to the right release page, model hub or blog. The live version links to the exact post.</div>` +
+    (list.length ? grid(list, true) : `<div class="grid"><div class="empty">${empty}</div></div>`) +
+    `<div class="keys">Keys: j / k to move, Enter to open, s to save, / to search</div>`;
+}
+
+function renderItem() {
+  const it = items.find(x => x.id === S.item);
+  if (!it) { location.hash = "#live"; return; }
+  const c = byName[it.co] || {n: it.co, id: "", c: "", w: ""};
+  const url = urlOf(it);
+  const title = it.t === "commits" ? `${it.n} commits across ${it.sub.length} repos` : it.ti;
+  const repos = it.sub ? `<table class="meta">${it.sub.map(([r, n]) => `<tr><td>${n} commits</td><td><a href="https://github.com/${esc(r)}/commits" target="_blank" rel="noopener">github.com/${esc(r)} ↗</a></td></tr>`).join("")}</table>` : "";
+  const more = items.filter(x => x.co === it.co && x.id !== it.id).sort((a, b) => b.ts - a.ts).slice(0, 8);
+  $("center").innerHTML = `<div class="det">
+      <a class="back" href="${esc(prevHash)}">← Back</a>
+      <div class="ch"><a class="logo" href="#co-${c.id}">${esc(initials(c.n))}</a><a class="co" href="#co-${c.id}">${esc(c.n)}</a><span class="ty" style="margin-left:6px"><i class="i${it.imp}"></i>${TYPES[it.t]}</span><span class="t">${ago(it.ts)}</span></div>
+      <h1>${esc(title)}</h1>
+      ${it.s ? `<p class="lead">${esc(it.s)}</p>` : ""}
+      <div class="links">
+        <a class="btn pri" href="${esc(url)}" target="_blank" rel="noopener">Open original ↗</a>
+        <button class="btn" data-save="${it.id}" aria-pressed="${saved.has(it.id)}">${saved.has(it.id) ? "Saved" : "Save"}</button>
+        <a class="btn" href="#co-${c.id}">All ${esc(c.n)} updates</a>
+      </div>
+      ${repos}
+      <table class="meta">
+        <tr><td>Company</td><td>${esc(c.n)} · ${esc(c.c)}</td></tr>
+        <tr><td>Type</td><td>${TYPES[it.t]}</td></tr>
+        <tr><td>Published</td><td>${esc(new Date(it.ts).toLocaleString([], {dateStyle: "medium", timeStyle: "short"}))}</td></tr>
+        <tr><td>Source</td><td><a href="${esc(url)}" target="_blank" rel="noopener">${esc(url.replace(/^https:\/\//, ""))}</a></td></tr>
+      </table>
+      <p class="sub2">In the live version this page also shows the full text or release notes pulled from the source.</p>
+    </div>
+    ${more.length ? `<div class="more">More from ${esc(c.n)}</div>${grid(more, false)}` : ""}`;
+}
+
+function render() {
+  document.querySelectorAll("#tabs a").forEach(a => a.toggleAttribute("aria-current", a.dataset.v === S.view));
+  document.title = (pending.length ? `(${pending.length}) ` : "") + "my-feed";
+  renderLeft();
+  S.view === "item" ? renderItem() : renderList();
+}
+
+function route() {
+  const h = location.hash.slice(1);
+  S.sel = -1;
+  if (h === "big-news") S.view = "big";
+  else if (h === "saved") S.view = "saved";
+  else if (h.startsWith("co-") && byId[h.slice(3)]) { S.view = "co"; S.co = h.slice(3); }
+  else if (h.startsWith("cat-") && CATS.find(c => c.id === h.slice(4))) { S.view = "cat"; S.cat = CATS.find(c => c.id === h.slice(4)).c; }
+  else if (/^u\d+$/.test(h) && items.some(x => x.id === h)) { S.view = "item"; S.item = h; markRead(h); }
+  else S.view = "live";
+  if (S.view !== "item") prevHash = "#" + (h || "live");
+  document.body.classList.remove("open");
+  render();
+  $("center").scrollTop = 0;
+}
+
+function markRead(id) { read.add(id); keep("mf.read", [...read].slice(-2000)); }
+function toggleSave(id) { saved.has(id) ? saved.delete(id) : saved.add(id); keep("mf.saved", [...saved]); render(); }
+function showNew() {
+  fresh = new Set(pending.map(x => x.id));
+  items = pending.concat(items); pending = [];
+  if (S.view === "item") location.hash = "#live"; else render();
+  $("center").scrollTop = 0;
+  setTimeout(() => { fresh.clear(); }, 3000);
+}
+
+document.addEventListener("click", e => {
+  const t = e.target;
+  const chip = t.closest("[data-type]");
+  if (chip) { S.type = chip.dataset.type; S.sel = -1; render(); return; }
+  const sv = t.closest("[data-save]");
+  if (sv) { toggleSave(sv.dataset.save); return; }
+  const fv = t.closest("[data-fav]");
+  if (fv) { const id = fv.dataset.fav; fav.has(id) ? fav.delete(id) : fav.add(id); keep("mf.fav", [...fav]); render(); return; }
+  if (t.closest("#shownew")) { showNew(); return; }
+  if (t.closest("#menu")) document.body.classList.add("open");
+  if (t.closest("#scrim")) document.body.classList.remove("open");
+});
+document.addEventListener("change", e => {
+  if (e.target.id === "commits") { S.commits = e.target.checked; keep("mf.commits", S.commits); render(); }
+});
+document.addEventListener("input", e => {
+  if (e.target.id === "q") {
+    S.q = e.target.value; S.sel = -1;
+    if (S.view === "item") { location.hash = prevHash; return; }
+    renderList();
+  }
+  if (e.target.id === "find") { const p = e.target.selectionStart; renderLeft(); const f = $("find"); f.focus(); f.setSelectionRange(p, p); }
+});
+document.addEventListener("keydown", e => {
+  const typing = /INPUT|TEXTAREA/.test(document.activeElement?.tagName);
+  if (e.key === "Escape") { document.activeElement?.blur(); document.body.classList.remove("open"); if (S.view === "item") location.hash = prevHash; return; }
+  if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "/") { e.preventDefault(); $("q").focus(); return; }
+  if (S.view === "item") return;
+  const list = visible();
+  if (e.key === "j" || e.key === "k") {
+    S.sel = Math.min(list.length - 1, Math.max(0, S.sel + (e.key === "j" ? 1 : -1)));
+    renderList();
+    document.querySelector(".card.sel")?.scrollIntoView({block: "nearest"});
+  }
+  else if ((e.key === "o" || e.key === "Enter") && list[S.sel] && !document.activeElement?.closest("a,button")) location.hash = "#" + list[S.sel].id;
+  else if (e.key === "s" && list[S.sel]) toggleSave(list[S.sel].id);
+});
+addEventListener("hashchange", route);
+addEventListener("claude:export", e => e.detail.setRows("#center", visible().map(it => ({
+  Time: new Date(it.ts).toLocaleString(), Company: it.co, Type: TYPES[it.t],
+  Update: it.t === "commits" ? `${it.n} commits: ${it.sub.map(r => r[0]).join(", ")}` : it.ti,
+  Summary: it.s || "", Link: urlOf(it), Saved: saved.has(it.id) ? "yes" : ""
+}))));
+
+// Simulated collector: checks every minute, and a new update arrives now and then.
+setInterval(() => {
+  const s = Math.round((Date.now() - lastCheck) / 1000);
+  $("checked").textContent = s < 5 ? "Checked just now" : "Checked " + s + "s ago";
+  if (s >= 60) lastCheck = Date.now();
+}, 1000);
+function arrive() {
+  pending.unshift(make(POOL[poolAt++ % POOL.length], Date.now()));
+  lastCheck = Date.now();
+  if (S.view !== "item") renderList();
+  renderLeft();
+  document.title = `(${pending.length}) my-feed`;
+}
+setTimeout(() => { arrive(); setInterval(arrive, 20000); }, 8000);
+setInterval(() => { if (S.view !== "item") renderList(); }, 60000);
+
+route();
+}
+</script>
+</body>
+</html>

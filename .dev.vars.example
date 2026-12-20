@@ -1,0 +1,5 @@
+# Copy to .dev.vars for local development. Never commit .dev.vars.
+# Fine-grained GitHub token with public read-only access: https://github.com/settings/personal-access-tokens/new
+GITHUB_TOKEN=
+# Any long random string; protects POST /api/admin/collect
+ADMIN_TOKEN=change-me

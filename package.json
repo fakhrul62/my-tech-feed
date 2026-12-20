@@ -1,0 +1,48 @@
+{
+  "name": "my-feed",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A personal live feed of what AI and tech companies publish.",
+  "scripts": {
+    "dev": "npm run db:setup && concurrently -k -n api,web,cron -c gray,blue,magenta \"npm:dev:api\" \"npm:dev:web\" \"npm:dev:cron\"",
+    "dev:api": "node -e \"require('fs').mkdirSync('dist',{recursive:true})\" && wrangler dev --test-scheduled --port 8787",
+    "dev:web": "vite",
+    "dev:cron": "node scripts/local-cron.mjs",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc -b",
+    "deploy": "node scripts/deploy.mjs",
+    "seed:build": "node scripts/build-seed.mjs",
+    "db:setup": "npm run seed:build && wrangler d1 migrations apply my-feed --local && wrangler d1 execute my-feed --local --file=db/seed.sql",
+    "db:setup:remote": "npm run seed:build && wrangler d1 migrations apply my-tech-feed --remote -c deploy/collector/wrangler.jsonc && wrangler d1 execute my-tech-feed --remote -y -c deploy/collector/wrangler.jsonc --file=db/seed.sql",
+    "discover": "node scripts/discover.mjs && node scripts/discover-pages.ts && node scripts/discover-colors.mjs && node scripts/fetch-logos.mjs",
+    "test": "node --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@mozilla/readability": "^0.6.0",
+    "@tanstack/react-query": "^5.90.0",
+    "dompurify": "^3.2.6",
+    "hono": "^4.9.0",
+    "marked": "^16.4.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router": "^7.9.0",
+    "simple-icons": "^15.22.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251201.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "concurrently": "^9.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.0",
+    "wrangler": "^4.40.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fakhrul62/my-tech-feed"
+  },
+  "homepage": "https://my-tech-feed.pages.dev"
+}

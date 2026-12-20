@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="synchron">
+  <title>synchron favicon — s mark</title>
+  <defs>
+    <linearGradient id="disc" x1="0.18" y1="0.13" x2="0.80" y2="0.93">
+      <stop offset="0%" stop-color="#E5E6DE"></stop>
+      <stop offset="32%" stop-color="#F4F4EE"></stop>
+      <stop offset="66%" stop-color="#FBFBF6"></stop>
+      <stop offset="100%" stop-color="#FEFEFA"></stop>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="78%" r="46%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"></stop>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"></stop>
+    </radialGradient>
+    <radialGradient id="tlshade" cx="25%" cy="19%" r="44%">
+      <stop offset="0%" stop-color="#BCBDB2" stop-opacity="0.40"></stop>
+      <stop offset="58%" stop-color="#BCBDB2" stop-opacity="0.09"></stop>
+      <stop offset="100%" stop-color="#BCBDB2" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="15" flood-color="#2a2a20" flood-opacity="0.13"></feDropShadow>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <circle cx="256" cy="250" r="238" fill="url(#disc)"></circle>
+  </g>
+  <circle cx="256" cy="250" r="238" fill="url(#tlshade)"></circle>
+  <circle cx="256" cy="250" r="238" fill="url(#glow)"></circle>
+
+  <g transform="translate(256,250) scale(1.55) translate(-201.47,-302.03)" fill="#13452A">
+    <path d="M137.101 367.292H217.642C233.745 367.292 242.703 358.334 242.703 342.231C242.703 328.056 235.559 321.111 217.642 317.17L176.478 308.297C151.417 302.939 137.101 286.836 137.101 265.234V259.989C137.101 231.214 154.989 213.439 183.651 213.439H260.62V229.542L253.334 236.714H185.295C169.164 236.714 160.234 245.644 160.234 261.775C160.234 275.95 165.592 282.896 183.509 286.836L224.673 295.766C249.734 301.153 265.836 317.255 265.836 338.744V344.102C265.836 372.735 247.948 390.624 219.286 390.624H137.101V367.292Z"></path>
+  </g>
+</svg>

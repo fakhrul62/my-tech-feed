@@ -1,0 +1,12 @@
+{
+  // Cloudflare Pages project: the website and the /api routes, at https://my-tech-feed.pages.dev
+  // Deploy with: npm run deploy   (runs wrangler pages deploy from this folder)
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "my-tech-feed",
+  "pages_build_output_dir": "../../dist",
+  "compatibility_date": "2025-09-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "my-tech-feed", "database_id": "aaf0f4cb-1205-4a79-8976-632df28efdc9", "migrations_dir": "../../db/migrations" }
+  ],
+  "vars": { "BATCH_SIZE": "25" }
+}

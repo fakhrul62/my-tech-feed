@@ -1,0 +1,1397 @@
+{
+ "openai": {
+  "f": "/logos/openai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "anthropic": {
+  "f": "/logos/anthropic.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "google-deepmind": {
+  "f": "/logos/google-deepmind.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "xai-grok": {
+  "f": "/logos/xai-grok.png",
+  "bg": null,
+  "from": "github"
+ },
+ "meta-ai": {
+  "f": "/logos/meta-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "microsoft-ai": {
+  "f": "/logos/microsoft-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "amazon-agi-nova": {
+  "f": "/logos/amazon-agi-nova.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "apple-machine-learning": {
+  "f": "/logos/apple-machine-learning.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "mistral-ai": {
+  "f": "/logos/mistral-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "cohere": {
+  "f": "/logos/cohere.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "thinking-machines-lab": {
+  "f": "/logos/thinking-machines-lab.png",
+  "bg": null,
+  "from": "github"
+ },
+ "reflection-ai": {
+  "f": "/logos/reflection-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "ai21-labs": {
+  "f": "/logos/ai21-labs.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "reka": {
+  "f": "/logos/reka.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "inflection-ai": {
+  "f": "/logos/inflection-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "deepseek": {
+  "f": "/logos/deepseek.png",
+  "bg": null,
+  "from": "github"
+ },
+ "alibaba-qwen": {
+  "f": "/logos/alibaba-qwen.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "moonshot-ai-kimi": {
+  "f": "/logos/moonshot-ai-kimi.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "zhipu-ai-z-ai-glm": {
+  "f": "/logos/zhipu-ai-z-ai-glm.svg",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "minimax": {
+  "f": "/logos/minimax.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "stepfun": {
+  "f": "/logos/stepfun.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "baichuan": {
+  "f": "/logos/baichuan.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "01-ai": {
+  "f": "/logos/01-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "bytedance-seed-doubao": {
+  "f": "/logos/bytedance-seed-doubao.png",
+  "bg": null,
+  "from": "github"
+ },
+ "baidu-ernie": {
+  "f": "/logos/baidu-ernie.webp",
+  "bg": null,
+  "from": "app icon"
+ },
+ "tencent-hunyuan": {
+  "f": "/logos/tencent-hunyuan.png",
+  "bg": null,
+  "from": "github"
+ },
+ "huawei-noah-s-ark-pangu": {
+  "f": "/logos/huawei-noah-s-ark-pangu.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "xiaomi-mimo": {
+  "f": "/logos/xiaomi-mimo.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "meituan-longcat": {
+  "f": "/logos/meituan-longcat.png",
+  "bg": null,
+  "from": "github"
+ },
+ "ant-group-inclusionai-ling": {
+  "f": "/logos/ant-group-inclusionai-ling.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "shanghai-ai-lab-internlm": {
+  "f": "/logos/shanghai-ai-lab-internlm.png",
+  "bg": null,
+  "from": "github"
+ },
+ "baai-beijing-academy-of-ai": {
+  "f": "/logos/baai-beijing-academy-of-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "skywork-kunlun-tech": {
+  "f": "/logos/skywork-kunlun-tech.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "modelbest-minicpm": {
+  "f": "/logos/modelbest-minicpm.png",
+  "bg": null,
+  "from": "github"
+ },
+ "iflytek-spark": {
+  "f": "/logos/iflytek-spark.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "sensetime-sensenova": {
+  "f": "/logos/sensetime-sensenova.png",
+  "bg": null,
+  "from": "github"
+ },
+ "kuaishou-kwai-kolors": {
+  "f": "/logos/kuaishou-kwai-kolors.png",
+  "bg": null,
+  "from": "github"
+ },
+ "manus": {
+  "f": "/logos/manus.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "sakana-ai": {
+  "f": "/logos/sakana-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "aleph-alpha": {
+  "f": "/logos/aleph-alpha.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "tii-falcon": {
+  "f": "/logos/tii-falcon.png",
+  "bg": null,
+  "from": "github"
+ },
+ "sarvam-ai": {
+  "f": "/logos/sarvam-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "krutrim": {
+  "f": "/logos/krutrim.png",
+  "bg": null,
+  "from": "github"
+ },
+ "naver-hyperclova": {
+  "f": "/logos/naver-hyperclova.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "lg-ai-research-exaone": {
+  "f": "/logos/lg-ai-research-exaone.png",
+  "bg": null,
+  "from": "github"
+ },
+ "upstage-solar": {
+  "f": "/logos/upstage-solar.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "deepl": {
+  "f": "/logos/deepl.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "h-company": {
+  "f": "/logos/h-company.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "kyutai": {
+  "f": "/logos/kyutai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "preferred-networks": {
+  "f": "/logos/preferred-networks.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "kakao": {
+  "f": "/logos/kakao.png",
+  "bg": null,
+  "from": "github"
+ },
+ "yandex-yandexgpt": {
+  "f": "/logos/yandex-yandexgpt.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "sber-gigachat-kandinsky": {
+  "f": "/logos/sber-gigachat-kandinsky.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "t-bank-t-pro-site-may-block-non-russian-visitors": {
+  "f": "/logos/t-bank-t-pro-site-may-block-non-russian-visitors.png",
+  "bg": null,
+  "from": "github"
+ },
+ "vk": {
+  "f": "/logos/vk.png",
+  "bg": null,
+  "from": "github"
+ },
+ "kaspersky": {
+  "f": "/logos/kaspersky.png",
+  "bg": null,
+  "from": "github"
+ },
+ "mts-ai": {
+  "f": "/logos/mts-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "alphabet-google": {
+  "f": "/logos/alphabet-google.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "microsoft": {
+  "f": "/logos/microsoft.jpg",
+  "bg": null,
+  "from": "app icon"
+ },
+ "apple": {
+  "f": "/logos/apple.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "amazon-aws": {
+  "f": "/logos/amazon-aws.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "meta": {
+  "f": "/logos/meta.png",
+  "bg": null,
+  "from": "github"
+ },
+ "nvidia": {
+  "f": "/logos/nvidia.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "tesla": {
+  "f": "/logos/tesla.png",
+  "bg": null,
+  "from": "github"
+ },
+ "samsung": {
+  "f": "/logos/samsung.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "ibm": {
+  "f": "/logos/ibm.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "oracle": {
+  "f": "/logos/oracle.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "salesforce": {
+  "f": "/logos/salesforce.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "adobe": {
+  "f": "/logos/adobe.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "tencent": {
+  "f": "/logos/tencent.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "alibaba": {
+  "f": "/logos/alibaba.png",
+  "bg": null,
+  "from": "github"
+ },
+ "bytedance": {
+  "f": "/logos/bytedance.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "baidu": {
+  "f": "/logos/baidu.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "huawei": {
+  "f": "/logos/huawei.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "softbank": {
+  "f": "/logos/softbank.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "amd": {
+  "f": "/logos/amd.png",
+  "bg": null,
+  "from": "github"
+ },
+ "intel": {
+  "f": "/logos/intel.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "asml": {
+  "f": "/logos/asml.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "broadcom": {
+  "f": "/logos/broadcom.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "marvell": {
+  "f": "/logos/marvell.png",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "arm": {
+  "f": "/logos/arm.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "qualcomm": {
+  "f": "/logos/qualcomm.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "sk-hynix": {
+  "f": "/logos/sk-hynix.png",
+  "bg": null,
+  "from": "github"
+ },
+ "micron": {
+  "f": "/logos/micron.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "groq-chips-not-grok": {
+  "f": "/logos/groq-chips-not-grok.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "cerebras": {
+  "f": "/logos/cerebras.png",
+  "bg": null,
+  "from": "github"
+ },
+ "sambanova": {
+  "f": "/logos/sambanova.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "tenstorrent": {
+  "f": "/logos/tenstorrent.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "etched": {
+  "f": "/logos/etched.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "d-matrix": {
+  "f": "/logos/d-matrix.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "graphcore": {
+  "f": "/logos/graphcore.png",
+  "bg": null,
+  "from": "github"
+ },
+ "lightmatter": {
+  "f": "/logos/lightmatter.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "cambricon": {
+  "f": "/logos/cambricon.png",
+  "bg": null,
+  "from": "github"
+ },
+ "applied-materials": {
+  "f": "/logos/applied-materials.svg",
+  "bg": "#161616",
+  "from": "favicon"
+ },
+ "kla": {
+  "f": "/logos/kla.png",
+  "bg": null,
+  "from": "favicon"
+ },
+ "moore-threads": {
+  "f": "/logos/moore-threads.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "biren-technology": {
+  "f": "/logos/biren-technology.png",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "metax": {
+  "f": "/logos/metax.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "microsoft-azure": {
+  "f": "/logos/microsoft-azure.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "google-cloud": {
+  "f": "/logos/google-cloud.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "oracle-cloud": {
+  "f": "/logos/oracle-cloud.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "coreweave": {
+  "f": "/logos/coreweave.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "lambda": {
+  "f": "/logos/lambda.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "nebius": {
+  "f": "/logos/nebius.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "crusoe": {
+  "f": "/logos/crusoe.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "runpod": {
+  "f": "/logos/runpod.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "vast-ai": {
+  "f": "/logos/vast-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "together-ai": {
+  "f": "/logos/together-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "fireworks-ai": {
+  "f": "/logos/fireworks-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "baseten": {
+  "f": "/logos/baseten.png",
+  "bg": null,
+  "from": "github"
+ },
+ "modal": {
+  "f": "/logos/modal.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "replicate": {
+  "f": "/logos/replicate.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "openrouter": {
+  "f": "/logos/openrouter.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "cloudflare": {
+  "f": "/logos/cloudflare.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "vercel-v0": {
+  "f": "/logos/vercel-v0.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "supermicro": {
+  "f": "/logos/supermicro.png",
+  "bg": null,
+  "from": "github"
+ },
+ "dell": {
+  "f": "/logos/dell.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "hpe": {
+  "f": "/logos/hpe.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "arista": {
+  "f": "/logos/arista.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "vertiv": {
+  "f": "/logos/vertiv.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "equinix": {
+  "f": "/logos/equinix.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "hugging-face": {
+  "f": "/logos/hugging-face.png",
+  "bg": "#161616",
+  "from": "github"
+ },
+ "github": {
+  "f": "/logos/github.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "meta-llama": {
+  "f": "/logos/meta-llama.png",
+  "bg": null,
+  "from": "github"
+ },
+ "ai2-allen-institute-for-ai": {
+  "f": "/logos/ai2-allen-institute-for-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "eleutherai": {
+  "f": "/logos/eleutherai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "nous-research": {
+  "f": "/logos/nous-research.png",
+  "bg": null,
+  "from": "github"
+ },
+ "laion": {
+  "f": "/logos/laion.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "prime-intellect": {
+  "f": "/logos/prime-intellect.jpg",
+  "bg": null,
+  "from": "app icon"
+ },
+ "stability-ai": {
+  "f": "/logos/stability-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "black-forest-labs-flux": {
+  "f": "/logos/black-forest-labs-flux.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "ollama": {
+  "f": "/logos/ollama.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "lm-studio": {
+  "f": "/logos/lm-studio.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "ggml-llama-cpp": {
+  "f": "/logos/ggml-llama-cpp.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "vllm": {
+  "f": "/logos/vllm.png",
+  "bg": null,
+  "from": "github"
+ },
+ "unsloth": {
+  "f": "/logos/unsloth.png",
+  "bg": null,
+  "from": "github"
+ },
+ "pytorch-foundation": {
+  "f": "/logos/pytorch-foundation.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "linux-foundation": {
+  "f": "/logos/linux-foundation.png",
+  "bg": null,
+  "from": "github"
+ },
+ "apache-software-foundation": {
+  "f": "/logos/apache-software-foundation.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "mozilla-ai": {
+  "f": "/logos/mozilla-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "red-hat": {
+  "f": "/logos/red-hat.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "canonical-ubuntu": {
+  "f": "/logos/canonical-ubuntu.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "docker": {
+  "f": "/logos/docker.png",
+  "bg": null,
+  "from": "github"
+ },
+ "databricks": {
+  "f": "/logos/databricks.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "anyscale-ray": {
+  "f": "/logos/anyscale-ray.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "langchain": {
+  "f": "/logos/langchain.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "llamaindex": {
+  "f": "/logos/llamaindex.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "crewai": {
+  "f": "/logos/crewai.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "weights-biases": {
+  "f": "/logos/weights-biases.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "modelscope": {
+  "f": "/logos/modelscope.png",
+  "bg": null,
+  "from": "github"
+ },
+ "jetbrains-kotlin": {
+  "f": "/logos/jetbrains-kotlin.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "clickhouse": {
+  "f": "/logos/clickhouse.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "jan": {
+  "f": "/logos/jan.png",
+  "bg": null,
+  "from": "github"
+ },
+ "open-webui": {
+  "f": "/logos/open-webui.png",
+  "bg": null,
+  "from": "github"
+ },
+ "litellm-berriai": {
+  "f": "/logos/litellm-berriai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "dify-langgenius": {
+  "f": "/logos/dify-langgenius.png",
+  "bg": null,
+  "from": "github"
+ },
+ "n8n": {
+  "f": "/logos/n8n.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "cursor-anysphere": {
+  "f": "/logos/cursor-anysphere.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "cognition-devin": {
+  "f": "/logos/cognition-devin.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "windsurf": {
+  "f": "/logos/windsurf.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "replit": {
+  "f": "/logos/replit.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "lovable": {
+  "f": "/logos/lovable.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "bolt-new-stackblitz": {
+  "f": "/logos/bolt-new-stackblitz.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "poolside": {
+  "f": "/logos/poolside.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "augment-code": {
+  "f": "/logos/augment-code.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "factory": {
+  "f": "/logos/factory.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "sourcegraph": {
+  "f": "/logos/sourcegraph.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "perplexity": {
+  "f": "/logos/perplexity.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "character-ai": {
+  "f": "/logos/character-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "you-com": {
+  "f": "/logos/you-com.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "midjourney": {
+  "f": "/logos/midjourney.png",
+  "bg": null,
+  "from": "github"
+ },
+ "runway": {
+  "f": "/logos/runway.png",
+  "bg": null,
+  "from": "github"
+ },
+ "pika": {
+  "f": "/logos/pika.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "luma-ai": {
+  "f": "/logos/luma-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "kling-ai-kuaishou": {
+  "f": "/logos/kling-ai-kuaishou.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "higgsfield": {
+  "f": "/logos/higgsfield.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "elevenlabs": {
+  "f": "/logos/elevenlabs.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "suno": {
+  "f": "/logos/suno.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "synthesia": {
+  "f": "/logos/synthesia.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "heygen": {
+  "f": "/logos/heygen.png",
+  "bg": "#161616",
+  "from": "github"
+ },
+ "harvey": {
+  "f": "/logos/harvey.png",
+  "bg": null,
+  "from": "github"
+ },
+ "glean": {
+  "f": "/logos/glean.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "sierra": {
+  "f": "/logos/sierra.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "decagon": {
+  "f": "/logos/decagon.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "writer": {
+  "f": "/logos/writer.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "hebbia": {
+  "f": "/logos/hebbia.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "notion": {
+  "f": "/logos/notion.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "figma": {
+  "f": "/logos/figma.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "canva": {
+  "f": "/logos/canva.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "opencode": {
+  "f": "/logos/opencode.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "cline": {
+  "f": "/logos/cline.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "roo-code-roomote": {
+  "f": "/logos/roo-code-roomote.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "kilo-code": {
+  "f": "/logos/kilo-code.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "aider": {
+  "f": "/logos/aider.png",
+  "bg": null,
+  "from": "github"
+ },
+ "continue": {
+  "f": "/logos/continue.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "zed": {
+  "f": "/logos/zed.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "warp": {
+  "f": "/logos/warp.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "openhands-formerly-all-hands-ai": {
+  "f": "/logos/openhands-formerly-all-hands-ai.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "goose-block": {
+  "f": "/logos/goose-block.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "tabnine-now-part-of-tricentis": {
+  "f": "/logos/tabnine-now-part-of-tricentis.png",
+  "bg": null,
+  "from": "github"
+ },
+ "qodo": {
+  "f": "/logos/qodo.webp",
+  "bg": null,
+  "from": "app icon"
+ },
+ "kiro-aws": {
+  "f": "/logos/kiro-aws.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "scale-ai": {
+  "f": "/logos/scale-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "surge-ai": {
+  "f": "/logos/surge-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "labelbox": {
+  "f": "/logos/labelbox.png",
+  "bg": "#161616",
+  "from": "github"
+ },
+ "turing": {
+  "f": "/logos/turing.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "snowflake": {
+  "f": "/logos/snowflake.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "palantir": {
+  "f": "/logos/palantir.png",
+  "bg": null,
+  "from": "github"
+ },
+ "servicenow": {
+  "f": "/logos/servicenow.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "uipath": {
+  "f": "/logos/uipath.png",
+  "bg": null,
+  "from": "github"
+ },
+ "c3-ai": {
+  "f": "/logos/c3-ai.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "pinecone": {
+  "f": "/logos/pinecone.png",
+  "bg": null,
+  "from": "github"
+ },
+ "weaviate": {
+  "f": "/logos/weaviate.png",
+  "bg": "#161616",
+  "from": "github"
+ },
+ "qdrant": {
+  "f": "/logos/qdrant.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "chroma": {
+  "f": "/logos/chroma.png",
+  "bg": null,
+  "from": "github"
+ },
+ "mongodb": {
+  "f": "/logos/mongodb.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "elastic": {
+  "f": "/logos/elastic.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "figure-ai": {
+  "f": "/logos/figure-ai.png",
+  "bg": null,
+  "from": "favicon"
+ },
+ "agility-robotics": {
+  "f": "/logos/agility-robotics.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "1x": {
+  "f": "/logos/1x.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "apptronik": {
+  "f": "/logos/apptronik.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "boston-dynamics": {
+  "f": "/logos/boston-dynamics.jpg",
+  "bg": null,
+  "from": "app icon"
+ },
+ "unitree": {
+  "f": "/logos/unitree.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "sanctuary-ai": {
+  "f": "/logos/sanctuary-ai.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "physical-intelligence": {
+  "f": "/logos/physical-intelligence.png",
+  "bg": null,
+  "from": "github"
+ },
+ "skild-ai": {
+  "f": "/logos/skild-ai.png",
+  "bg": null,
+  "from": "github"
+ },
+ "waymo": {
+  "f": "/logos/waymo.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "zoox": {
+  "f": "/logos/zoox.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "wayve": {
+  "f": "/logos/wayve.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "aurora": {
+  "f": "/logos/aurora.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "mobileye": {
+  "f": "/logos/mobileye.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "pony-ai": {
+  "f": "/logos/pony-ai.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "weride": {
+  "f": "/logos/weride.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "baidu-apollo": {
+  "f": "/logos/baidu-apollo.png",
+  "bg": null,
+  "from": "github"
+ },
+ "horizon-robotics": {
+  "f": "/logos/horizon-robotics.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "agibot": {
+  "f": "/logos/agibot.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "galbot": {
+  "f": "/logos/galbot.gif",
+  "bg": null,
+  "from": "favicon"
+ },
+ "fourier": {
+  "f": "/logos/fourier.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "xpeng": {
+  "f": "/logos/xpeng.svg",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "isomorphic-labs": {
+  "f": "/logos/isomorphic-labs.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "recursion": {
+  "f": "/logos/recursion.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "insilico-medicine": {
+  "f": "/logos/insilico-medicine.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "xaira-therapeutics": {
+  "f": "/logos/xaira-therapeutics.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "generate-biomedicines": {
+  "f": "/logos/generate-biomedicines.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "evolutionaryscale": {
+  "f": "/logos/evolutionaryscale.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "arc-institute": {
+  "f": "/logos/arc-institute.jpg",
+  "bg": null,
+  "from": "github"
+ },
+ "lila-sciences": {
+  "f": "/logos/lila-sciences.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "periodic-labs": {
+  "f": "/logos/periodic-labs.png",
+  "bg": null,
+  "from": "favicon"
+ },
+ "ibm-quantum-qiskit": {
+  "f": "/logos/ibm-quantum-qiskit.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "google-quantum-ai": {
+  "f": "/logos/google-quantum-ai.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "microsoft-quantum": {
+  "f": "/logos/microsoft-quantum.png",
+  "bg": "#ffffff",
+  "from": "github"
+ },
+ "quantinuum": {
+  "f": "/logos/quantinuum.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "ionq": {
+  "f": "/logos/ionq.png",
+  "bg": "#161616",
+  "from": "app icon"
+ },
+ "psiquantum": {
+  "f": "/logos/psiquantum.png",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "rigetti": {
+  "f": "/logos/rigetti.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "d-wave": {
+  "f": "/logos/d-wave.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "quera": {
+  "f": "/logos/quera.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "pasqal": {
+  "f": "/logos/pasqal.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "xanadu-pennylane": {
+  "f": "/logos/xanadu-pennylane.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "atom-computing": {
+  "f": "/logos/atom-computing.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "neuralink": {
+  "f": "/logos/neuralink.png",
+  "bg": null,
+  "from": "github"
+ },
+ "synchron": {
+  "f": "/logos/synchron.svg",
+  "bg": "#161616",
+  "from": "favicon"
+ },
+ "precision-neuroscience": {
+  "f": "/logos/precision-neuroscience.png",
+  "bg": null,
+  "from": "favicon"
+ },
+ "merge-labs": {
+  "f": "/logos/merge-labs.png",
+  "bg": null,
+  "from": "favicon"
+ },
+ "spacex": {
+  "f": "/logos/spacex.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "starlink": {
+  "f": "/logos/starlink.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "rocket-lab": {
+  "f": "/logos/rocket-lab.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "helion": {
+  "f": "/logos/helion.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "tae-technologies": {
+  "f": "/logos/tae-technologies.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "oklo": {
+  "f": "/logos/oklo.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "terrapower": {
+  "f": "/logos/terrapower.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "kairos-power": {
+  "f": "/logos/kairos-power.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "x-energy": {
+  "f": "/logos/x-energy.png",
+  "bg": "#ffffff",
+  "from": "app icon"
+ },
+ "softbank-vision-fund": {
+  "f": "/logos/softbank-vision-fund.png",
+  "bg": "#161616",
+  "from": "favicon"
+ },
+ "andreessen-horowitz-a16z": {
+  "f": "/logos/andreessen-horowitz-a16z.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "sequoia-capital": {
+  "f": "/logos/sequoia-capital.png",
+  "bg": null,
+  "from": "app icon"
+ },
+ "thrive-capital": {
+  "f": "/logos/thrive-capital.png",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "y-combinator": {
+  "f": "/logos/y-combinator.ico",
+  "bg": "#ffffff",
+  "from": "favicon"
+ },
+ "founders-fund": {
+  "f": "/logos/founders-fund.png",
+  "bg": null,
+  "from": "app icon"
+ }
+}
